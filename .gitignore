@@ -1,0 +1,26 @@
+
+# Carpetas
+.idea/
+/TODO OLD/
+
+# Archivos sueltos
+app (copy).js
+appold.js
+auditar_grafos.py
+auditar_guias.py
+auditar_guias_0.py
+auditar_json_guias_old.py
+descargar_guias.py
+generar_guias.py
+generar_guias_0.py
+generar_json_guias_old.py
+indexold.html
+limpiar_referencias_erradas.py
+listar_guias_pdf.py
+poblar_guias_vinculadas.py
+procesar_guias-v3.py
+procesar_guias-v4.py
+sincronizar_titulos_guias.py
+
+
+
