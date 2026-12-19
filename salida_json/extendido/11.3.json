@@ -1,0 +1,53 @@
+{
+  "codigo": "11.3",
+  "titulo": "Parqueaderos",
+  "saberes_previos_requeridos": [
+    "Aprendizajes iniciales sobre variables y arreglos (Guía 1 de grado 7°).",
+    "Aprendizajes iniciales sobre el uso de MakeCode (Guía 1 de grado 5°)."
+  ],
+  "resumen_de_la_guia": "Esta guía está diseñada para profundizar en el mundo de la computación física y la programación aplicada. A lo largo de cinco sesiones, se explorará cómo crear un sistema automatizado de gestión de parqueadero utilizando la micro:bit como unidad de control central. Se aprenderá a simular conexiones y la programación de este microcontrolador para manejar un contador, controlar servomotores que simulan barreras de entrada y salida, y utilizar la pantalla LED integrada y luces de alerta para mostrar información sobre el estado del sistema.",
+  "aprendizajes": [
+    "Identificar, programar y controlar componentes de entrada y salida en un sistema automatizado, desarrollando algoritmos que gestionen su comportamiento.",
+    "Integrar y programar diversos componentes electrónicos para ampliar las capacidades de un microcontrolador, creando un sistema interactivo funcional.",
+    "Concebir e implementar un prototipo tecnológico que aborde un problema específico, considerando las necesidades del usuario final y las limitaciones técnicas existentes.",
+    "Aplicar conceptos de programación y análisis de datos en la creación de soluciones tecnológicas para problemas del mundo real, evaluando críticamente su eficacia y potencial de mejora."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Simulación y configuración inicial",
+      "desarrollo": "Presentación del entorno de programación y simulación Tinkercad. Se realiza un repaso de la creación de variables, visualización de números en la pantalla LED y la configuración de pines para conectar servomotores y baterías."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica de entrada de vehículos",
+      "desarrollo": "Implementación de instrucciones para manejar la entrada de vehículos usando el botón A, programación de la micro:bit para simular la llegada de vehículos y uso de variables y condicionales para controlar la capacidad del sistema."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica de salida de vehículos",
+      "desarrollo": "Programación de la lógica de salida de vehículos usando el botón B, control de un segundo servomotor simulado para la barrera de salida, actualización del contador y manejo de casos especiales como el parqueadero vacío."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Optimización y características avanzadas",
+      "desarrollo": "Optimización del código y mejora de la legibilidad. Implementación de un sistema de alarma visual con LEDs (naranja y rojo) que se encienden según el número de puestos disponibles."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Refinamiento y pruebas exhaustivas",
+      "desarrollo": "Refinamiento del código existente, incorporación de un LED verde indicador de paso habilitado, y realización de una batería completa de pruebas para validar el funcionamiento del sistema en diferentes escenarios."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (conceptos algebraicos, operaciones aritméticas, lógica matemática e ingeniería).",
+    "Materiales generales: Dispositivo con acceso a Internet, cuenta en Tinkercad, micro:bit con salidas, microservomotores, placa de pruebas (protoboard), baterías o pilas de 1.5V y LEDs.",
+    "Autoría: Alex González Jurado, Arlet Orozco Marbello, Harry Luque Camargo, Isabella Estrada Reyes, Lucio Chávez Mariño, Margarita Gómez Sarmiento, Mariana Arboleda Flórez, Mauricio Duque Escobar, Paola González Valcárcel, Rafael Amador Rodríguez, Rocío Cardona Gómez, Saray Piñerez Zambrano, Yimzay Molina Ramo.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional (CC BY-NC 4.0)."
+  ]
+}

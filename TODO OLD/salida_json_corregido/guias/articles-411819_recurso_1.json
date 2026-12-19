@@ -1,0 +1,52 @@
+{
+  "guia_id": "11.5",
+  "archivo_pdf": "articles-411819_recurso_1.pdf",
+  "isbn": "978-628-7935-46-4",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 11°",
+  "grado_numerico": 11,
+  "guia": "Guía 5",
+  "guia_numerico": 5,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Científicas(os) en las aulas",
+  "identificacion_de-los_aprendizajes": [
+    "PD",
+    "MS"
+  ],
+  "ejes_tematicos": [
+    "Prácticas de datos",
+    "Modelación y simulación"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "PhET",
+      "nivel": "N0",
+      "subtema_canonico": "simulacion_phet"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "11.4",
+        "grado": "Grado 11°",
+        "titulo": "Pasar rápido"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "11.6",
+        "grado": "Grado 11°",
+        "titulo": "Evaluación y proyectos"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

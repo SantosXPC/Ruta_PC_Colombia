@@ -1,0 +1,165 @@
+{
+  "codigo_progresion": "6.3",
+  "archivo_pdf": "articles-411779_recurso_1.pdf",
+  "isbn": "978-628-7934-71-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "guia": "Guía 3",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Invernaderos",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "6.3",
+    "ejes_tematicos": [
+      "Computación física",
+      "Algoritmos, patrones, abstracción y descomposición"
+    ],
+    "tema_en_poster": "6.3 Invernaderos",
+    "descripcion_breve_poster": "N0 Variables en micro:bit; N0 micro:bit sensores; N0 Operaciones entre variables; N0 Uso de pines.",
+    "items_literales_poster": [
+      "N0 Variables en micro:bit",
+      "N0 micro:bit sensores",
+      "N0 Operaciones entre variables",
+      "N0 Uso de pines"
+    ],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Algoritmos, patrones, abstracción y descomposición",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a avanzar en el desarrollo de habilidades de programación por bloques utilizando el editor MakeCode, con particular énfasis en la definición y uso de variables para almacenar y procesar información",
+    "Igualmente, se incorpora el uso de los sensores que trae la micro:bit y que se pueden simular en el editor de MakeCode",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Explicar el flujo de los algoritmos, cómo cambian las variables durante su ejecución y anticipar los resultados. Definir y utilizar variables numéricas para organizar información y realizar cálculos. Utilizar entradas y salidas de un dispositivo digital para resolver retos. Se continúa aprendiendo a utilizar los sensores de la micro:bit de forma simulada en MakeCode y a visualizar las lecturas que se obtienen de estos sensores.",
+  "secuencia_de_la_guia": [
+    "Se continúa aprendiendo a leer señales de sensores y se aprende a manejar los pines y a ajustar esas lecturas a una escala. Computación física Prácticas de datos Algoritmos, patrones, abstracción y descomposición Lógica, programación y depuración",
+    "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se aprende a realizar operaciones aritméticas con los valores guardados en las variables.",
+    "Se resuelve el reto propuesto con los conocimientos logrados en las sesiones anteriores.",
+    "Matemáticas En esta guía tendrás la oportunidad de utilizar saberes previos en matemáticas, particularmente al realizar operaciones aritméticas con valores y al representar datos.",
+    "En la Guía 1 de grado 5º se aborda por primera vez el uso de MakeCode.",
+    "Si se requiere Esta guía es una adaptación de la ficha “Invernaderos” ,desarrollada en el 2020 por ACOFI para el programa Coding for Kids, en el marco del convenio 838 entre el Ministerio TIC, Computadores para Educar y el British Council, y editada en el marco de los convenios 764 de 2021 y 698/002 de 2022 suscritos entre el MEN, el Ministerio TIC y el British Council.",
+    "Nota EstudiantesGrado 6º Guía 3"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Empieza por conocer el reto que te proponemos en esta guía, ver Anexo 1.1, y que deberás poder resolver en la sesión 5. Recuerda que este reto se resuelve al final y en esta guía aprenderás lo que requieres para hacerlo. En la primera guía de este grado ya trabajaste con el editor de MakeCode y con la programación en bloques, que es uno de los lenguajes de programación de la tarjeta micro:bit. Recordemos que esta es una tarjeta que tiene un pequeño procesador (o microprocesador) capaz de ejecutar un programa que le demos, realizar cálculos a gran velocidad y almacenar información. Además, cuenta con entradas que le permiten capturar información, como los sensores que trae o los puntos de contacto (pines) donde se pueden conectar dispositivos externos. Igualmente, puede visualizar información en una cuadrícula o matriz de LED y emitir sonidos. Anexo Anexo 1.1 Figura 1. Micro:bit v2 y sus componentes Recuerda que al usar MakeCode puedes utilizar herramientas de accesibilidad si las requieres. Tu docente puede orientarte al respecto. Esta sección corresponde al 40% de avance de la sesión Frontal Trasera Logo como botón táctil Antena Bluetooth Botones A y B Procesador 3 entradas/salidas digitales/analógicas Acelerómetro y brújula Altavoz Conector de 20 pines Conector de batería Conector micro USB 25 LEDs sensor de luz y temperatura Micrófono digital con indicador LED Polo tierra o negativo Polo positivo Estudiantes Sesión 1 Figura 2. Bloques de entrada en MakeCode Para utilizar los sensores, MakeCode propone un menú que se puede observar en la Figura 2. Primero, podrás observar bloques que permiten lanzar un programa si algo sucede: Al presionar el botón: lanza el programa que contenga si se oprime el botón A, el B o ambos al tiempo A+B. Si agitado: lanza el programa contenido en el bloque si se agita la micro:bit. Al presionarse pin: lanza el contenido del bloque si en un pin de entrada aparece un valor. Adicionalmente, se presentan condiciones que podrán ser verdaderas o falsas dependiendo de si la condición se cumple o no: Botón A, B o A+B presionados (simultáneamente). Hay aceleración. Pin presionado. Luego, se encuentran instrucciones de lectura del valor en una entrada: Nivel de luz. Dirección de la brújula. Temperatura. Finalmente, se presentan bloques para el manejo de otras entradas: Bloque que activa un programa si hay sonido o no. Bloque que activa un programa si se toca el logotipo de la micro:bit. Condición de oprimido o no del logotipo. Nivel de sonido recibido. Estas entradas permiten recoger información del entorno, pero existen otras posibilidades que podrás conocer cuando revises más adelante el manejo de los pines. Ahora es momento de explorar las entradas de la micro:bit y usarlas en pequeños programas. Estudiantes Sesión 1 Figura 3. Código para el reto 1 Esta sección corresponde al 80% de avance de la sesión",
+  "lo_que_debemos_saber_modificado": "Empieza por conocer el reto que te proponemos en esta guía, ver Anexo 1.1, y que deberás poder resolver en la sesión 5. Recuerda que este reto se resuelve al final y en esta guía aprenderás lo que requieres para hacerlo. En la primera guía de este grado ya trabajaste con el editor de MakeCode y con la programación en bloques, que es uno de los lenguajes de programación de la tarjeta micro:bit. Recordemos que esta es una tarjeta que tiene un pequeño procesador (o microprocesador) capaz de ejecutar un programa que le demos, realizar cálculos a gran velocidad y almacenar información. Además, cuenta con entradas que le permiten capturar información, como los sensores que trae o los puntos de contacto (pines) donde se pueden conectar dispositivos externos. Igualmente, puede visualizar información en una cuadrícula o matriz de LED y emitir sonidos. Anexo Anexo 1.1 Figura 1. Micro:bit v2 y sus componentes Recuerda que al usar MakeCode puedes utilizar herramientas de accesibilidad si las requieres. Tu docente puede orientarte al respecto. Esta sección corresponde al 40% de avance de la sesión Frontal Trasera Logo como botón táctil Antena Bluetooth Botones A y B Procesador 3 entradas/salidas digitales/analógicas Acelerómetro y brújula Altavoz Conector de 20 pines Conector de batería Conector micro USB 25 LEDs sensor de luz y temperatura Micrófono digital con indicador LED Polo tierra o negativo Polo positivo Estudiantes Sesión 1 Figura 2. Bloques de entrada en MakeCode Para utilizar los sensores, MakeCode propone un menú que se puede observar en la Figura 2. Primero, podrás observar bloques que permiten lanzar un programa si algo sucede: Al presionar el botón: lanza el programa que contenga si se oprime el botón A, el B o ambos al tiempo A+B. Si agitado: lanza el programa contenido en el bloque si se agita la micro:bit. Al presionarse pin: lanza el contenido del bloque si en un pin de entrada aparece un valor. Adicionalmente, se presentan condiciones que podrán ser verdaderas o falsas dependiendo de si la condición se cumple o no: Botón A, B o A+B presionados (simultáneamente). Hay aceleración. Pin presionado. Luego, se encuentran instrucciones de lectura del valor en una entrada: Nivel de luz. Dirección de la brújula. Temperatura. Finalmente, se presentan bloques para el manejo de otras entradas: Bloque que activa un programa si hay sonido o no. Bloque que activa un programa si se toca el logotipo de la micro:bit. Condición de oprimido o no del logotipo. Nivel de sonido recibido. Estas entradas permiten recoger información del entorno, pero existen otras posibilidades que podrás conocer cuando revises más adelante el manejo de los pines. Ahora es momento de explorar las entradas de la micro:bit y usarlas en pequeños programas. Estudiantes Sesión 1 Figura 3. Código para el reto 1 Esta sección corresponde al 80% de avance de la sesión",
+  "si_se_requiere": "Esta guía es una adaptación de la ficha “Invernaderos” ,desarrollada en el 2020 por ACOFI para el programa Coding for Kids, en el marco del convenio 838 entre el Ministerio TIC, Computadores para Educar y el British Council, y editada en el marco de los convenios 764 de 2021 y 698/002 de 2022 suscritos entre el MEN, el Ministerio TIC y el British Council.",
+  "si_se_requiere_modificado": "Esta guía es una adaptación de la ficha “Invernaderos” ,desarrollada en el 2020 por ACOFI para el programa Coding for Kids, en el marco del convenio 838 entre el Ministerio TIC, Computadores para Educar y el British Council, y editada en el marco de los convenios 764 de 2021 y 698/002 de 2022 suscritos entre el MEN, el Ministerio TIC y el British Council.",
+  "recomendacion": "para ajustes de la versión final de las guías. EstudiantesGrado 6º Guía 3 Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a avanzar en el desarrollo de habilidades de programación por bloques utilizando el editor MakeCode, con particular énfasis en la definición y uso de variables para almacenar y procesar información. Igualmente, se incorpora el uso de los sensores que trae la micro:bit y que se pueden simular en el editor de MakeCode. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Explicar el flujo de los algoritmos, cómo cambian las variables durante su ejecución y anticipar los resultados. Definir y utilizar variables numéricas para organizar información y realizar cálculos. Utilizar entradas y salidas de un dispositivo digital para resolver retos. Se continúa aprendiendo a utilizar los sensores de la micro:bit de forma simulada en MakeCode y a visualizar las lecturas que se obtienen de estos sensores.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. EstudiantesGrado 6º Guía 3 Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a avanzar en el desarrollo de habilidades de programación por bloques utilizando el editor MakeCode, con particular énfasis en la definición y uso de variables para almacenar y procesar información. Igualmente, se incorpora el uso de los sensores que trae la micro:bit y que se pueden simular en el editor de MakeCode. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Explicar el flujo de los algoritmos, cómo cambian las variables durante su ejecución y anticipar los resultados. Definir y utilizar variables numéricas para organizar información y realizar cálculos. Utilizar entradas y salidas de un dispositivo digital para resolver retos. Se continúa aprendiendo a utilizar los sensores de la micro:bit de forma simulada en MakeCode y a visualizar las lecturas que se obtienen de estos sensores.",
+  "nota": "EstudiantesGrado 6º Guía 3",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "Se continúa aprendiendo a leer señales de sensores y se aprende a manejar los pines y a ajustar esas lecturas a una escala. Computación física Prácticas de datos Algoritmos, patrones, abstracción y descomposición Lógica, programación y depuración",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se aprende a realizar operaciones aritméticas con los valores guardados en las variables. Se resuelve el reto propuesto con los conocimientos logrados en las sesiones anteriores. Matemáticas En esta guía tendrás la oportunidad de utilizar saberes previos en matemáticas, particularmente al realizar operaciones aritméticas con valores y al representar datos. En la Guía 1 de grado 5º se aborda por primera vez el uso de MakeCode.",
+      "aprendizajes_esperados": [
+        "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se aprende a realizar operaciones aritméticas con los valores guardados en las variables.",
+        "Se resuelve el reto propuesto con los conocimientos logrados en las sesiones anteriores.",
+        "Matemáticas En esta guía tendrás la oportunidad de utilizar saberes previos en matemáticas, particularmente al realizar operaciones aritméticas con valores y al representar datos.",
+        "En la Guía 1 de grado 5º se aborda por primera vez el uso de MakeCode.",
+        "Si se requiere Esta guía es una adaptación de la ficha “Invernaderos” ,desarrollada en el 2020 por ACOFI para el programa Coding for Kids, en el marco del convenio 838 entre el Ministerio TIC, Computadores para Educar y el British Council, y editada en el marco de los convenios 764 de 2021 y 698/002 de 2022 suscritos entre el MEN, el Ministerio TIC y el British Council.",
+        "Nota EstudiantesGrado 6º Guía 3"
+      ],
+      "momentos_clase": {
+        "inicio": "Empieza por conocer el reto que te proponemos en esta guía, ver Anexo 1.1, y que deberás poder resolver en la sesión 5. Recuerda que este reto se resuelve al final y en esta guía aprenderás lo que requieres para hacerlo. En la primera guía de este grado ya trabajaste con el editor de MakeCode y con la programación en bloques, que es uno de los lenguajes de programación de la tarjeta micro:bit. Recordemos que esta es una tarjeta que tiene un peque",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    }
+  ]
+}

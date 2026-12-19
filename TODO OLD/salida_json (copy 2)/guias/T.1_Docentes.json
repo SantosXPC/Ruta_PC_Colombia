@@ -1,0 +1,217 @@
+{
+  "codigo_progresion": "T.1",
+  "archivo_pdf": "articles-411755_recurso_1.pdf",
+  "isbn": "978-958-52671-6-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Transición",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Nuestro cuerpo",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "T.1",
+    "ejes_tematicos": [
+      "Algoritmos, patrones, abstracción y descomposición"
+    ],
+    "tema_en_poster": "T.1 Nuestro cuerpo",
+    "descripcion_breve_poster": "Seguir instrucciones; Organizar por tamaños; Identiﬁcar ﬁguras por sus características.",
+    "items_literales_poster": [
+      "Seguir instrucciones",
+      "Organizar por tamaños",
+      "Identiﬁcar ﬁguras por sus características"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En las primeras 5 sesiones de esta guía se trabajan habilidades de reconocimiento de patrones y asociación",
+    "En la sesión 6 se propone realizar una actividad con los padres, las madres y personas que cuidan a sus estudiantes para darles a conocer los aprendizajes adquiridos en el proceso",
+    "Con las actividades de esta guía se espera progresar en los siguientes aprendizajes:"
+  ],
+  "resumen_de_la_guia": "Recuerdan las principales partes externas del cuerpo y realizan asociaciones entre prendas de vestir y las partes en las que se usan. Sesión 6 Sesión 2 Sesión 3 Sesión 4 Sesión 5 Identifican gestos de la cara asociados a algunas emociones y relacionan fotografías de rostros con la emoción que reflejan. Juegan a “Simón dice” para practicar seguir instrucciones y reconocen comandos de inicio. Siguen un procedimiento para organizarse en fila según su estatura y analizan el resultado respondiendo a preguntas. Hacen impresiones de pies y manos con pintura dactilar para construir un tablero gigante de bingo y, usando una ruleta que ilustra partes del cuerpo y colores, completan una lotería. Se propone una actividad con los padres, las madres y personas que cuidan de sus estudiantes con el fin de que compartan con su familia las actividades que han realizado.",
+  "secuencia_de_la_guia": [
+    "que se espera que pueda observar en sus estudiantes",
+    "Estos aprendizajes son fundamentales para el desarrollo del pensamiento computacional",
+    "Además, en cada guía se presentan como anexos una matriz con criterios de evaluación y observación (Anexo 0.1) y una matriz de observación de habilidades (Anexo 0.2)",
+    "Esta guía aborda el tema de patrones y clasificaciones, que se trabajan usualmente en este grado educativo",
+    "Igualmente, se trabaja lo que se denomina consciencia corporal, que es parte del desarrollo en estos niveles",
+    "A continuación, se listan algunos puntos de conexión con otras áreas: Matemáticas emergentes Patrones y secuencias: amplía las actividades de reconocimiento de patrones y secuencias para incluir conceptos matemáticos como la clasificación de objetos por formas, colores y tamaños",
+    "Conexiones con las dimensiones de desarrollo Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible",
+    "Muchos materiales pueden ser reemplazados con opciones similares",
+    "En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula",
+    "Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión",
+    "Preparación de materiales y actividades Lenguaje emergente Expresión de emociones: después de haber trabajado la sesión 2 y realizado el ejercicio de identificación de emociones, se puede invitar a sus estudiantes a crear historias cortas o dibujos que representen esas emociones, fomentando así la expresión verbal y escrita",
+    "Instrucciones verbales: las actividades de esta guía promueven el aprendizaje y el uso de nuevo vocabulario, lo que contribuirá a que sus estu- diantes sigan desarrollando su lenguaje oral",
+    "Es importante considerar que la articulación de los aprendizajes en esta guía con el currículo institucional es, según la ley, responsabilidad de cada institución educativa",
+    "Conexiones con las dimensiones de desarrollo"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Anexo Anexo 1. 1 cabeza, brazos, piernas, tronco. Esta sección corresponde al 40% de avance de la sesión 3 páginas Transición Guía 1 DocentesSesión 1 Continúe diciendo que hay otras partes del cuerpo que aún no han observado, por ejemplo, las manos o las orejas; luego, muéstrelas en el dibujo. Pida a sus estudiantes que se toquen las orejas y que le muestren sus manos. Finalmente, dirija la atención a la cara del dibujo. Pregunte a sus estudiantes: Escuche a sus estudiantes y luego entrégueles un espejo para que observen sus caras: Concluya esta parte recordando las partes de la cara: ojos, nariz, boca. Nota Tenga en cuenta que este no será el único espacio en que sus estudiantes aprendan sobre el cuerpo humano, así que no tome demasiado tiempo en explicar o recordar las principales partes. El objetivo de esta guía es aprovechar lo que sus estudiantes saben sobre el cuerpo para practicar habilidades de detección de patrones y abstracción, que les serán útiles en otras actividades, como las que tienen que ver con la computación. ¿Qué ven en la cara de nuestra silueta? ¿Reconocen algunas partes? ¿Pueden distinguir algunas partes? Muestre una gorra o un sombrero y pregunte: Continue diciendo:",
+  "lo_que_debemos_saber_modificado": "Anexo Anexo 1. 1 cabeza, brazos, piernas, tronco. Esta sección corresponde al 40% de avance de la sesión 3 páginas Transición Guía 1 DocentesSesión 1 Continúe diciendo que hay otras partes del cuerpo que aún no han observado, por ejemplo, las manos o las orejas; luego, muéstrelas en el dibujo. Pida a los estudiantes que se toquen las orejas y que le muestren sus manos. Finalmente, dirija la atención a la cara del dibujo. Pregunte a los estudiantes: Escuche a los estudiantes y luego entrégueles un espejo para que observen sus caras: Concluya esta parte recordando las partes de la cara: ojos, nariz, boca. Nota Tenga en cuenta que este no será el único espacio en que los estudiantes aprendan sobre el cuerpo humano, así que no tome demasiado tiempo en explicar o recordar las principales partes. El objetivo de esta guía es aprovechar lo que los estudiantes saben sobre el cuerpo para practicar habilidades de detección de patrones y abstracción, que les serán útiles en otras actividades, como las que tienen que ver con la computación. ¿Qué ven en la cara de nuestra silueta? ¿Reconocen algunas partes? ¿Pueden distinguir algunas partes? Muestre una gorra o un sombrero y pregunte: Continue diciendo:",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Validación y pilotaje Aprendizajes de la guía En las primeras 5 sesiones de esta guía se trabajan habilidades de reconocimiento de patrones y asociación. En la sesión 6 se propone realizar una actividad con los padres, las madres y personas que cuidan a sus estudiantes para darles a conocer los aprendizajes adquiridos en el proceso. Con las actividades de esta guía se espera progresar en los siguientes aprendizajes: Resumen de la guía Recuerdan las principales partes externas del cuerpo y realizan asociaciones entre prendas de vestir y las partes en las que se usan. Sesión 6 Sesión 2 Sesión 3 Sesión 4 Sesión 5 Identifican gestos de la cara asociados a algunas emociones y relacionan fotografías de rostros con la emoción que reflejan. Juegan a “Simón dice” para practicar seguir instrucciones y reconocen comandos de inicio. Siguen un procedimiento para organizarse en fila según su estatura y analizan el resultado respondiendo a preguntas. Hacen impresiones de pies y manos con pintura dactilar para construir un tablero gigante de bingo y, usando una ruleta que ilustra partes del cuerpo y colores, completan una lotería. Se propone una actividad con los padres, las madres y personas que cuidan de sus estudiantes con el fin de que compartan con su familia las actividades que han realizado.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Validación y pilotaje Aprendizajes de la guía En las primeras 5 sesiones de esta guía se trabajan habilidades de reconocimiento de patrones y asociación. En la sesión 6 se propone realizar una actividad con los padres, las madres y personas que cuidan a los estudiantes para darles a conocer los aprendizajes adquiridos en el proceso. Con las actividades de esta guía se espera progresar en los siguientes aprendizajes: Resumen de la guía Recuerdan las principales partes externas del cuerpo y realizan asociaciones entre prendas de vestir y las partes en las que se usan. Sesión 6 Sesión 2 Sesión 3 Sesión 4 Sesión 5 Identifican gestos de la cara asociados a algunas emociones y relacionan fotografías de rostros con la emoción que reflejan. Juegan a “Simón dice” para practicar seguir instrucciones y reconocen comandos de inicio. Siguen un procedimiento para organizarse en fila según su estatura y analizan el resultado respondiendo a preguntas. Hacen impresiones de pies y manos con pintura dactilar para construir un tablero gigante de bingo y, usando una ruleta que ilustra partes del cuerpo y colores, completan una lotería. Se propone una actividad con los padres, las madres y personas que cuidan de los estudiantes con el fin de que compartan con su familia las actividades que han realizado.",
+  "nota": "",
+  "evaluacion": "Dada la naturaleza de este grado de educación, no se proponen actividades explícitas de aprendizaje y evaluación en pensamiento computacional. Sin embargo, en cada actividad se mencionan desempeños o aprendizajes esperados que se espera que pueda observar en sus estudiantes. Estos aprendizajes son fundamentales para el desarrollo del pensamiento computacional. Además, en cada guía se presentan como anexos una matriz con criterios de evaluación y observación (Anexo 0.1) y una matriz de observación de habilidades (Anexo 0.2). Esta guía aborda el tema de patrones y clasificaciones, que se trabajan usualmente en este grado educativo. Igualmente, se trabaja lo que se denomina consciencia corporal, que es parte del desarrollo en estos niveles. A continuación, se listan algunos puntos de conexión con otras áreas: Matemáticas emergentes Patrones y secuencias: amplía las actividades de reconocimiento de patrones y secuencias para incluir conceptos matemáticos como la clasificación de objetos por formas, colores y tamaños. Conexiones con las dimensiones de desarrollo Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible. Muchos materiales pueden ser reemplazados con opciones similares. En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula. Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión.",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible. Muchos materiales pueden ser reemplazados con opciones similares. En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula. Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión. Preparación de materiales y actividades",
+  "adaptaciones": [
+    "4 páginas Transición Guía 1 DocentesSesión 1 Recomendación Si lo desea, puede ir construyendo un pequeño rincón en",
+    "Nota Tenga presente que las expresiones faciales son complejas y no",
+    "Transición Guía 1 DocentesSesión 3 Anexo Anexo 3. 1 1. Deberán hacer el movimiento o la acción que se",
+    "Nota 1. Si su grupo es numeroso puede resultar muy"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 6",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "que se espera que pueda observar en sus estudiantes",
+        "Estos aprendizajes son fundamentales para el desarrollo del pensamiento computacional",
+        "Además, en cada guía se presentan como anexos una matriz con criterios de evaluación y observación (Anexo 0.1) y una matriz de observación de habilidades (Anexo 0.2)",
+        "Esta guía aborda el tema de patrones y clasificaciones, que se trabajan usualmente en este grado educativo",
+        "Igualmente, se trabaja lo que se denomina consciencia corporal, que es parte del desarrollo en estos niveles",
+        "A continuación, se listan algunos puntos de conexión con otras áreas: Matemáticas emergentes Patrones y secuencias: amplía las actividades de reconocimiento de patrones y secuencias para incluir conceptos matemáticos como la clasificación de objetos por formas, colores y tamaños",
+        "Conexiones con las dimensiones de desarrollo Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible",
+        "Muchos materiales pueden ser reemplazados con opciones similares",
+        "En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula",
+        "Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión",
+        "Preparación de materiales y actividades Lenguaje emergente Expresión de emociones: después de haber trabajado la sesión 2 y realizado el ejercicio de identificación de emociones, se puede invitar a sus estudiantes a crear historias cortas o dibujos que representen esas emociones, fomentando así la expresión verbal y escrita",
+        "Instrucciones verbales: las actividades de esta guía promueven el aprendizaje y el uso de nuevo vocabulario, lo que contribuirá a que sus estu- diantes sigan desarrollando su lenguaje oral",
+        "Es importante considerar que la articulación de los aprendizajes en esta guía con el currículo institucional es, según la ley, responsabilidad de cada institución educativa",
+        "Conexiones con las dimensiones de desarrollo"
+      ],
+      "momentos_clase": {
+        "inicio": "Anexo Anexo 1. 1 cabeza, brazos, piernas, tronco. Esta sección corresponde al 40% de avance de la sesión 3 páginas Transición Guía 1 DocentesSesión 1 Continúe diciendo que hay otras partes del cuerpo que aún no han observado, por ejemplo, las manos o las orejas; luego, muéstrelas en el dibujo. Pida a sus estudiantes que se toquen las orejas y que le muestren sus manos. Finalmente, dirija la atención a la cara del dibujo. Pregunte a sus estudiante",
+        "desarrollo": "Esta sección corresponde al 80% de avance de la sesión Ahora que ya han recordado las principales partes del cuerpo es el momento de realizar nuestra actividad de hoy. ¿En qué parte del cuerpo debería usar este objeto? Juegue un poco intentándolo poner en sus pies o en su tronco, luego pida a un(a) estudiante que le muestre en dónde debería ir el sombrero. Diga: Sí. El sombrero va en la cabeza. Transición Guía 1 DocentesSesión 1 Muestre la hoja d",
+        "cierre": "Patrones: elementos recurrentes, que se repiten una y otra vez. Glosario Transición Guía 1 DocentesSesión 1 Reconocer patrones de gestos de la cara y asociarlos con emociones. 40% 40% 20% Aprendizajes esperados Duración sugerida Tarjetas"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [
+          "2Sesión Guía 1Transición Reúna a sus estudiantes en un semicírculo y empiece la sesión con una ronda que hable de las partes de la cara",
+          "Puede usar la canción “mi carita redondita”, o cualquier otra ronda que conozca y sirva para enfocar a sus estudiantes en su cara",
+          "Luego de cantar la ronda, explíqueles que seguirán hablando del cuerpo y que, en esta ocasión, se enfocarán en la cara",
+          "Recuerden juntos las partes de la cara mientras se van tocando los ojos, la nariz y la boca",
+          "Indique que las personas usamos nuestra cara para manifestar nuestras emociones y, podemos saber cómo se siente alguien observando sus ojos, nariz o boca",
+          "Esta sección corresponde al 40% de avance de la sesión"
+        ],
+        "material_por_grupo": [
+          "Una copia del Anexo 1.2 por cada grupo de 2 a 3 estudiantes Opcional: un espejo y prendas de vestir como un sombrero o guantes 40% Guía 1Transición Empiece la sesión reuniendo a sus estudiantes en un semicírculo, en lo posible sentados en el suelo",
+          "Muestre una silueta como la que se observa en el Anexo 1.1 o, si lo prefiere, haga una silueta de tamaño real usando un pliego de papel y pidiendo a un(a) estudiante que se acueste en el piso para hacer el contorno",
+          "Pregunte a sus estudiantes qué pueden ver, si le dicen que es un(a) niño(a), invíteles a compartir cómo lo supieron",
+          "Dirija la atención a las principales partes externas del cuerpo, empezando por la cabeza",
+          "Señale una parte del dibujo y pregunte a sus estudiantes si saben cómo se llama esa parte del cuerpo",
+          "Cuando lo mencionen, repita la palabra lentamente para ir consolidando el vocabulario",
+          "Continúe haciendo lo mismo con las otras partes externas del cuerpo de manera general: brazos, piernas, tronco",
+          "Luego de que hayan revisado la silueta, invite a sus estudiantes a reconocer las diferentes partes en sus propios cuerpos",
+          "Para esto, usted dirá una palabra y ellos deberán tocar con sus manos la parte que corresponde: Vaya diciendo en diferente orden las palabras: Puede incluso repetir algunas de las palabras para que sus estudiantes reflexionen sobre el significado de la palabra antes de tocarse el cuerpo",
+          "Después de practicar con las partes del cuerpo concluya sobre el hecho de que todas las personas tienen cabeza y tronco, y la mayoría tienen dos brazos y dos piernas."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo\n0.1",
+        "Anexo 0.2",
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 3.1",
+        "Anexo 4.1",
+        "Anexo 5.1"
+      ]
+    }
+  ]
+}

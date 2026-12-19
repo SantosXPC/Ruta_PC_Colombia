@@ -1,0 +1,29 @@
+{
+  "codigo": "3.0",
+  "titulo": "Guía introductoria a la colección de grado 3°",
+  "saberes_previos_requeridos": [
+    "Verificar las comprensiones y habilidades previas de los estudiantes según las recomendaciones de guías previas o esquemas del Anexo C.",
+    "Asegurar que los estudiantes cuenten con el nivel básico de desarrollo acorde con los grados anteriores en lectura, lógica básica y destrezas motrices para el manejo de dispositivos o materiales concretos."
+  ],
+  "resumen_de_la_guia": "Guía introductoria o Guía 0 orientada a docentes para el grado 3°, que fomenta buenas prácticas de enseñanza y pensamiento computacional. Presenta la estructura de la colección de grado 3°, recomendaciones pedagógicas sobre actividades conectadas y desconectadas, el ciclo Usa-Modifica-Crea (UMC), estrategias de gestión de aula, evaluación formativa, diferenciación (estrategia RTI), cierre de brechas de género e inclusión, e incluye los anexos de matrices de evaluación, aprendizajes, progresión y tecnologías.",
+  "aprendizajes": [
+    "Reconocer el lenguaje de programación en bloques en Scratch.",
+    "Desarrollar el pensamiento algorítmico y de descomposición de problemas.",
+    "Comprender la importancia de la seguridad en línea, privacidad y contraseñas seguras.",
+    "Clasificar objetos y utilizar bases de datos ramificadas con preguntas de sí y no."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Guía introductoria orientativa (Estructurada para docentes)",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Orientación metodológica y pedagógica general para el docente.",
+      "desarrollo": "Presentación general de la colección de grado 3°, la estructura de las sesiones de trabajo (Inicio, Desarrollo y Cierre), metodologías como Usa-Modifica-Crea (UMC), estrategias de gestión de aula, evaluación formativa, diferenciación y fomento de la equidad de género."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Autoría: Alex González Jurado, Arlet Orozco Marbello, Harry Luque Camargo, Isabella Estrada Reyes, Lucio Chávez Mariño, Margarita Gómez Sarmiento, Mariana Arboleda Flórez, Mauricio Duque Escobar, Paola González Valcárcel, Rafael Amador Rodríguez, Rocío Cardona Gómez, Saray Piñerez Zambrano, Yimzay Molina Ramo.",
+    "Instituciones de apoyo: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), Ministerio de Educación Nacional, British Council, British Computer Society (BCS) y Asociación Colombiana de Facultades de Ingeniería (ACOFI).",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "ISBN: 978-628-7934-36-8"
+  ]
+}

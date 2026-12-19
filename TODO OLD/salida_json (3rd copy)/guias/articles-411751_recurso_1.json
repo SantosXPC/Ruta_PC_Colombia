@@ -1,0 +1,70 @@
+{
+  "guia_id": "2.3",
+  "archivo_pdf": "articles-411751_recurso_1.pdf",
+  "isbn": "978-628-7934-24-5",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 2°",
+  "grado_numerico": 2,
+  "guia": "Guía 3",
+  "guia_numerico": 3,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Una fiesta de cumpleaños",
+  "identificacion_de-los_aprendizajes": [
+    "PD"
+  ],
+  "ejes_tematicos": [
+    "Prácticas de datos"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Construir tablas",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    },
+    {
+      "tema": "Construir pictogramas",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    },
+    {
+      "tema": "Construir gráficas",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    },
+    {
+      "tema": "Usar marcas de conteo",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    },
+    {
+      "tema": "Interpretar gráficas de barras",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "2.2",
+        "grado": "Grado 2°",
+        "titulo": "Las misiones: Nuevos lenguajes"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "2.4",
+        "grado": "Grado 2°",
+        "titulo": "Animando historias"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

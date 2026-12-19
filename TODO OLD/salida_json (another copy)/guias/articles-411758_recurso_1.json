@@ -1,0 +1,55 @@
+{
+  "guia_id": "3.3",
+  "archivo_pdf": "articles-411758_recurso_1.pdf",
+  "isbn": "978-628-7934-38-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 3°",
+  "grado_numerico": 3,
+  "guia": "Guía 3",
+  "guia_numerico": 3,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Por las ramas",
+  "identificacion_de-los_aprendizajes": [
+    "PD"
+  ],
+  "ejes_tematicos": [
+    "Prácticas de datos"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Hacer clasificaciones binarias",
+      "nivel": null,
+      "subtema_canonico": "clasificacion_patrones"
+    },
+    {
+      "tema": "Organizar según criterios",
+      "nivel": null,
+      "subtema_canonico": "clasificacion_patrones"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "3.2",
+        "grado": "Grado 3°",
+        "titulo": "El lado creativo"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "3.4",
+        "grado": "Grado 3°",
+        "titulo": "Te cuento"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

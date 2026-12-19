@@ -1,0 +1,69 @@
+{
+  "guia_id": "11.1",
+  "archivo_pdf": "articles-411815_recurso_1.pdf",
+  "isbn": "978-628-7935-37-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 11°",
+  "grado_numerico": 11,
+  "guia": "Guía 1",
+  "guia_numerico": 1,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "IA en el día a día",
+  "identificacion_de-los_aprendizajes": [
+    "IA",
+    "SMD",
+    "EAP"
+  ],
+  "ejes_tematicos": [
+    "Inteligencia artificial",
+    "Seguridad en el mundo digital",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "IA generativa",
+      "nivel": null,
+      "subtema_canonico": "inteligencia_artificial"
+    },
+    {
+      "tema": "Implicaciones IA",
+      "nivel": null,
+      "subtema_canonico": "inteligencia_artificial"
+    },
+    {
+      "tema": "Limitaciones IA",
+      "nivel": null,
+      "subtema_canonico": "inteligencia_artificial"
+    },
+    {
+      "tema": "Rol hombres y mujeres en STEM",
+      "nivel": null,
+      "subtema_canonico": "equidad_brechas_stem"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "10.6",
+        "grado": "Grado 10°",
+        "titulo": "Evaluación y proyectos"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "11.2",
+        "grado": "Grado 11°",
+        "titulo": "Los datos del mundo"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

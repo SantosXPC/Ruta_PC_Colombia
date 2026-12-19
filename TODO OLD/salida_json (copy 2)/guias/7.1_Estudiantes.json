@@ -1,0 +1,247 @@
+{
+  "codigo_progresion": "7.1",
+  "archivo_pdf": "articles-411784_recurso_1.pdf",
+  "isbn": "978-628-7934-84-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 7°",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Domina las condiciones",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "7.1",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "7.1 Domina las condiciones",
+    "descripcion_breve_poster": "N1 Scratch; N2 Condicionales.",
+    "items_literales_poster": [
+      "N1 Scratch",
+      "N2 Condicionales"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía presenta cinco sesiones de trabajo dedicadas al aprendizaje de condicionales simples, dobles y anidados, así como al uso de los operadores lógicos “y” (AND) y “o” (OR) para optimizar la ejecución de algoritmos que controlan objetos en el entorno de programación Scratch",
+    "Incluye actividades tanto teóricas como prácticas, utilizando Scratch para aplicar condicionales y operadores lógicos en la creación de videojuegos",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Usar condicionales simples, dobles y anidados dentro de bucles para controlar el flujo de un programa. Seleccionar y establecer rangos en secuencias numéricas para realizar acciones específicas. Diseñar, depurar y optimizar algoritmos mediante el uso de operadores lógicos AND y OR, agrupando condiciones para determinar diferentes acciones. Lógica, programación y depuración Se introducen los conceptos de condicionales simples y dobles mediante actividades prácticas. Se aplican condicionales dentro de bucles “por siempre” y “repetir hasta que”, observando cómo una o dos acciones pueden depender de una sola condición. Sesión 2 Se explora el uso de condicionales anidados. Se establecen situaciones donde una acción depende de varias condiciones. Se trabaja con ejemplos de la vida real para entender el flujo anidado de datos tratados en variables.",
+  "secuencia_de_la_guia": [
+    "Elige la opción de respuesta que mejor describa lo que alcanzaste. ¿Puedes usar condicionales simples para cuando solo ocurre un evento o acción que dependa de la respuesta afirmativa o negativa a una pregunta en Scratch? Sí Parcialmente Aún no ¿Puedes hacer que sucedan uno o dos eventos o acciones diferentes en Scratch dependiendo de la respuesta afirmativa o negativa de un condicional? Sí Parcialmente No ¿Puedes usar condicionales entre ciclos para que una o varias acciones se repitan de acuerdo con el resultado de la respuesta afirmativa o negativa de dichos condicionales? Sí Parcialmente No Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+    "Luego, discute con tus compañeras y compañeros de grupo lo que se hizo en cada momento de la actividad y el rol al que correspondía",
+    "Si todavía te quedan dudas, consúltale a tu docente",
+    "Sesión 1 Estudiantes Condicionales simples Condicionales dobles ¿Se ejecutan dos acciones de acuerdo a la respuesta a la pregunta condicional? Continúa con la secuencia de programación o finaliza",
+    "Continúa con la secuencia de programación o finaliza",
+    "Se ejecuta la acción en caso que la respuesta sea afirmativa",
+    "Se ejecuta la acción en caso que la respuesta sea negativa. ¿Solamente una acción depende de la respuesta a la pregunta condicional? Ahora revisa lo que has aprendido y pregúntate, ¿en qué te servirá para resolver el reto que se plantea en el Anexo 1.1? Sesión 1 Estudiantes Usar condicionales anidados para ejecutar más de dos acciones específicas en Scratch",
+    "Identificar situaciones donde una acción depende de varias condiciones",
+    "Implementar ejemplos prácticos que requieran el uso de condicionales anidados",
+    "Anexos 2.1, 2.2 y 2.3",
+    "Dispositivo con acceso a Scratch",
+    "Aprendizajes esperados",
+    "Elige la opción de respuesta que mejor describa lo que alcanzaste",
+    "Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+    "Si todavía te quedan dudas, consúltale a tu docente. ¿Puedes utilizar condicionales anidados para ejecutar acciones que dependan de más de un condicional? Sí Parcialmente Aún no ¿Puedes programar juegos sencillos en Scratch en los que se evalúen resultados a través de condicionales anidados? Sí Parcialmente Aún no ¿Puedes seguir secuencias de programación que involucran condicionales anidados descritos desde diagramas de flujo? Sí Parcialmente Aún no Sesión 2 Estudiantes ¿Cuándo usar condicionales simples, dobles o anidados? Revisa el reto para examinar en dónde te servirá lo que has aprendido",
+    "Condicional De la respuesta afirmativa de este depende ejecutar una sola acción",
+    "De la respuesta de este depende ejecutar dos acciones diferentes",
+    "De la respuesta de este depende ejecutar más de dos acciones diferentes",
+    "Condicional simple Condicional doble Condicional anidado Sesión 2 Estudiantes 30% 60% 10% Aprendizajes esperados",
+    "Te proponemos revisar la relación entre los aprendizajes logrados en esta sesión y el reto: ¿en qué te servirán? En este punto te recomendamos realizar un gráfico o esquema con los aprendizajes logrados. ¿Puedes utilizar condicionales anidados para establecer rangos en secuencias numéricas? Sí Parcialmente Aún no ¿Puedes utilizar condicionales anidados para establecer rangos en el plano cartesiano? Sí Parcialmente No ¿Puedes crear programas en Scratch que contemplen la evaluación de una o más variables numéricas con el uso de condicionales anidados para ejecutar acciones de acuerdo con rangos? Sí Parcialmente No Sesión 3 Estudiantes 20% 40% 40% Aprendizajes esperados",
+    "En este punto te recomendamos realizar un gráfico o esquema con los aprendizajes logrados",
+    "Esto te ayudará a aprender más. ¿Puedes reconocer situaciones cotidianas donde se encuentra implícito el uso de operadores lógicos? Sí Parcialmente Aún no ¿Puedes desanidar condicionales anidados con el uso del operador lógico AND (Y)? Sí Parcialmente Aún no ¿Puedes optimizar la programación de rangos en Scratch reemplazando el uso de condicionales anidados por el operador lógico AND (Y)? Sí Parcialmente Aún no Sesión 4 Estudiantes Utilizar los aprendizajes logrados para resolver el reto planteado",
+    "Utilizar el operador OR (O) y AND (Y) para establecer rangos bidimensionales que dependen de dos secuencias numéricas",
+    "Hacer programas simultáneos entre objetos y fondos en Scratch a través del envío de mensajes",
+    "Programar un juego de clasificación de objetos de acuerdo con sus atributos a través de rangos bidimensionales",
+    "Anexo 1.1",
+    "Aprendizajes esperados 20% 40% 40%",
+    "Elige la opción de respuesta que mejor describa lo que alcanzaste. ¿Puedes utilizar los aprendizajes logrados para resolver el reto planteado? Sí Parcialmente Aún no Sesión 5 Estudiantes Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+    "Igualmente, te invitamos a elaborar un esquema de lo que aprendiste esta sesión",
+    "Recuerda que el esquema puede mostrar definiciones, conexiones entre conceptos o simplemente ejemplos. 2 ¿Puedes establecer rangos por más de una secuencia numérica con el uso de AND y OR? Sí Parcialmente Aún no ¿Puedes programar simultáneamente objetos y fondos en Scratch al enviar mensajes entre ellos? Sí Parcialmente Aún no ¿Puedes aplicar lo aprendido en la creación de juegos y aplicaciones? Sí Parcialmente Aún no Sesión 5 Estudiantes Anexo 1.1 Reto El zodíaco utilizado por astrólogas y astrólogos es, esencialmente, de origen caldeo",
+    "Fue evolucionando de forma muy gradual y a menudo fortuita durante los dos milenios que precedieron a nuestra era, con aportes de numerosas civilizaciones (Mesopotamia, Babilonia, Grecia, Roma, Persia, entre otras), todas ellas con la necesidad de encontrar en lo que se veía en el firmamento una relación con las creencias del momento y de crear calendarios",
+    "Interesarse por esta construcción lenta y progresiva, y buscar Entre el 21 de marzo y el 19 de abril Aries Entre el 20 de abril y el 20 de mayo Tauro Entre el 21 de mayo y el 20 de junio Géminis Entre el 21 de junio y el 22 de julio Cáncer Entre el 23 de julio y el 22 de agosto Leo Entre el 23 de agosto y el 22 de septiembre Virgo Entre el 23 de septiembre y el 23 de octubre Libra Entre el 24 de octubre y el 20 de noviembre Escorpión Entre el 22 de noviembre y el 21 de diciembre Sagitario Entre el 22 de diciembre y el 19 de enero Capricornio Entre el 20 de enero y el 18 de febrero Acuario Entre el 19 de febrero y el 20 de marzo Piscis las razones que impulsaron a la humanidad a modificar y perfeccionar el modelo establecido según los conocimientos de la época, ayuda a poner en perspectiva las afirmaciones no científicas de la astrología",
+    "Cada signo del zodíaco se asocia a imágenes imaginarias en el firmamento que se asemejan a figuras",
+    "Existen y han existido muchos horóscopos, esta actividad utiliza el denominado occidental, pero se pueden mencionar otros como el chino, el maya, el azteca o el árabe, entre muchos otros",
+    "Tu reto es construir un programa que le permita saber a cada persona, sabiendo su mes y día de nacimiento, qué signo le corresponde según esta tradición del horóscopo occidental",
+    "La siguiente tabla muestra la asignación del signo en los horóscopos actuales: Anexos Estudiantes Anexo 2.1 Cartas “Adivina el número secreto” 4 4 4 4 4 4 4 4 4 4 Anexos Estudiantes Anexo 2.2 Código “Adivina el número secreto” repetir hasta que al presionar /f_ijar aNumero secreto elegir numero al azar entre preguntar y esperarIngresa el primer número 1 5y suma Numero secreto= Suposición Numero secreto< /f_ijar a respuestaSuposición si entonces decir durante segundosTu suposición es mayor o igual al número secreto 3 preguntar y esperarIngresa un segundo número para sumárselo a tu suposición /f_ijar a respuesta /f_ijar asuma Suposición Numero2+ Numero2 si nosi si no si no suma Numero secreto entonces= decir durante segundos¡La suma de ambos números es igual al número secreto! 3 decir durante segundos¡No! La suma de tu suposición y el segundo número no es igual al número secreto",
+    "Sigue intentando 5 decir durante segundosTu suposición es mayor o igual al número secreto 5 decir durante segundosMuy bien adivinaste el número secreto es: 5 decir Numero secreto Anexos Estudiantes Anexo 2.3 Diagrama de flujo - “Adivina el número secreto” ¿Suma es igual que al número secreto? ¿Suma es mayor al número secreto? La suma de los tres números es mayor al número secreto. ¡Vuelve a intentarlo! ¿Suma es igual al número secreto? Tu suposición es mayor al número secreto, vuelve a intentarlo La suma de los tres números es menor al número secreto",
+    "Vuelve a intentarlo ¡La suma de los tres números es igual al número secreto! La suma de los dos números es menor al número secreto",
+    "Ingresa un tercer número para agregarlo a la suma de ambos números Suma es igual a la suma de los tres números Suma es igual a 0 Suma es igual a 0 Suma es igual a 0 Adivinaste a la primera Anexos Estudiantes Tu suposición es menor que el número secreto El número secreto es número al azar entre 1 y 10 Ingresa tu suposición Suma es igual a la suposición más la Suma Muy bien, adivinaste el número secreto es: Número secreto Ingresa un segundo número para sumárselo a tu suposición Suma es igual a la suma de la suposición más el segundo número La suma de los números es mayor al número secreto. ¡Vuelve a intentarlo! Suma es igual a 0 ¡La suma de ambos números es igual al número secreto! Suma es Igual a 0 ¿Suma es igual al número secreto? ¿Suma es menor que El número secreto? ¿Suma es igual que al número secreto? ¿Suma es mayor al número secreto? Anexos Estudiantes Apoya:"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Anexo 1. 1 Anexo Puede ingresar al aula ¿La estudiante tiene el uniforme correcto? Sesión 1 Estudiantes Si la estudiante tiene el uniforme correcto, entonces puede entrar directamente al aula; si no, entonces recibirá un llamado de atención antes de ingresar al aula. Por otra parte, los condicionales simples y dobles también se aplican a los bucles o ciclos de repetición. Por ejemplo, se pueden repetir acciones relacionadas con un condicional. Analiza el comportamiento de las puertas automáticas de los centros comerciales, que funcionan permanentemente sin asistencia humana. Si la puerta detecta personas, entonces la puerta se abre; si no, entonces la puerta se cierra. En este caso esta instrucción solamente se estaría ejecutando una sola vez. Si queremos que la puerta funcione permanentemente deberemos combinar el condicional con el bucle o ciclo “Por siempre”, como se ve en la Figura 1. Por siempre Si la puerta detecta personas, entonces la puerta se abre; si no, entonces la puerta se cierra. Estos condicionales, al igual que los condicionales simples, se pueden expresar de la siguiente manera ¿La estudiante tiene el uniforme correcto? Recibirá un llamado de atención antes de ingresar al aula Puede ingresar directamente al aula A este tipo de condicionales se les conoce como condicionales simples y son aquellos a los que, frente a una pregunta de sí o “no” únicamente tienen consecuencia o acción en el caso de que la respuesta sea afirmativa. Por otra parte, existen las condicionales dobles, en cuyo caso también se toma acción cuando la respuesta es negativa. Sesión 1 Estudiantes Figura 1. Diagrama de flujo para detector de personas Figura 2. Bloques de control “repetir” y “por siempre” Sonido Control Eventos Control Sensores Operadores Variables esperar 1 segundos repetir 10 por siempre repetir hasta que al presionar por siempre al presionar ¿tocando entonces?Abby ¿tocando ?Abby si si no cambiar disfraz a Puerta_abierta cambiar disfraz a Puerta_cerrada el puntero del ratón el borde Abby al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 apuntar en dirección 90 apuntar en dirección 90 repetir hasta que ¿tocando ?Apple si ¿tecla presionada? entonces/f_lecha arriba decir durante segundos¡GANASTE! 5 apuntar en dirección 0 pasos10mover Nota Se deberán conformar grupos de acuerdo a los recursos disponibles para acceder a Scratch. ¿La puerta detecta persona? Por siempre Abre la puerta Cierra la puerta Vamos a programar este ejemplo usando Scratch, donde usaremos los ciclos “Repetir” y “Por siempre”, como se muestra en la Figura 2. Sesión 1 Estudiantes Nota Ubica la pregunta condicional en la paleta de sensores. Usa el enlace o el QR que se encuentra a la izquierda. Una vez abierto Scratch encontrarás dos objetos: “Abby” y “Puerta”. Haz clic en el objeto “Puerta” e introduce el código que se ve en la Figura 3. Tan pronto introduzcas el código haz clic en la bandera verde. Posteriormente, usando el ratón arrastra hacia la puerta a Abby y suéltala. ¿Qué ocurre con la puerta cuando Abby la toca? ¿Qué ocurre con la puerta cuando Abby deja de tocarla? ¿Qué ocurre con la puerta cuando eliminamos de la programación el ciclo “Por siempre” y solo dejamos la condicional? ¿Sigue funcionando el programa? Enlace Acceso a Scratch. Sonido Control Eventos Control Sensores Operadores Variables esperar 1 segundos repetir 10 por siempre repetir hasta que al presionar por siempre al presionar ¿tocando entonces?Abby ¿tocando ?Abby si si no cambiar disfraz a Puerta_abierta cambiar disfraz a Puerta_cerrada el puntero del ratón el borde Abby al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 apuntar en dirección 90 apuntar en dirección 90 repetir hasta que ¿tocando ?Apple si ¿tecla presionada? entonces/f_lecha arriba decir durante segundos¡GANASTE! 5 apuntar en dirección 0 pasos10mover Figura 3. Programación para abrir puerta al tocar Figura 4. Ícono de Abby y puerta Sesión 1 Estudiantes Figura 5. Elección de objeto en Scratch Organízate en grupos, siguiendo las recomendaciones de tu docente. En grupos, van a usar Scratch para controlar, con condicionales, un gato que atrapa una manzana. Una parte la harán siguiendo instrucciones y luego deberán completar el código para conseguir que el programa funcione correctamente. Sigan las instrucciones y, luego, hagan las variaciones sugeridas al código. Instrucciones: en grupo, utilicen el ciclo “Repetir hasta que” para hacer un juego en Scratch donde apliquen lo aprendido. Crear un nuevo proyecto desde Scratch siguiendo la ruta Archivo Nuevo. Elegir un nuevo objeto, por ejemplo, Gato 2 “Cat 2”, como se ve en la Figura 5. Eliminar el gato “Objeto 1” que viene por defecto.",
+  "lo_que_debemos_saber_modificado": "Anexo 1. 1 Anexo Puede ingresar al aula ¿La estudiante tiene el uniforme correcto? Sesión 1 Estudiantes Si la estudiante tiene el uniforme correcto, entonces puede entrar directamente al aula; si no, entonces recibirá un llamado de atención antes de ingresar al aula. Por otra parte, los condicionales simples y dobles también se aplican a los bucles o ciclos de repetición. Por ejemplo, se pueden repetir acciones relacionadas con un condicional. Analiza el comportamiento de las puertas automáticas de los centros comerciales, que funcionan permanentemente sin asistencia humana. Si la puerta detecta personas, entonces la puerta se abre; si no, entonces la puerta se cierra. En este caso esta instrucción solamente se estaría ejecutando una sola vez. Si queremos que la puerta funcione permanentemente deberemos combinar el condicional con el bucle o ciclo “Por siempre”, como se ve en la Figura 1. Por siempre Si la puerta detecta personas, entonces la puerta se abre; si no, entonces la puerta se cierra. Estos condicionales, al igual que los condicionales simples, se pueden expresar de la siguiente manera ¿La estudiante tiene el uniforme correcto? Recibirá un llamado de atención antes de ingresar al aula Puede ingresar directamente al aula A este tipo de condicionales se les conoce como condicionales simples y son aquellos a los que, frente a una pregunta de sí o “no” únicamente tienen consecuencia o acción en el caso de que la respuesta sea afirmativa. Por otra parte, existen las condicionales dobles, en cuyo caso también se toma acción cuando la respuesta es negativa. Sesión 1 Estudiantes Figura 1. Diagrama de flujo para detector de personas Figura 2. Bloques de control “repetir” y “por siempre” Sonido Control Eventos Control Sensores Operadores Variables esperar 1 segundos repetir 10 por siempre repetir hasta que al presionar por siempre al presionar ¿tocando entonces?Abby ¿tocando ?Abby si si no cambiar disfraz a Puerta_abierta cambiar disfraz a Puerta_cerrada el puntero del ratón el borde Abby al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 apuntar en dirección 90 apuntar en dirección 90 repetir hasta que ¿tocando ?Apple si ¿tecla presionada? entonces/f_lecha arriba decir durante segundos¡GANASTE! 5 apuntar en dirección 0 pasos10mover Nota Se deberán conformar grupos de acuerdo a los recursos disponibles para acceder a Scratch. ¿La puerta detecta persona? Por siempre Abre la puerta Cierra la puerta Vamos a programar este ejemplo usando Scratch, donde usaremos los ciclos “Repetir” y “Por siempre”, como se muestra en la Figura 2. Sesión 1 Estudiantes Nota Ubica la pregunta condicional en la paleta de sensores. Usa el enlace o el QR que se encuentra a la izquierda. Una vez abierto Scratch encontrarás dos objetos: “Abby” y “Puerta”. Haz clic en el objeto “Puerta” e introduce el código que se ve en la Figura 3. Tan pronto introduzcas el código haz clic en la bandera verde. Posteriormente, usando el ratón arrastra hacia la puerta a Abby y suéltala. ¿Qué ocurre con la puerta cuando Abby la toca? ¿Qué ocurre con la puerta cuando Abby deja de tocarla? ¿Qué ocurre con la puerta cuando eliminamos de la programación el ciclo “Por siempre” y solo dejamos la condicional? ¿Sigue funcionando el programa? Enlace Acceso a Scratch. Sonido Control Eventos Control Sensores Operadores Variables esperar 1 segundos repetir 10 por siempre repetir hasta que al presionar por siempre al presionar ¿tocando entonces?Abby ¿tocando ?Abby si si no cambiar disfraz a Puerta_abierta cambiar disfraz a Puerta_cerrada el puntero del ratón el borde Abby al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 al presionar ir a x: y:0 0 apuntar en dirección 90 apuntar en dirección 90 repetir hasta que ¿tocando ?Apple si ¿tecla presionada? entonces/f_lecha arriba decir durante segundos¡GANASTE! 5 apuntar en dirección 0 pasos10mover Figura 3. Programación para abrir puerta al tocar Figura 4. Ícono de Abby y puerta Sesión 1 Estudiantes Figura 5. Elección de objeto en Scratch Organízate en grupos, siguiendo las recomendaciones de tu docente. En grupos, van a usar Scratch para controlar, con condicionales, un gato que atrapa una manzana. Una parte la harán siguiendo instrucciones y luego deberán completar el código para conseguir que el programa funcione correctamente. Sigan las instrucciones y, luego, hagan las variaciones sugeridas al código. Instrucciones: en grupo, utilicen el ciclo “Repetir hasta que” para hacer un juego en Scratch donde apliquen lo aprendido. Crear un nuevo proyecto desde Scratch siguiendo la ruta Archivo Nuevo. Elegir un nuevo objeto, por ejemplo, Gato 2 “Cat 2”, como se ve en la Figura 5. Eliminar el gato “Objeto 1” que viene por defecto.",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía presenta cinco sesiones de trabajo dedicadas al aprendizaje de condicionales simples, dobles y anidados, así como al uso de los operadores lógicos “y” (AND) y “o” (OR) para optimizar la ejecución de algoritmos que controlan objetos en el entorno de programación Scratch. Incluye actividades tanto teóricas como prácticas, utilizando Scratch para aplicar condicionales y operadores lógicos en la creación de videojuegos. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Usar condicionales simples, dobles y anidados dentro de bucles para controlar el flujo de un programa. Seleccionar y establecer rangos en secuencias numéricas para realizar acciones específicas. Diseñar, depurar y optimizar algoritmos mediante el uso de operadores lógicos AND y OR, agrupando condiciones para determinar diferentes acciones. Lógica, programación y depuración Se introducen los conceptos de condicionales simples y dobles mediante actividades prácticas. Se aplican condicionales dentro de bucles “por siempre” y “repetir hasta que”, observando cómo una o dos acciones pueden depender de una sola condición. Sesión 2 Se explora el uso de condicionales anidados. Se establecen situaciones donde una acción depende de varias condiciones. Se trabaja con ejemplos de la vida real para entender el flujo anidado de datos tratados en variables.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía presenta cinco sesiones de trabajo dedicadas al aprendizaje de condicionales simples, dobles y anidados, así como al uso de los operadores lógicos “y” (AND) y “o” (OR) para optimizar la ejecución de algoritmos que controlan objetos en el entorno de programación Scratch. Incluye actividades tanto teóricas como prácticas, utilizando Scratch para aplicar condicionales y operadores lógicos en la creación de videojuegos. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Usar condicionales simples, dobles y anidados dentro de bucles para controlar el flujo de un programa. Seleccionar y establecer rangos en secuencias numéricas para realizar acciones específicas. Diseñar, depurar y optimizar algoritmos mediante el uso de operadores lógicos AND y OR, agrupando condiciones para determinar diferentes acciones. Lógica, programación y depuración Se introducen los conceptos de condicionales simples y dobles mediante actividades prácticas. Se aplican condicionales dentro de bucles “por siempre” y “repetir hasta que”, observando cómo una o dos acciones pueden depender de una sola condición. Sesión 2 Se explora el uso de condicionales anidados. Se establecen situaciones donde una acción depende de varias condiciones. Se trabaja con ejemplos de la vida real para entender el flujo anidado de datos tratados en variables.",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": 10,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Elige la opción de respuesta que mejor describa lo que alcanzaste. ¿Puedes usar condicionales simples para cuando solo ocurre un evento o acción que dependa de la respuesta afirmativa o negativa a una pregunta en Scratch? Sí Parcialmente Aún no ¿Puedes hacer que sucedan uno o dos eventos o acciones diferentes en Scratch dependiendo de la respuesta afirmativa o negativa de un condicional? Sí Parcialmente No ¿Puedes usar condicionales entre ciclos para que una o varias acciones se repitan de acuerdo con el resultado de la respuesta afirmativa o negativa de dichos condicionales? Sí Parcialmente No Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+        "Luego, discute con tus compañeras y compañeros de grupo lo que se hizo en cada momento de la actividad y el rol al que correspondía",
+        "Si todavía te quedan dudas, consúltale a tu docente",
+        "Sesión 1 Estudiantes Condicionales simples Condicionales dobles ¿Se ejecutan dos acciones de acuerdo a la respuesta a la pregunta condicional? Continúa con la secuencia de programación o finaliza",
+        "Continúa con la secuencia de programación o finaliza",
+        "Se ejecuta la acción en caso que la respuesta sea afirmativa",
+        "Se ejecuta la acción en caso que la respuesta sea afirmativa",
+        "Se ejecuta la acción en caso que la respuesta sea negativa. ¿Solamente una acción depende de la respuesta a la pregunta condicional? Ahora revisa lo que has aprendido y pregúntate, ¿en qué te servirá para resolver el reto que se plantea en el Anexo 1.1? Sesión 1 Estudiantes Usar condicionales anidados para ejecutar más de dos acciones específicas en Scratch",
+        "Identificar situaciones donde una acción depende de varias condiciones",
+        "Implementar ejemplos prácticos que requieran el uso de condicionales anidados",
+        "Anexos 2.1, 2.2 y 2.3",
+        "Dispositivo con acceso a Scratch",
+        "Aprendizajes esperados"
+      ],
+      "momentos_clase": {
+        "inicio": "Anexo 1. 1 Anexo Puede ingresar al aula ¿La estudiante tiene el uniforme correcto? Sesión 1 Estudiantes Si la estudiante tiene el uniforme correcto, entonces puede entrar directamente al aula; si no, entonces recibirá un llamado de atención antes de ingresar al aula. Por otra parte, los condicionales simples y dobles también se aplican a los bucles o ciclos de repetición. Por ejemplo, se pueden repetir acciones relacionadas con un condicional. An",
+        "desarrollo": "Conectadas Esta sección corresponde al 80% de avance de la sesión Sesión 1 Estudiantes En la pestaña código del objeto Gato 2 “Cat 2” vayan a la paleta “Eventos” y arrastren al lienzo de programación la opción “al presionar bandera verde”. Ir a la paleta “Movimiento” y fijar la posición de “Cat 2” en el centro de la pantalla con la opción “ir a”. Ir a la paleta “Control” y ensamblar la opción “repetir hasta que”. Ir por un nuevo objeto, por ejemp",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión De forma individual, regresa a revisar los aprendizajes esperados. Elige la opción de respuesta que mejor describa lo que alcanzaste. ¿Puedes usar condicionales simples para cuando solo ocurre un evento o acción que dependa de la respuesta afirmativa o negativa a una pregunta en Scratch? Sí Pa"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "30% 50% 20%"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": 23,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Elige la opción de respuesta que mejor describa lo que alcanzaste",
+        "Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+        "Luego, discute con tus compañeras y compañeros de grupo lo que se hizo en cada momento de la actividad y el rol al que correspondía",
+        "Si todavía te quedan dudas, consúltale a tu docente. ¿Puedes utilizar condicionales anidados para ejecutar acciones que dependan de más de un condicional? Sí Parcialmente Aún no ¿Puedes programar juegos sencillos en Scratch en los que se evalúen resultados a través de condicionales anidados? Sí Parcialmente Aún no ¿Puedes seguir secuencias de programación que involucran condicionales anidados descritos desde diagramas de flujo? Sí Parcialmente Aún no Sesión 2 Estudiantes ¿Cuándo usar condicionales simples, dobles o anidados? Revisa el reto para examinar en dónde te servirá lo que has aprendido",
+        "Condicional De la respuesta afirmativa de este depende ejecutar una sola acción",
+        "De la respuesta de este depende ejecutar dos acciones diferentes",
+        "De la respuesta de este depende ejecutar más de dos acciones diferentes",
+        "Condicional simple Condicional doble Condicional anidado Sesión 2 Estudiantes 30% 60% 10% Aprendizajes esperados"
+      ],
+      "momentos_clase": {
+        "inicio": "Sesión 2 Estudiantes",
+        "desarrollo": "Desconectadas Esta sección corresponde al 80% de avance de la sesión ¿Te inscribiste a grado sexto? ¿Asististe a más del 75% de las clases? ¿Aprobaste todas las asignaturas? Fuiste promovido de sexto a séptimo año escolar Anexo Anexo 2. 1 Organízate en grupos, según las indicaciones de tu docente. Requerirás de las cartas recortadas del Anexo 2.1. Juguemos “Adivina el número secreto”: el objetivo es descubrir un número oculto que un repartidor ha",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión De forma individual, regresa a revisar los aprendizajes esperados. Elige la opción de respuesta que mejor describa lo que alcanzaste. Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch. Luego, discute con tus compañeras y compañeros de grupo lo q"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 2.3"
+      ]
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": 33,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Elige la opción de respuesta que mejor describa lo que alcanzaste",
+        "Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+        "Luego, discute con tus compañeras y compañeros de grupo lo que se hizo en cada momento de la actividad y el rol al que correspondía",
+        "Si todavía te quedan dudas, consúltale a tu docente",
+        "Te proponemos revisar la relación entre los aprendizajes logrados en esta sesión y el reto: ¿en qué te servirán? En este punto te recomendamos realizar un gráfico o esquema con los aprendizajes logrados. ¿Puedes utilizar condicionales anidados para establecer rangos en secuencias numéricas? Sí Parcialmente Aún no ¿Puedes utilizar condicionales anidados para establecer rangos en el plano cartesiano? Sí Parcialmente No ¿Puedes crear programas en Scratch que contemplen la evaluación de una o más variables numéricas con el uso de condicionales anidados para ejecutar acciones de acuerdo con rangos? Sí Parcialmente No Sesión 3 Estudiantes 20% 40% 40% Aprendizajes esperados"
+      ],
+      "momentos_clase": {
+        "inicio": "Nivel de calificación Rango de nota Excelente Entre (86 a 100) Alto Entre (76 a 85) Básico Entre (60 a 75) Deficiente Por debajo de 60 al presionar si entonces a < decir DEFICIENTE si no a Suposición Numero2+ si si no si no suma Numero secreto entonces= decir durante segundos¡La suma de ambos números es igual al número secreto! 3 decir durante segundos¡No! La suma de tu suposición y el segundo número no es igual al número secreto. Sigue intentand",
+        "desarrollo": "Conectadas Esta sección corresponde al 90% de avance de la sesión Enlace Acceso a la plantilla Sesión 3 Estudiantes Vamos a programar a Pelota “Ball” para que al moverla nos indique en qué sector del plano cartesiano se encuentra. Iniciemos asegurándonos que al oprimir la bandera verde Pelota “Ball” esté en la posición (X=0; Y=0). Figura 5. Plano cartesiano Figura 6. Posicionamiento inicial de Pelota en el plano cartesiano en Scratch 0(0,0) X Y 2",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión De forma individual, regresa a revisar los aprendizajes esperados. Elige la opción de respuesta que mejor describa lo que alcanzaste. Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch. Luego, discute con tus compañeras y compañeros de grupo lo q"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": 45,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Elige la opción de respuesta que mejor describa lo que alcanzaste",
+        "Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+        "Luego, discute con tus compañeras y compañeros de grupo lo que se hizo en cada momento de la actividad y el rol al que correspondía",
+        "Si todavía te quedan dudas, consúltale a tu docente",
+        "En este punto te recomendamos realizar un gráfico o esquema con los aprendizajes logrados",
+        "Esto te ayudará a aprender más. ¿Puedes reconocer situaciones cotidianas donde se encuentra implícito el uso de operadores lógicos? Sí Parcialmente Aún no ¿Puedes desanidar condicionales anidados con el uso del operador lógico AND (Y)? Sí Parcialmente Aún no ¿Puedes optimizar la programación de rangos en Scratch reemplazando el uso de condicionales anidados por el operador lógico AND (Y)? Sí Parcialmente Aún no Sesión 4 Estudiantes Utilizar los aprendizajes logrados para resolver el reto planteado",
+        "Utilizar el operador OR (O) y AND (Y) para establecer rangos bidimensionales que dependen de dos secuencias numéricas",
+        "Hacer programas simultáneos entre objetos y fondos en Scratch a través del envío de mensajes",
+        "Programar un juego de clasificación de objetos de acuerdo con sus atributos a través de rangos bidimensionales",
+        "Anexo 1.1",
+        "Dispositivo con acceso a Scratch",
+        "Aprendizajes esperados 20% 40% 40%"
+      ],
+      "momentos_clase": {
+        "inicio": "Sesión 4 Estudiantes Si ¿no está lloviendo? (Y) ¿tengo tiempo libre? entonces salir a caminar si no quedarse en casa. En este caso, si no está lloviendo (Y) tienes tiempo libre, entonces decides salir a caminar. Si cualquiera de las dos condiciones no se cumple (por ejemplo, está lloviendo o no tienes tiempo libre), entonces decides quedarte en casa. Retomemos uno de los condicionales anidados para clasificar las notas de una estudiante, que anal",
+        "desarrollo": "Conectadas Esta sección corresponde al 60% de avance de la sesión Organízate en grupo, siguiendo las indicaciones de tu docente. Retomemos el uso de condicionales para discriminar rangos de secuencias numéricas, vamos a usar Scratch para crear un programa que, por la edad de una persona, nos diga si se trata de niña, niño, adolescente, persona joven, persona adulta promedio o persona adulta mayor, de acuerdo con la Tabla 1. Categoría Rango de eda",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión De forma individual, regresa a revisar los aprendizajes esperados. Elige la opción de respuesta que mejor describa lo que alcanzaste. Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch. Luego, discute con tus compañeras y compañeros de grupo lo q"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": 55,
+      "resumen": "Se seleccionan rangos en secuencias numéricas. Se establecen rangos de números consecutivos dentro de una secuencia, aplicando estos conceptos en situaciones prácticas y ejemplos relevantes. Se optimizan algoritmos mediante el uso de operadores lógicos AND y OR. Se aprende cómo agrupar varias condiciones para determinar diferentes acciones, haciendo más eficiente el flujo de datos en los programas. Se aplica lo aprendido en las sesiones anteriores al desarrollo de un videojuego. Se usan condicionales simples, dobles y anidados, así como operadores lógicos, para diseñar y programar un videojuego.",
+      "aprendizajes_esperados": [
+        "Elige la opción de respuesta que mejor describa lo que alcanzaste. ¿Puedes utilizar los aprendizajes logrados para resolver el reto planteado? Sí Parcialmente Aún no Sesión 5 Estudiantes Si tus respuestas fueron “Parcialmente” o “Aún no”, vuelve a las actividades propuestas en Scratch",
+        "Luego, discute con tus compañeras y compañeros de grupo lo que se hizo en cada momento de la actividad y el rol al que correspondía",
+        "Si todavía te quedan dudas, consúltale a tu docente",
+        "Igualmente, te invitamos a elaborar un esquema de lo que aprendiste esta sesión",
+        "Recuerda que el esquema puede mostrar definiciones, conexiones entre conceptos o simplemente ejemplos. 2 ¿Puedes establecer rangos por más de una secuencia numérica con el uso de AND y OR? Sí Parcialmente Aún no ¿Puedes programar simultáneamente objetos y fondos en Scratch al enviar mensajes entre ellos? Sí Parcialmente Aún no ¿Puedes aplicar lo aprendido en la creación de juegos y aplicaciones? Sí Parcialmente Aún no Sesión 5 Estudiantes Anexo 1.1 Reto El zodíaco utilizado por astrólogas y astrólogos es, esencialmente, de origen caldeo",
+        "Fue evolucionando de forma muy gradual y a menudo fortuita durante los dos milenios que precedieron a nuestra era, con aportes de numerosas civilizaciones (Mesopotamia, Babilonia, Grecia, Roma, Persia, entre otras), todas ellas con la necesidad de encontrar en lo que se veía en el firmamento una relación con las creencias del momento y de crear calendarios",
+        "Interesarse por esta construcción lenta y progresiva, y buscar Entre el 21 de marzo y el 19 de abril Aries Entre el 20 de abril y el 20 de mayo Tauro Entre el 21 de mayo y el 20 de junio Géminis Entre el 21 de junio y el 22 de julio Cáncer Entre el 23 de julio y el 22 de agosto Leo Entre el 23 de agosto y el 22 de septiembre Virgo Entre el 23 de septiembre y el 23 de octubre Libra Entre el 24 de octubre y el 20 de noviembre Escorpión Entre el 22 de noviembre y el 21 de diciembre Sagitario Entre el 22 de diciembre y el 19 de enero Capricornio Entre el 20 de enero y el 18 de febrero Acuario Entre el 19 de febrero y el 20 de marzo Piscis las razones que impulsaron a la humanidad a modificar y perfeccionar el modelo establecido según los conocimientos de la época, ayuda a poner en perspectiva las afirmaciones no científicas de la astrología",
+        "Cada signo del zodíaco se asocia a imágenes imaginarias en el firmamento que se asemejan a figuras",
+        "Existen y han existido muchos horóscopos, esta actividad utiliza el denominado occidental, pero se pueden mencionar otros como el chino, el maya, el azteca o el árabe, entre muchos otros",
+        "Tu reto es construir un programa que le permita saber a cada persona, sabiendo su mes y día de nacimiento, qué signo le corresponde según esta tradición del horóscopo occidental",
+        "La siguiente tabla muestra la asignación del signo en los horóscopos actuales: Anexos Estudiantes Anexo 2.1 Cartas “Adivina el número secreto” 4 4 4 4 4 4 4 4 4 4 Anexos Estudiantes Anexo 2.2 Código “Adivina el número secreto” repetir hasta que al presionar /f_ijar aNumero secreto elegir numero al azar entre preguntar y esperarIngresa el primer número 1 5y suma Numero secreto= Suposición Numero secreto< /f_ijar a respuestaSuposición si entonces decir durante segundosTu suposición es mayor o igual al número secreto 3 preguntar y esperarIngresa un segundo número para sumárselo a tu suposición /f_ijar a respuesta /f_ijar asuma Suposición Numero2+ Numero2 si nosi si no si no suma Numero secreto entonces= decir durante segundos¡La suma de ambos números es igual al número secreto! 3 decir durante segundos¡No! La suma de tu suposición y el segundo número no es igual al número secreto",
+        "Sigue intentando 5 decir durante segundosTu suposición es mayor o igual al número secreto 5 decir durante segundosMuy bien adivinaste el número secreto es: 5 decir Numero secreto Anexos Estudiantes Anexo 2.3 Diagrama de flujo - “Adivina el número secreto” ¿Suma es igual que al número secreto? ¿Suma es mayor al número secreto? La suma de los tres números es mayor al número secreto. ¡Vuelve a intentarlo! ¿Suma es igual al número secreto? Tu suposición es mayor al número secreto, vuelve a intentarlo La suma de los tres números es menor al número secreto",
+        "Vuelve a intentarlo ¡La suma de los tres números es igual al número secreto! La suma de los dos números es menor al número secreto",
+        "Ingresa un tercer número para agregarlo a la suma de ambos números Suma es igual a la suma de los tres números Suma es igual a 0 Suma es igual a 0 Suma es igual a 0 Adivinaste a la primera Anexos Estudiantes Tu suposición es menor que el número secreto El número secreto es número al azar entre 1 y 10 Ingresa tu suposición Suma es igual a la suposición más la Suma Muy bien, adivinaste el número secreto es: Número secreto Ingresa un segundo número para sumárselo a tu suposición Suma es igual a la suma de la suposición más el segundo número La suma de los números es mayor al número secreto. ¡Vuelve a intentarlo! Suma es igual a 0 ¡La suma de ambos números es igual al número secreto! Suma es Igual a 0 ¿Suma es igual al número secreto? ¿Suma es menor que El número secreto? ¿Suma es igual que al número secreto? ¿Suma es mayor al número secreto? Anexos Estudiantes Apoya:"
+      ],
+      "momentos_clase": {
+        "inicio": "si (mes = 3 y día > 20) o (mes = 4 y día < 20) entonces “Aries” si (mes = 4 y día > 19) o (mes = 5 y día < 21) entonces “Tauro” si (mes = 5 y día > 20) o (mes = 6 y día < 21) entonces “Géminis” si (mes = 6 y día > 20) o (mes = 7 y día < 23) entonces “Cáncer” si (mes = 7 y día > 22) o (mes = 8 y día < 23) entonces “Leo” si (mes = 8 y día > 22) o (mes = 9 y día < 23) entonces “Virgo” si (mes = 9 y día > 22) o (mes = 10 y día < 23) entonces “Libra”",
+        "desarrollo": "Conectadas Esta sección corresponde al 60% de avance de la sesión Organízate en grupos, siguiendo las indicaciones del docente. Vamos a hacer una calculadora que al recibir el día y mes de tu nacimiento te diga tu signo del zodiaco. Sigue los pasos a continuación hasta completar la calculadora zodiacal. Escanear o hacer clic en el código QR para acceder a Scratch. En esta plantilla encontrarán 13 disfraces del fondo de Scratch, uno con la puerta",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión De forma individual, regresa a revisar los aprendizajes esperados. Elige la opción de respuesta que mejor describa lo que alcanzaste. ¿Puedes utilizar los aprendizajes logrados para resolver el reto planteado? Sí Parcialmente Aún no Sesión 5 Estudiantes Si tus respuestas fueron “Parcialmente”"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 2.3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "codigo_progresion": "8.4",
+  "isbn": "978-628-7935-02-0",
+  "licencia": "",
+  "grado": "Grado 8°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Experimentando y simulando en ciencias",
+  "identificacion_de_los_aprendizajes": [
+    "Prácticas de datos",
+    "Modelación y simulación"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "8.4",
+    "ejes_tematicos": [
+      "Modelación y simulación"
+    ],
+    "tema_en_poster": "8.4 Experimentando y simulando en ciencias",
+    "descripcion_breve_poster": "N1 - Phet; N0 - Physic Traker; N1 - Simulación.",
+    "items_literales_poster": [
+      "N1 - Phet",
+      "N0 - Physic Traker",
+      "N1 - Simulación"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía se aborda el uso de herramientas computacionales de modelado y simulación computacional para profundizar la comprensión de conceptos asociados a fenómenos físicos, en particular, el movimiento pendular",
+    "Se propone el uso de diversas herramientas computacionales, incluyendo un laboratorio virtual de simulación en línea, un aplicativo para uso desde celulares o tabletas y un programa de análisis de video",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Usar simulaciones computacionales para realizar experimentos, responder a preguntas y verificar predicciones. Explicar ventajas y desventajas de utilizar simulaciones computacionales. Visualizar e interpretar gráficos de variación contra el tiempo de variables físicas. En esta sesión se introduce el concepto de modelo físico para experimentación y comprensión de fenómenos, a partir del montaje sencillo de un péndulo.",
+  "secuencia_de_la_guia": [
+    "Ciencias Naturales Reconoce los efectos de la fuerza de fricción en el movimiento de los objetos. Explica los datos obtenidos mediante observaciones y mediciones. Interpreta los resultados de experimentos a partir de los cambios observados en las variables.",
+    "Lenguaje Participa en espacios de discusión en los que adaptas tus emisiones a los requerimientos de la situación comunicativa. Compone diferentes tipos de texto atendiendo a las características de sus ámbitos de uso.",
+    "Matemáticas Analiza preguntas, diseña y realiza un plan para recolectar la información pertinente. Analiza la información presentada, identificando variaciones, relaciones o tendencias, y elabora conclusiones que permiten responder la pregunta planteada.",
+    "Conexión con otras áreas Preparaciones especiales De igual forma, se articulan aprendizajes más específicos así: En la sesión 5 se debe preparar el montaje de un péndulo como el que se describe en la sesión 1.",
+    "6 Aprendizajes de la guía Usar aplicativos computacionales para el análisis de movimiento en experimentos de física. Esta guía se enmarca en una aproximación inicial al movimiento del péndulo, que es un aprendizaje de las ciencias naturales, en particular de la física. Si bien no se espera que tengas conocimientos de física asociados a este tema, en este punto de tu aprendizaje sí se brindan algunas definiciones sencillas que te permiten la realización de las actividades propuestas. Conexión con otras áreas En esta sesión se utiliza el simulador PhET para explorar más a fondo el fenómeno del péndulo, comprobando hipótesis que no sería posible comprobar con un montaje físico en un salón de clase. En esta sesión se explora un aplicativo de análisis de video para determinar el periodo de un péndulo a partir de un video de un experimento real. En esta sesión se profundiza el uso de la herramienta de análisis de video para generar tablas a partir del seguimiento al movimiento de un objeto."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "¿Se comportan igual el columpio para niñas y niños y el columpio extremo? ¿Qué cambiará del uno al otro? ¿Cuál crees que va más rápido? ¿Cuál crees que va más lento? Estos columpios extremos tienen largas cuerdas, de muchos metros de longitud, mientras que los del parque para menores de edad son cortos, de menos de 2 metros. Esta sesión te ayudará a explorar el comportamiento pendular de estos dos tipos de columpios. Toma unos minutos para pensar en tus respuestas a las siguientes preguntas: 10 Grado 8º Guía 4 Sesión 1 Estudiantes Así mismo, analiza otro objeto que quizás hayas visto alguna vez: un reloj de péndulo, como el que aparece en la Figura 1, y trata de responder estas preguntas: Figura 1. Reloj de péndulo Si quieres calcular el tiempo de una ida y vuelta del péndulo, es mejor que tomes los valores de varias idas y vueltas y luego dividas el resultado entre el número total de idas y vueltas realizadas. Esto te permitirá obtener el valor promedio de una ida y vuelta. Grado 8 - Guía 6 / Sesión 1 ¿Qué relación tiene el reloj de péndulo con el columpio? ¿Por qué usa un reloj un péndulo? Si uno de estos relojes se adelanta o atrasa, ¿cómo se ajusta? Reúnete en grupos de 2 o 3 personas, según las indicaciones de tu docente. Su tarea será construir el modelo físico de un péndulo, utilizando los materiales disponibles. Una vez lo tengan listo, concéntrense en responder a las siguientes preguntas a partir del experimento: ¿Tiene influencia en el movimiento la longitud del péndulo? Si es así, ¿en qué influye? ¿Tiene influencia en el movimiento el peso que se coloque en el péndulo? Si es así, ¿en qué influye? ¿Tiene influencia en el movimiento del péndulo la altura de lanzamiento? Si es así, ¿en qué influye?",
+  "lo_que_debemos_saber_modificado": "¿Se comportan igual el columpio para niñas y niños y el columpio extremo? ¿Qué cambiará del uno al otro? ¿Cuál crees que va más rápido? ¿Cuál crees que va más lento? Estos columpios extremos tienen largas cuerdas, de muchos metros de longitud, mientras que los del parque para menores de edad son cortos, de menos de 2 metros. Esta sesión te ayudará a explorar el comportamiento pendular de estos dos tipos de columpios. Toma unos minutos para pensar en tus respuestas a las siguientes preguntas: 10 Grado 8º Guía 4 Sesión 1 Estudiantes Así mismo, analiza otro objeto que quizás hayas visto alguna vez: un reloj de péndulo, como el que aparece en la Figura 1, y trata de responder estas preguntas: Figura 1. Reloj de péndulo Si quieres calcular el tiempo de una ida y vuelta del péndulo, es mejor que tomes los valores de varias idas y vueltas y luego dividas el resultado entre el número total de idas y vueltas realizadas. Esto te permitirá obtener el valor promedio de una ida y vuelta. Grado 8 - Guía 6 / Sesión 1 ¿Qué relación tiene el reloj de péndulo con el columpio? ¿Por qué usa un reloj un péndulo? Si uno de estos relojes se adelanta o atrasa, ¿cómo se ajusta? Reúnete en grupos de 2 o 3 personas, según las indicaciones de tu docente. Su tarea será construir el modelo físico de un péndulo, utilizando los materiales disponibles. Una vez lo tengan listo, concéntrense en responder a las siguientes preguntas a partir del experimento: ¿Tiene influencia en el movimiento la longitud del péndulo? Si es así, ¿en qué influye? ¿Tiene influencia en el movimiento el peso que se coloque en el péndulo? Si es así, ¿en qué influye? ¿Tiene influencia en el movimiento del péndulo la altura de lanzamiento? Si es así, ¿en qué influye?",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 5 Grado 8º Guía 4 Estudiantes Aprendizajes de la guía En esta guía se aborda el uso de herramientas computacionales de modelado y simulación computacional para profundizar la comprensión de conceptos asociados a fenómenos físicos, en particular, el movimiento pendular. Se propone el uso de diversas herramientas computacionales, incluyendo un laboratorio virtual de simulación en línea, un aplicativo para uso desde celulares o tabletas y un programa de análisis de video. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Usar simulaciones computacionales para realizar experimentos, responder a preguntas y verificar predicciones. Explicar ventajas y desventajas de utilizar simulaciones computacionales. Visualizar e interpretar gráficos de variación contra el tiempo de variables físicas. En esta sesión se introduce el concepto de modelo físico para experimentación y comprensión de fenómenos, a partir del montaje sencillo de un péndulo. Resumen de las sesiones Modelación y simulación Prácticas de datos En esta sesión se utiliza una simulación computacional del paquete de laboratorios PhET, creado por la Universidad de Colorado, con el fin de repetir, por medio de esta herramienta, los experimentos de un péndulo y comparar los resultados con los de la sesión anterior. Guía 4Grado 8º Identificación de los aprendizajes",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 5 Grado 8º Guía 4 Estudiantes Aprendizajes de la guía En esta guía se aborda el uso de herramientas computacionales de modelado y simulación computacional para profundizar la comprensión de conceptos asociados a fenómenos físicos, en particular, el movimiento pendular. Se propone el uso de diversas herramientas computacionales, incluyendo un laboratorio virtual de simulación en línea, un aplicativo para uso desde celulares o tabletas y un programa de análisis de video. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Usar simulaciones computacionales para realizar experimentos, responder a preguntas y verificar predicciones. Explicar ventajas y desventajas de utilizar simulaciones computacionales. Visualizar e interpretar gráficos de variación contra el tiempo de variables físicas. En esta sesión se introduce el concepto de modelo físico para experimentación y comprensión de fenómenos, a partir del montaje sencillo de un péndulo. Resumen de las sesiones Modelación y simulación Prácticas de datos En esta sesión se utiliza una simulación computacional del paquete de laboratorios PhET, creado por la Universidad de Colorado, con el fin de repetir, por medio de esta herramienta, los experimentos de un péndulo y comparar los resultados con los de la sesión anterior. Guía 4Grado 8º Identificación de los aprendizajes",
+  "nota": "Para medir el tiempo más fácilmente, pausa la simulación antes de ubicar el péndulo en la posición deseada. Luego activa el cronómetro y lánzalo. Como te darás cuenta, no comienza a correr. El cronómetro solo corre mientras esté andando la simulación. Después, inicia la simulación y vuelve a pausarla cuando el péndulo regrese a la posición de lanzamiento por décima vez. Figura 2. Ajuste de longitud y masa 1. Masa: la masa es un término más preciso para lo que comúnmente llamamos peso. La masa se expresa en unidades como los kilogramos. 18 Grado 8º Guía 4",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "resumen": "7 Grado 8º Guía 4 Estudiantes Ciencias Naturales Reconoce los efectos de la fuerza de fricción en el movimiento de los objetos. Explica los datos obtenidos mediante observaciones y mediciones. Interpreta los resultados de experimentos a partir de los cambios observados en las variables. Lenguaje Participa en espacios de discusión en los que adaptas tus emisiones a los requerimientos de la situación comunicativa. Compone diferentes tipos de texto atendiendo a las características de sus ámbitos de uso. Matemáticas Analiza preguntas, diseña y realiza un plan para recolectar la información pertinente. Analiza la información presentada, identificando variaciones, relaciones o tendencias, y elabora conclusiones que permiten responder la pregunta planteada. Conexión con otras áreas Preparaciones especiales De igual forma, se articulan aprendizajes más específicos así: En la sesión 5 se debe preparar el montaje de un péndulo como el que se describe en la sesión 1. 8 Grado 8º Guía 4 Estudiantes",
+      "aprendizajes_esperados": [
+        "Ciencias Naturales Reconoce los efectos de la fuerza de fricción en el movimiento de los objetos. Explica los datos obtenidos mediante observaciones y mediciones. Interpreta los resultados de experimentos a partir de los cambios observados en las variables.",
+        "Lenguaje Participa en espacios de discusión en los que adaptas tus emisiones a los requerimientos de la situación comunicativa. Compone diferentes tipos de texto atendiendo a las características de sus ámbitos de uso.",
+        "Matemáticas Analiza preguntas, diseña y realiza un plan para recolectar la información pertinente. Analiza la información presentada, identificando variaciones, relaciones o tendencias, y elabora conclusiones que permiten responder la pregunta planteada.",
+        "Conexión con otras áreas Preparaciones especiales De igual forma, se articulan aprendizajes más específicos así: En la sesión 5 se debe preparar el montaje de un péndulo como el que se describe en la sesión 1."
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Es probable que hayas utilizado un columpio alguna vez en tu vida",
+          "Como quizá sepas, los columpios no solo los utilizan niñas, niños o adolescentes, pues incluso existen columpios extremos, como el que existe en un parque de atracciones en el departamento de Santander",
+          "Esta sección corresponde al 15% de avance de la sesión"
+        ],
+        "material_por_grupo": [
+          "Material docente: Es probable que hayas utilizado un columpio alguna vez en tu vida",
+          "Como quizá sepas, los columpios no solo los utilizan niñas, niños o adolescentes, pues incluso existen columpios extremos, como el que existe en un parque de atracciones en el departamento de Santander",
+          "Esta sección corresponde al 15% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "6 Aprendizajes de la guía Usar aplicativos computacionales para el análisis de movimiento en experimentos de física. Esta guía se enmarca en una aproximación inicial al movimiento del péndulo, que es un aprendizaje de las ciencias naturales, en particular de la física. Si bien no se espera que tengas conocimientos de física asociados a este tema, en este punto de tu aprendizaje sí se brindan algunas definiciones sencillas que te permiten la realización de las actividades propuestas. Conexión con otras áreas En esta sesión se utiliza el simulador PhET para explorar más a fondo el fenómeno del péndulo, comprobando hipótesis que no sería posible comprobar con un montaje físico en un salón de clase. En esta sesión se explora un aplicativo de análisis de video para determinar el periodo de un péndulo a partir de un video de un experimento real. En esta sesión se profundiza el uso de la herramienta de análisis de video para generar tablas a partir del seguimiento al movimiento de un objeto.",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

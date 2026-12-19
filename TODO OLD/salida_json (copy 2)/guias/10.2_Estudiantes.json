@@ -1,0 +1,138 @@
+{
+  "codigo_progresion": "10.2",
+  "archivo_pdf": "articles-411808_recurso_1.pdf",
+  "isbn": "978-628-7935-26-6",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 10°",
+  "guia": "Guía 2",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Listas en Python",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "10.2",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "10.2 Listas en Python",
+    "descripcion_breve_poster": "N1-Python; N1-Arreglos; N1-Variables.",
+    "items_literales_poster": [
+      "N1-Python",
+      "N1-Arreglos",
+      "N1-Variables"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, asociadas al uso de listas de una dimensión",
+    "La clase aprenderá métodos comunes para insertar, hallar y eliminar elementos de una lista",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Aplicar la descomposición, abstracción y pensamiento algorítmico para resolver retos y tareas. Declarar y asignar variables de diferentes tipos y usarlas de manera apropiada. Crear casos de prueba para validar la ejecución de tus programas. Se busca realizar una introducción corta a Python y se refrescan conocimientos sobre el manejo de variables y sus operaciones básicas. Sesión 3 Sesión 4",
+  "secuencia_de_la_guia": [
+    "A continuación, se brindan puntos de conexión de los temas abordados en las sesiones con otras áreas: Matemáticas En el caso de matemáticas, las actividades incluyen operaciones básicas en el manejo de listas, como el uso de índices para acceder a elementos guardados en listas y hacer cálculos. Esto implica establecer relaciones entre conjuntos de datos, como tablas o listas. Ciencias Naturales El diseño de sistemas para clasificar datos, iterar sobre listas o validar elementos de una lista fortalece la habilidad de organizar información. Esto está relacionado con el análisis y manejo de datos científicos, necesarios en las ciencias naturales o sociales. Conexión con otras áreas Se aborda el diseño y solución de un reto que requiere el uso de listas en Python. Interpretar los mensajes de error y usarlos para identificar y corregir los errores de lógica y sintaxis en tus programas. Automatizar tareas simples relacionadas a otras áreas de conocimiento. Consultar las guías 4 y 5 de grado 9° para aprendizajes iniciales sobre Python."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Nota Python se puede utilizar con herramientas de accesibilidad, como lectores de pantalla y software de reconocimiento de voz, en caso de ser necesario. Esta sección corresponde al 15% de avance de la sesión ¿Cuántos idiomas conoces? ¿Sabes decir alguna palabra en un idioma diferente al español? Antes de empezar la clase, comparte con tus compañeros(as) algunas palabras que conozcas en otro idioma. ¿Cómo las aprendiste? Tal vez te sorprenda descubrir que alguien de tu clase aprendió una canción en coreano, o que una de tus compañeras habla un idioma diferente al español en su casa. De hecho, en Colombia se hablan 70 lenguas: el castellano, 65 lenguas indígenas, 2 lenguas criollas (palenquero de San Basilio y la de las islas de San Andrés y Providencia - creole), la Romaní o Romaníes del pueblo Rrom – Gitano, y la lengua de señas colombiana. Ahora, mira esta imagen: en español le llamamos mariposa, pero ¿sabes cómo se llama en otros idiomas? A continuación, te presentamos una lista con la escritura de esta palabra en algunos idiomas, ¿conocías alguno de estos términos? ¿Puedes completar la lista agregando cómo se dice mariposa en otros idiomas diferentes? Emberá eyabida: Bôbô Wayuunaiki: julirü Portugués: borboleta Sesión 1 Vuelve a leer las palabras y analízalas. ¿Encuentras algún parecido entre ellas? ¿Podrías haber adivinado su significado con solo escucharlas? Como puedes notar, no existen muchas similitudes entre las palabras, algunas son cortas y otras, como en el alemán, usan muchas letras. Sin embargo, todas se refieren a lo mismo: una mariposa. En programación pasa algo similar. Así como existen diferentes idiomas, existen diferentes lenguajes de programación. Cada lenguaje suele asociarse a un uso en particular, sin embargo, existen conceptos que se comparten y habilidades que son útiles, sin importar en qué lenguaje programes. Mira las imágenes a continuación, ¿reconoces algún lenguaje? ¿Cuáles has usado? ¿Puedes explicar qué hacen los códigos? ¿Notas algunas diferencias entre cada uno? Euskera: tximeleta Criollo haitiano: papiyon Alemán: Schmetterling Figura 1. Programa en lenguaje de programación basado en bloques al presionar repetir hasta que /f_ijar ami variable decir durante segundos mi variable cambiar enmi variable -1 = 0 mi variable al iniciar mi variable afijar 1/zero.a mientras ejecutar cambiar por mostrar número mi variable mi variable mi variable /zero.a -1 > Sesión 1 let mi_variable = 10 while (mi_variable > 0 ) { basic.showNumber(mi_variable) mi_variable += -1 } void loop () { mi_variable = 10; while (mi_variable > 0) { Serial.println(mi_variable); mi_variable--; delay(1000); } } mi_variable = 10 while mi_variable > 0: print(mi_variable) mi_variable -= 1 Figura 2. Programa en lenguaje de programación basado en bloques Figura 3. Programa en lenguaje de programación basado en texto Figura 4. Programa en lenguaje de programación basado en texto Figura 5. Programa en lenguaje de programación basado en texto al presionar repetir hasta que /f_ijar ami variable decir durante segundos mi variable cambiar enmi variable -1 = 0 mi variable al iniciar mi variable afijar 1/zero.a mientras ejecutar cambiar por mostrar número mi variable mi variable mi variable /zero.a -1 > Sesión 1 Al igual que en el ejemplo de la mariposa, las imágenes muestran cinco formas diferentes de lograr un objetivo similar, utilizando distintos lenguajes. En este caso, las imágenes presentaban dos lenguajes basados en bloques y tres en texto, así: 1. Scratch, 2. MakeCode, 3. JavaScript, 4. Arduino y 5. Python. Como puedes observar, algunos lenguajes utilizan bloques, otros necesitan utilizar símbolos especiales como el punto y coma ( ; ) para separar cada instrucción, y otros necesitan cambios en la indentación o el espacio entre instrucciones. Durante esta guía, estarás trabajando con Python. Es posible que recuerdes que Python es un lenguaje de alto nivel muy popular, ya que puede ser utilizado para crear diferentes tipos de aplicaciones. Además, su principal ventaja es que puede ser fácil de leer, ya que usa palabras comunes (en inglés) y no requiere de muchos símbolos en su escritura, en comparación con otros lenguajes. Esta característica permite que quienes programan se concentren más en resolver problemas que en la sintaxis del lenguaje. A lo largo de esta guía, aprenderás a crear programas más avanzados en Python. En la siguiente actividad, vas a repasar las funciones que ya conoces y practicar cómo encontrar y corregir errores en tu código. Así vas a prepararte para los próximos retos. Indentación: la indentación en Python es el uso de espacios o tabulaciones al comienzo de una línea de código para definir la estructura del programa. Es crucial para indicar qué bloques de código pertenecen a una función, bucle o condicional. Sintaxis: es el conjunto de reglas que define cómo deben escribirse y estructurarse los comandos y expresiones en un lenguaje de programación para que sean entendidos y ejecutados correctamente por la computadora. Glosario Sesión 1",
+  "lo_que_debemos_saber_modificado": "Nota Python se puede utilizar con herramientas de accesibilidad, como lectores de pantalla y software de reconocimiento de voz, en caso de ser necesario. Esta sección corresponde al 15% de avance de la sesión ¿Cuántos idiomas conoces? ¿Sabes decir alguna palabra en un idioma diferente al español? Antes de empezar la clase, comparte con tus compañeros(as) algunas palabras que conozcas en otro idioma. ¿Cómo las aprendiste? Tal vez te sorprenda descubrir que alguien de tu clase aprendió una canción en coreano, o que una de tus compañeras habla un idioma diferente al español en su casa. De hecho, en Colombia se hablan 70 lenguas: el castellano, 65 lenguas indígenas, 2 lenguas criollas (palenquero de San Basilio y la de las islas de San Andrés y Providencia - creole), la Romaní o Romaníes del pueblo Rrom – Gitano, y la lengua de señas colombiana. Ahora, mira esta imagen: en español le llamamos mariposa, pero ¿sabes cómo se llama en otros idiomas? A continuación, te presentamos una lista con la escritura de esta palabra en algunos idiomas, ¿conocías alguno de estos términos? ¿Puedes completar la lista agregando cómo se dice mariposa en otros idiomas diferentes? Emberá eyabida: Bôbô Wayuunaiki: julirü Portugués: borboleta Sesión 1 Vuelve a leer las palabras y analízalas. ¿Encuentras algún parecido entre ellas? ¿Podrías haber adivinado su significado con solo escucharlas? Como puedes notar, no existen muchas similitudes entre las palabras, algunas son cortas y otras, como en el alemán, usan muchas letras. Sin embargo, todas se refieren a lo mismo: una mariposa. En programación pasa algo similar. Así como existen diferentes idiomas, existen diferentes lenguajes de programación. Cada lenguaje suele asociarse a un uso en particular, sin embargo, existen conceptos que se comparten y habilidades que son útiles, sin importar en qué lenguaje programes. Mira las imágenes a continuación, ¿reconoces algún lenguaje? ¿Cuáles has usado? ¿Puedes explicar qué hacen los códigos? ¿Notas algunas diferencias entre cada uno? Euskera: tximeleta Criollo haitiano: papiyon Alemán: Schmetterling Figura 1. Programa en lenguaje de programación basado en bloques al presionar repetir hasta que /f_ijar ami variable decir durante segundos mi variable cambiar enmi variable -1 = 0 mi variable al iniciar mi variable afijar 1/zero.a mientras ejecutar cambiar por mostrar número mi variable mi variable mi variable /zero.a -1 > Sesión 1 let mi_variable = 10 while (mi_variable > 0 ) { basic.showNumber(mi_variable) mi_variable += -1 } void loop () { mi_variable = 10; while (mi_variable > 0) { Serial.println(mi_variable); mi_variable--; delay(1000); } } mi_variable = 10 while mi_variable > 0: print(mi_variable) mi_variable -= 1 Figura 2. Programa en lenguaje de programación basado en bloques Figura 3. Programa en lenguaje de programación basado en texto Figura 4. Programa en lenguaje de programación basado en texto Figura 5. Programa en lenguaje de programación basado en texto al presionar repetir hasta que /f_ijar ami variable decir durante segundos mi variable cambiar enmi variable -1 = 0 mi variable al iniciar mi variable afijar 1/zero.a mientras ejecutar cambiar por mostrar número mi variable mi variable mi variable /zero.a -1 > Sesión 1 Al igual que en el ejemplo de la mariposa, las imágenes muestran cinco formas diferentes de lograr un objetivo similar, utilizando distintos lenguajes. En este caso, las imágenes presentaban dos lenguajes basados en bloques y tres en texto, así: 1. Scratch, 2. MakeCode, 3. JavaScript, 4. Arduino y 5. Python. Como puedes observar, algunos lenguajes utilizan bloques, otros necesitan utilizar símbolos especiales como el punto y coma ( ; ) para separar cada instrucción, y otros necesitan cambios en la indentación o el espacio entre instrucciones. Durante esta guía, estarás trabajando con Python. Es posible que recuerdes que Python es un lenguaje de alto nivel muy popular, ya que puede ser utilizado para crear diferentes tipos de aplicaciones. Además, su principal ventaja es que puede ser fácil de leer, ya que usa palabras comunes (en inglés) y no requiere de muchos símbolos en su escritura, en comparación con otros lenguajes. Esta característica permite que quienes programan se concentren más en resolver problemas que en la sintaxis del lenguaje. A lo largo de esta guía, aprenderás a crear programas más avanzados en Python. En la siguiente actividad, vas a repasar las funciones que ya conoces y practicar cómo encontrar y corregir errores en tu código. Así vas a prepararte para los próximos retos. Indentación: la indentación en Python es el uso de espacios o tabulaciones al comienzo de una línea de código para definir la estructura del programa. Es crucial para indicar qué bloques de código pertenecen a una función, bucle o condicional. Sintaxis: es el conjunto de reglas que define cómo deben escribirse y estructurarse los comandos y expresiones en un lenguaje de programación para que sean entendidos y ejecutados correctamente por la computadora. Glosario Sesión 1",
+  "si_se_requiere": "Sesión 5 A continuación, se brindan puntos de conexión de los temas abordados en las sesiones con otras áreas: Matemáticas En el caso de matemáticas, las actividades incluyen operaciones básicas en el manejo de listas, como el uso de índices para acceder a elementos guardados en listas y hacer cálculos. Esto implica establecer relaciones entre conjuntos de datos, como tablas o listas. Ciencias Naturales El diseño de sistemas para clasificar datos, iterar sobre listas o validar elementos de una lista fortalece la habilidad de organizar información. Esto está relacionado con el análisis y manejo de datos científicos, necesarios en las ciencias naturales o sociales. Conexión con otras áreas Se aborda el diseño y solución de un reto que requiere el uso de listas en Python. Interpretar los mensajes de error y usarlos para identificar y corregir los errores de lógica y sintaxis en tus programas. Automatizar tareas simples relacionadas a otras áreas de conocimiento. Consultar las guías 4 y 5 de grado 9° para aprendizajes iniciales sobre Python.",
+  "si_se_requiere_modificado": "Sesión 5 A continuación, se brindan puntos de conexión de los temas abordados en las sesiones con otras áreas: Matemáticas En el caso de matemáticas, las actividades incluyen operaciones básicas en el manejo de listas, como el uso de índices para acceder a elementos guardados en listas y hacer cálculos. Esto implica establecer relaciones entre conjuntos de datos, como tablas o listas. Ciencias Naturales El diseño de sistemas para clasificar datos, iterar sobre listas o validar elementos de una lista fortalece la habilidad de organizar información. Esto está relacionado con el análisis y manejo de datos científicos, necesarios en las ciencias naturales o sociales. Conexión con otras áreas Se aborda el diseño y solución de un reto que requiere el uso de listas en Python. Interpretar los mensajes de error y usarlos para identificar y corregir los errores de lógica y sintaxis en tus programas. Automatizar tareas simples relacionadas a otras áreas de conocimiento. Consultar las guías 4 y 5 de grado 9° para aprendizajes iniciales sobre Python.",
+  "recomendacion": "para ajustes de la versión final de las guías. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, asociadas al uso de listas de una dimensión. La clase aprenderá métodos comunes para insertar, hallar y eliminar elementos de una lista. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Aplicar la descomposición, abstracción y pensamiento algorítmico para resolver retos y tareas. Declarar y asignar variables de diferentes tipos y usarlas de manera apropiada. Crear casos de prueba para validar la ejecución de tus programas. Se busca realizar una introducción corta a Python y se refrescan conocimientos sobre el manejo de variables y sus operaciones básicas. Sesión 3 Sesión 4",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, asociadas al uso de listas de una dimensión. La clase aprenderá métodos comunes para insertar, hallar y eliminar elementos de una lista. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Aplicar la descomposición, abstracción y pensamiento algorítmico para resolver retos y tareas. Declarar y asignar variables de diferentes tipos y usarlas de manera apropiada. Crear casos de prueba para validar la ejecución de tus programas. Se busca realizar una introducción corta a Python y se refrescan conocimientos sobre el manejo de variables y sus operaciones básicas. Sesión 3 Sesión 4",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "A continuación, se brindan puntos de conexión de los temas abordados en las sesiones con otras áreas: Matemáticas En el caso de matemáticas, las actividades incluyen operaciones básicas en el manejo de listas, como el uso de índices para acceder a elementos guardados en listas y hacer cálculos. Esto implica establecer relaciones entre conjuntos de datos, como tablas o listas. Ciencias Naturales El diseño de sistemas para clasificar datos, iterar sobre listas o validar elementos de una lista fortalece la habilidad de organizar información. Esto está relacionado con el análisis y manejo de datos científicos, necesarios en las ciencias naturales o sociales. Conexión con otras áreas Se aborda el diseño y solución de un reto que requiere el uso de listas en Python. Interpretar los mensajes de error y usarlos para identificar y corregir los errores de lógica y sintaxis en tus programas. Automatizar tareas simples relacionadas a otras áreas de conocimiento. Consultar las guías 4 y 5 de grado 9° para aprendizajes iniciales sobre Python.",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "Nota Python se puede utilizar con herramientas de accesibilidad, como lectores de pantalla y software de reconocimiento de voz, en caso de ser necesario. Esta sección corresponde al 15% de avance de la sesión ¿Cuántos idiomas conoces? ¿Sabes decir alguna palabra en un idioma diferente al español? Antes de empezar la clase, comparte con tus compañeros(as) algunas palabras que conozcas en otro idioma. ¿Cómo las aprendiste? Tal vez te sorprenda desc",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

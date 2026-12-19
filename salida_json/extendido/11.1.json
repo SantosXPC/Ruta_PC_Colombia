@@ -1,0 +1,54 @@
+{
+  "codigo": "11.1",
+  "titulo": "IA en el día a día",
+  "saberes_previos_requeridos": [
+    "Conceptos básicos de inteligencia artificial y aprendizaje automático abordados en guías previas de grados 5°, 6°, 7° y 8°.",
+    "Algoritmos de recomendación y reflexiones éticas iniciales.",
+    "Conceptos iniciales de chatbot y procesamiento de lenguaje."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a aprender acerca de la inteligencia artificial y las aplicaciones de inteligencia artificial generativa. La clase aprenderá sobre el funcionamiento básico de algunas aplicaciones populares y reflexionará sobre las limitaciones y riesgos que involucran las nuevas tecnologías.",
+  "aprendizajes": [
+    "Explicar el funcionamiento básico de la inteligencia artificial generativa.",
+    "Analizar las implicaciones, oportunidades y desafíos que la inteligencia artificial promueve en la sociedad.",
+    "Explicar las limitaciones de la inteligencia artificial y por qué sus resultados pueden tener errores.",
+    "Identificar modelos a seguir, tanto mujeres como hombres, en las áreas STEM, y explicar cómo la computación impulsa su carrera profesional."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Inteligencia artificial, Ética y confiabilidad de los datos y la información, Equidad en el acceso y la participación en el mundo digital, Seguridad en el mundo digital",
+      "desarrollo": "Se recuerdan conceptos básicos relacionados con la inteligencia artificial como datos de entrenamiento y aprendizaje supervisado mediante una actividad en Code.org para ayudar a cuidar los océanos, reflexionando sobre la calidad de los datos y posibles sesgos."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Inteligencia artificial y grandes modelos de lenguaje",
+      "desarrollo": "Se presenta el funcionamiento de los grandes modelos de lenguaje (LLM) como ChatGPT y Gemini utilizando dinámicas de juegos de predicción de palabras y pruebas prácticas para observar cómo se basan en estadística y probabilidad."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Inteligencia artificial generativa y prueba de Turing",
+      "desarrollo": "Se explora por qué los chatbots suenan tan parecidos a los humanos mediante la prueba de Turing y la creación de un pódcast que promueve la reflexión sobre el parecido entre los humanos y los chatbots."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Características de sistemas de IA, prompts e intervención humana",
+      "desarrollo": "A través de una actividad conectada interactuando con ChatGPT, se identifican las características de los sistemas de IA, la importancia de la intervención humana y el uso de prompts detallados."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Impactos de la IA generativa y dilemas éticos en la educación",
+      "desarrollo": "Se analiza un dilema ético sobre la inteligencia artificial y el plagio en la educación utilizando la rutina de pensamiento 'Toma una posición', explorando los derechos de autor y las perspectivas de los estudiantes."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ciencias Sociales (responsabilidad de desarrolladores, impacto en empleo y privacidad), Matemáticas (estadística, probabilidad y análisis de datos en modelos de lenguaje), Lenguaje (análisis de textos literarios y creación de narrativas).",
+    "Glosario clave incluido con términos como: Aprendizaje automático, Datos de entrenamiento, Etiquetar, Sesgo, Predicción, Sesgo involuntario, Grandes modelos de lenguaje (LLM), Prompt, IA generativa, Plagio.",
+    "Materiales requeridos por sesión: Dispositivos con acceso a Internet, anexos impresos (Anexos 1.1, 2.1, 3.1, 3.2, 4.1, 4.2, 5.1).",
+    "Autoría y apoyo: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, British Computer Society (BCS), y ACOFI bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "codigo_progresion": "5.1",
+  "archivo_pdf": "articles-411769_recurso_1.pdf",
+  "isbn": "978-628-7934-61-0",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 5°",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Luces-códigos",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "5.1",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración",
+      "Computación física"
+    ],
+    "tema_en_poster": "5.1 Luces-códigos",
+    "descripcion_breve_poster": "N0 MakeCode-micro:bit.",
+    "items_literales_poster": [
+      "N0 MakeCode-micro:bit"
+    ],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Computación física",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Sesión 2 Sesión 3 Sesión 1 Esta guía propone 5 sesiones de trabajo con las que aprenderás a crear, por medio de programación por bloques, mensajes visuales con texto, números e imágenes que se pueden reproducir en un minicomputador portable llamado micro:bit."
+  ],
+  "resumen_de_la_guia": "Se realiza un pequeño programa, con un lenguaje de flechas, para simular el movimiento de un robot de apoyo en actividades de cuidado medioambiental. Se presenta la tarjeta micro:bit y se reconoce el entorno de uno de los editores de código en bloques para programarla, MakeCode. Con este fin, se crea un programa que incorpora tanto íconos prediseñados como originales. Se programan animaciones sencillas para acompañar y representar de forma gráfica ejercicios narrativos.",
+  "secuencia_de_la_guia": [
+    "Nota Identificar en una actividad de programación desconectada los conceptos de algoritmo, programa, procesador y programador(a).",
+    "Proponer, ejecutar y verificar una secuencia de instrucciones para realizar una tarea.",
+    "12 fichas."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 15% de avance de la sesión Sesión 1Grado 5º Guía 1 Estudiantes Algoritmo: conjunto de instrucciones secuenciales con el fin de describir los pasos en un proceso. Programa: conjunto de algoritmos escritos en un lenguaje específico para ser interpretados por un procesador. Programador(a): persona que diseña programas para que un procesador ejecute. Procesador: dispositivo electrónico que entiende programas y los ejecuta automáticamente. Verificador(a): persona encargada de comprobar que un programa cumpla su objetivo. Glosario Para recordar mejor estos conceptos, vas a trabajar en grupos de 2 a 3 personas, según las instrucciones de tu docente. La misión de tu equipo será “simular” la programación y movimiento de otro dispositivo que tiene un computador dentro, un robot que puede evitar obstáculos dentro de un bosque y ubicar cámaras para estudiar las especies animales que lo habitan. En esta simulación, las cuadrículas en los anexos (Anexos 1.1, 1.2 y 1.3) corresponden a segmentos del “bosque” que se van a estudiar y las fichas1 representan las “cámaras” que se van a ubicar allí. Esta sección corresponde al 85% de avance de la sesión 1. Como fichas puedes usar monedas, semillas, tapas, fichas de parqués u otro elemento semejante. Anexo Anexo 1. 1",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 15% de avance de la sesión Sesión 1Grado 5º Guía 1 Estudiantes Algoritmo: conjunto de instrucciones secuenciales con el fin de describir los pasos en un proceso. Programa: conjunto de algoritmos escritos en un lenguaje específico para ser interpretados por un procesador. Programador(a): persona que diseña programas para que un procesador ejecute. Procesador: dispositivo electrónico que entiende programas y los ejecuta automáticamente. Verificador(a): persona encargada de comprobar que un programa cumpla su objetivo. Glosario Para recordar mejor estos conceptos, vas a trabajar en grupos de 2 a 3 personas, según las instrucciones de tu docente. La misión de tu equipo será “simular” la programación y movimiento de otro dispositivo que tiene un computador dentro, un robot que puede evitar obstáculos dentro de un bosque y ubicar cámaras para estudiar las especies animales que lo habitan. En esta simulación, las cuadrículas en los anexos (Anexos 1.1, 1.2 y 1.3) corresponden a segmentos del “bosque” que se van a estudiar y las fichas1 representan las “cámaras” que se van a ubicar allí. Esta sección corresponde al 85% de avance de la sesión 1. Como fichas puedes usar monedas, semillas, tapas, fichas de parqués u otro elemento semejante. Anexo Anexo 1. 1",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Aprendizajes de la guía Sesión 2 Sesión 3",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Aprendizajes de la guía Sesión 2 Sesión 3",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Nota Identificar en una actividad de programación desconectada los conceptos de algoritmo, programa, procesador y programador(a).",
+        "Proponer, ejecutar y verificar una secuencia de instrucciones para realizar una tarea.",
+        "12 fichas."
+      ],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 15% de avance de la sesión Sesión 1Grado 5º Guía 1 Estudiantes Algoritmo: conjunto de instrucciones secuenciales con el fin de describir los pasos en un proceso. Programa: conjunto de algoritmos escritos en un lenguaje específico para ser interpretados por un procesador. Programador(a): persona que diseña programas para que un procesador ejecute. Procesador: dispositivo electrónico que entiende programas y los ejecuta",
+        "desarrollo": "Desconectadas Sesión 1Grado 5º Guía 1 Estudiantes",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Guía 1Grado 5º 1Sesión Piensa por un momento en la palabra computador",
+          "Es posible que lo primero que se te venga a la mente sea una pantalla, la de un computador portátil o la de un computador de escritorio. ¿Pensaste quizás en algo diferente, como un celular? Piensa en otros ejemplos de aparatos y dispositivos que pudieran asociarse a esa palabra. ¿Relacionaste la palabra computador con un reloj digital, un horno microondas o una lavadora? Si así lo hiciste, seguro tienes claro que un computador es una máquina electrónica con la capacidad de realizar una o varias tareas que se le indiquen",
+          "Ahora piensa por un momento en una lavadora. ¿Cómo determina una lavadora el momento de iniciar el ciclo de lavado? ¿Cuándo dejar caer el detergente? Cuando oprimes el ciclo de lavado suave, por ejemplo, la lavadora determina la cantidad de agua, su temperatura y cuántas veces gira su tambor, entre otras acciones",
+          "Pero ¿cómo logra esto? Una posible respuesta es que la lavadora necesita que generemos unas instrucciones para que ejecute las acciones correspondientes de manera lógica y secuencial",
+          "Como quizás recuerdas, estas instrucciones se llaman algoritmos",
+          "Las lavadoras modernas incluyen procesadores que ejecutan algoritmos, estos deben estar escritos en un lenguaje específico llamado programa, el cual es desarrollado por una persona, conocida como programadora o programador",
+          "En el ejemplo de la lavadora, al elegir el ciclo de lavado suave, se ejecuta un programa con las instrucciones para que empiece a lavar, escurrir y centrifugar."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

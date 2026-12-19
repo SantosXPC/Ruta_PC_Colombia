@@ -1,0 +1,108 @@
+{
+  "guia_id": "3.2",
+  "archivo_pdf": "articles-411757_recurso_1.pdf",
+  "isbn": "978-628-7934-32-0",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 3°",
+  "grado_numerico": 3,
+  "guia": "Guía 2",
+  "guia_numerico": 2,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "El lado creativo",
+  "identificacion_de-los_aprendizajes": [
+    "APAD",
+    "LPD"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Programar en bloques",
+      "nivel": "N1",
+      "subtema_canonico": "programar_bloques"
+    },
+    {
+      "tema": "Usar un editor para programar",
+      "nivel": "N1",
+      "subtema_canonico": "usar_editor"
+    },
+    {
+      "tema": "Scratch",
+      "nivel": "N1",
+      "subtema_canonico": "scratch"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "3.1",
+        "grado": "Grado 3°",
+        "titulo": "Un lenguaje para hablar con los computadores"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "3.3",
+        "grado": "Grado 3°",
+        "titulo": "Por las ramas"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "2.2",
+            "grado": "Grado 2°",
+            "titulo_guia": "Las misiones: Nuevos lenguajes",
+            "tema_origen": "Programar en bloques",
+            "nivel_origen": "N0",
+            "tema_destino": "Programar en bloques",
+            "nivel_destino": "N1",
+            "subtema_canonico": "programar_bloques",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "2.2",
+            "grado": "Grado 2°",
+            "titulo_guia": "Las misiones: Nuevos lenguajes",
+            "tema_origen": "Usar un editor para programar",
+            "nivel_origen": "N0",
+            "tema_destino": "Usar un editor para programar",
+            "nivel_destino": "N1",
+            "subtema_canonico": "usar_editor",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "3.1",
+            "grado": "Grado 3°",
+            "titulo_guia": "Un lenguaje para hablar con los computadores",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ],
+        "siguientes": [
+          {
+            "guia_id": "4.4",
+            "grado": "Grado 4°",
+            "titulo_guia": "A que te cojo ratón",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N1",
+            "tema_destino": "Scratch - bucles - condicionales",
+            "nivel_destino": "N2",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N1 -> N2"
+          }
+        ]
+      }
+    }
+  ]
+}

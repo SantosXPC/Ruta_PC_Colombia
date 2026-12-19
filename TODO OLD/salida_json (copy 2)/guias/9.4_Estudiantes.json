@@ -1,0 +1,168 @@
+{
+  "codigo_progresion": "9.4",
+  "archivo_pdf": "articles-411803_recurso_1.pdf",
+  "isbn": "978-628-7935-16-7",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 9°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Encuentro con Python",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "9.4",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "9.4 Encuentro con Python",
+    "descripcion_breve_poster": "N0Lenguaje Python; N0Condicionales y bucles en Python; N0Variables en Python.",
+    "items_literales_poster": [
+      "N0Lenguaje Python",
+      "N0Condicionales y bucles en Python",
+      "N0Variables en Python"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía explorarás el lenguaje de programación Python, comenzando con una introducción a sus características y la creación de programas básicos en un editor interactivo",
+    "Aprenderás a manejar entradas y salidas mediante las funciones input() y print(), y profundizarás en el uso de condicionales para tomar decisiones lógicas en sus programas",
+    "Posteriormente, te centrarás en la sintaxis de condicionales en Python y cómo implementar ciclos “mientras que” (while) en el contexto del desarrollo de videojuegos, integrando todos estos conceptos para construir soluciones computacionales",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "En esta guía explorarás el lenguaje de programación Python, comenzando con una introducción a sus características y la creación de programas básicos en un editor interactivo. Aprenderás a manejar entradas y salidas mediante las funciones input() y print(), y profundizarás en el uso de condicionales para tomar decisiones lógicas en sus programas. Posteriormente, te centrarás en la sintaxis de condicionales en Python y cómo",
+  "secuencia_de_la_guia": [
+    "Crear programas en Python que permitan interactuar con los usuarios.",
+    "Comparar las entradas y salidas disponibles en Python respecto a las de un dispositivo como la micro:bit.",
+    "Reconocer las diferencias entre las variables de tipo texto y numéricas.",
+    "Dispositivo con acceso a Internet o con Anaconda instalado.",
+    "Reconocer el uso de las estructuras condicionales en diferentes situaciones.",
+    "Diseñar soluciones a situaciones problemas, utilizando correctamente los condicionales.",
+    "Tres copias del Anexo 3.1, dos sets de reacciones del Anexo 3.2.",
+    "Comprender la sintaxis de condicionales en Python.",
+    "Explicar cómo se programan condicionales en Python.",
+    "Aplicar condicionales para resolver problemas prácticos.",
+    "Utilizar del ciclo “mientras que” en el desarrollo de videojuegos.",
+    "Integrar ciclos y condicionales para controlar el flujo de un juego.",
+    "Aplicar la sintaxis del ciclo “mientras que” en pseudocódigo.",
+    "Un dado."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Anexos ¿Lo conoces? ¿Lo has escuchado antes? ¿Qué otros lenguajes de programación conoces? ¿En qué se parecen? ¿En qué se diferencian? Esta sección corresponde al 33% de avance de la sesión Python es un lenguaje de programación muy popular, utilizado en aplicaciones web, desarrollo de software, ciencia de datos y aprendizaje automático (machine learning). Los desarrolladores prefieren Python debido a su eficiencia y facilidad de aprendizaje, así como a su compatibilidad con diversas plataformas. Además, Python es de uso gratuito y se integra eficazmente con diferentes tipos de sistemas. Una de las características de Python es que se pueden leer y comprender fácilmente los programas escritos en este lenguaje, debido a que su sintaxis básica es similar a la del inglés. Por esta razón, vas a encontrar funciones como: round(), sum(), replace(), sort() o print(), que, si las traduces al español, es fácil predecir lo que hacen. En este caso, redondear un número, sumar, reemplazar, ordenar o imprimir. En esta sesión vas a empezar por la más común y usada de todas: print(). Para programar en Python vas a utilizar un editor interactivo. Sigue las instrucciones de tu docente o consulta el Anexo 1.1 o 1.2, que contiene tutoriales detallados para ingresar al editor que tu docente indique. 3 páginas Anexo 1. 1 Anexo 1. 2 Una vez abierto tu editor de Python, el siguiente paso es aprender a utilizarlo correctamente. Esto te permitirá escribir y ejecutar código de manera interactiva, documentar tu proceso de pensamiento y visualizar datos de manera intuitiva. Sesión 1Grado 9º EstudiantesGuía 4 ¿Qué crees que hará este código cuando lo ejecutes? Enlace print(\"¡Hola, Mundo!\") Escribe tu predicción aquí: ¿Qué crees que pasaría si olvidas escribir un paréntesis? ¿Qué pasaría si no utilizas las comillas “”? Ahora escribe y ejecuta el código en tu cuaderno de Python. Haz clic en el botón de “Ejecutar”, que normalmente es un botón de forma triangular y que cambia dependiendo de las herramientas que estás utilizando. ¿Qué sucedió? Como ves, hay varios elementos en una sola línea de código. Haz pruebas y observa lo que pasa. Recuerda volver al código original antes de introducir otro cambio. Es probable que en otros lenguajes de programación hayas aprendido sobre variables. En Python, las variables se definen escribiendo su nombre, seguido por un igual, y luego su valor, así: Editor de Python en línea: Acceso a un editor de Python. Existen muchas otras plataformas que permiten programar en Python y probar estos programas. Por ejemplo, Google ofrece una herramienta en línea. Para empezar, vas a probar algunas funciones. Observa el siguiente código: Al nombrar variables en Python, es importante seguir algunas reglas: el nombre debe empezar siempre con una letra (no con números), no puede contener espacios ni símbolos como puntos, comas o variable = valor Ejemplo: edad = 23 hora = 12 Sesión 1Grado 9º EstudiantesGuía 4 El símbolo # se usa para colocar un comentario. Todo lo que esté a continuación, no será interpretado como programa. Observa los siguientes ejemplos de variables y las razones por las que generan errores. Puedes probarlas en tu cuaderno para observar qué sucede si intentas crear este tipo de variables: Editor interactivo: entorno de programación que permite escribir y ejecutar código en el mismo lugar, viendo resultados al instante para facilitar el aprendizaje. Ejecutar: en programación, significa poner en marcha un programa o un código para que la computadora realice las instrucciones escritas y muestre el resultado esperado. Glosario 1edad = 15 (no puede empezar con número) numero-zapatos = 3 (no se permite el guion -) cantidad estudiantes = 40 (no se permiten espacios) nombre.estudiante = \"Ana\" (no se permite el punto) signos especiales, y solo se permite el uso del guion bajo (_) para separar palabras. Además, es recomendable usar nombres claros que describan lo que se está guardando. Entonces, cuando los nombres de las variables tienen varias palabras, usamos el guion bajo para separarlas. Por ejemplo: numero_zapatos = 3 cantidad_estudiantes = 40 Y si queremos que la variable guarde texto, usamos comillas: nombre = \"Mariana\" Sesión 1Grado 9º EstudiantesGuía 4 Organízate en grupos, siguiendo las indicaciones de tu docente. Ahora vas a familiarizarte con las operaciones básicas en Python, como la suma, resta, multiplicación y división. Estas operaciones son fundamentales para realizar cálculos y desarrollar programas más complejos. Observa el siguiente código y explica lo que hace. Escribe tu explicación en el recuadro. ¿Es fácil de entender? ¿Por qué? Esta sección corresponde al 67% de avance de la sesión # Suma a = 10 b = 5 suma = a + b print(\"Suma: \", suma) # Resta resta = a - b print(\"Resta: \", resta) # Multiplicación multiplicacion = a * b print(\"Multiplicación: \", multiplicacion) # División division = a / b print(\"División: \", division) Ahora replícalos en tu cuaderno de Python y pruébalos. No olvides hacer clic en ejecutar. ¿Qué sucede si quitas los # del código? ¿Cuáles crees que serán los valores resultantes de las operaciones? ¿Qué ocurre si cambias los valores de las variables a y b por otros números? ¿Qué pasa si escribes una variable en mayúsculas en el print()?",
+  "lo_que_debemos_saber_modificado": "Anexos ¿Lo conoces? ¿Lo has escuchado antes? ¿Qué otros lenguajes de programación conoces? ¿En qué se parecen? ¿En qué se diferencian? Esta sección corresponde al 33% de avance de la sesión Python es un lenguaje de programación muy popular, utilizado en aplicaciones web, desarrollo de software, ciencia de datos y aprendizaje automático (machine learning). Los desarrolladores prefieren Python debido a su eficiencia y facilidad de aprendizaje, así como a su compatibilidad con diversas plataformas. Además, Python es de uso gratuito y se integra eficazmente con diferentes tipos de sistemas. Una de las características de Python es que se pueden leer y comprender fácilmente los programas escritos en este lenguaje, debido a que su sintaxis básica es similar a la del inglés. Por esta razón, vas a encontrar funciones como: round(), sum(), replace(), sort() o print(), que, si las traduces al español, es fácil predecir lo que hacen. En este caso, redondear un número, sumar, reemplazar, ordenar o imprimir. En esta sesión vas a empezar por la más común y usada de todas: print(). Para programar en Python vas a utilizar un editor interactivo. Sigue las instrucciones de tu docente o consulta el Anexo 1.1 o 1.2, que contiene tutoriales detallados para ingresar al editor que tu docente indique. 3 páginas Anexo 1. 1 Anexo 1. 2 Una vez abierto tu editor de Python, el siguiente paso es aprender a utilizarlo correctamente. Esto te permitirá escribir y ejecutar código de manera interactiva, documentar tu proceso de pensamiento y visualizar datos de manera intuitiva. Sesión 1Grado 9º EstudiantesGuía 4 ¿Qué crees que hará este código cuando lo ejecutes? Enlace print(\"¡Hola, Mundo!\") Escribe tu predicción aquí: ¿Qué crees que pasaría si olvidas escribir un paréntesis? ¿Qué pasaría si no utilizas las comillas “”? Ahora escribe y ejecuta el código en tu cuaderno de Python. Haz clic en el botón de “Ejecutar”, que normalmente es un botón de forma triangular y que cambia dependiendo de las herramientas que estás utilizando. ¿Qué sucedió? Como ves, hay varios elementos en una sola línea de código. Haz pruebas y observa lo que pasa. Recuerda volver al código original antes de introducir otro cambio. Es probable que en otros lenguajes de programación hayas aprendido sobre variables. En Python, las variables se definen escribiendo su nombre, seguido por un igual, y luego su valor, así: Editor de Python en línea: Acceso a un editor de Python. Existen muchas otras plataformas que permiten programar en Python y probar estos programas. Por ejemplo, Google ofrece una herramienta en línea. Para empezar, vas a probar algunas funciones. Observa el siguiente código: Al nombrar variables en Python, es importante seguir algunas reglas: el nombre debe empezar siempre con una letra (no con números), no puede contener espacios ni símbolos como puntos, comas o variable = valor Ejemplo: edad = 23 hora = 12 Sesión 1Grado 9º EstudiantesGuía 4 El símbolo # se usa para colocar un comentario. Todo lo que esté a continuación, no será interpretado como programa. Observa los siguientes ejemplos de variables y las razones por las que generan errores. Puedes probarlas en tu cuaderno para observar qué sucede si intentas crear este tipo de variables: Editor interactivo: entorno de programación que permite escribir y ejecutar código en el mismo lugar, viendo resultados al instante para facilitar el aprendizaje. Ejecutar: en programación, significa poner en marcha un programa o un código para que la computadora realice las instrucciones escritas y muestre el resultado esperado. Glosario 1edad = 15 (no puede empezar con número) numero-zapatos = 3 (no se permite el guion -) cantidad estudiantes = 40 (no se permiten espacios) nombre.estudiante = \"Ana\" (no se permite el punto) signos especiales, y solo se permite el uso del guion bajo (_) para separar palabras. Además, es recomendable usar nombres claros que describan lo que se está guardando. Entonces, cuando los nombres de las variables tienen varias palabras, usamos el guion bajo para separarlas. Por ejemplo: numero_zapatos = 3 cantidad_estudiantes = 40 Y si queremos que la variable guarde texto, usamos comillas: nombre = \"Mariana\" Sesión 1Grado 9º EstudiantesGuía 4 Organízate en grupos, siguiendo las indicaciones de tu docente. Ahora vas a familiarizarte con las operaciones básicas en Python, como la suma, resta, multiplicación y división. Estas operaciones son fundamentales para realizar cálculos y desarrollar programas más complejos. Observa el siguiente código y explica lo que hace. Escribe tu explicación en el recuadro. ¿Es fácil de entender? ¿Por qué? Esta sección corresponde al 67% de avance de la sesión # Suma a = 10 b = 5 suma = a + b print(\"Suma: \", suma) # Resta resta = a - b print(\"Resta: \", resta) # Multiplicación multiplicacion = a * b print(\"Multiplicación: \", multiplicacion) # División division = a / b print(\"División: \", division) Ahora replícalos en tu cuaderno de Python y pruébalos. No olvides hacer clic en ejecutar. ¿Qué sucede si quitas los # del código? ¿Cuáles crees que serán los valores resultantes de las operaciones? ¿Qué ocurre si cambias los valores de las variables a y b por otros números? ¿Qué pasa si escribes una variable en mayúsculas en el print()?",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Mayo a octubre 2024 1.755 docentes, en 38 mesas de trabajo de las 5 regiones del país, validan la versión inicial de las guías y proponen ajustes para hacerlas más adaptables e inclusivas. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Agosto 2024 a mayo 2025 Diagramación e impresión de las guías para entrega a los nodos de pensamiento computacional. Marzo a septiembre 2025 2.100 docentes de los 420 nodos prueban las guías en sus aulas. Se recopilan sugerencias de ajustes a partir de este ejercicio. Grado 9º EstudiantesGuía 4 Aprendizajes de la guía En esta guía explorarás el lenguaje de programación Python, comenzando con una introducción a sus características y la creación de programas básicos en un editor interactivo. Aprenderás a manejar entradas y salidas mediante las funciones input() y print(), y profundizarás en el uso de condicionales para tomar decisiones lógicas en sus programas. Posteriormente, te centrarás en la sintaxis de condicionales en Python y cómo implementar ciclos “mientras que” (while) en el contexto del desarrollo de videojuegos, integrando todos estos conceptos para construir soluciones computacionales. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía En esta sesión, se aprenderá qué es Python y cuáles son sus principales características. Crearás tus primeros programas en un editor interactivo utilizando variables y operaciones sencillas. La segunda sesión se centrará en el concepto de entradas y salidas en programación. Se utilizará la función input() de Python para recibir datos del usuario y la función print() para mostrar resultados y mensajes en pantalla, comprendiendo así cómo interactuar con el usuario en un programa. Sesión 2",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Mayo a octubre 2024 1.755 docentes, en 38 mesas de trabajo de las 5 regiones del país, validan la versión inicial de las guías y proponen ajustes para hacerlas más adaptables e inclusivas. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Agosto 2024 a mayo 2025 Diagramación e impresión de las guías para entrega a los nodos de pensamiento computacional. Marzo a septiembre 2025 2.100 docentes de los 420 nodos prueban las guías en sus aulas. Se recopilan sugerencias de ajustes a partir de este ejercicio. Grado 9º EstudiantesGuía 4 Aprendizajes de la guía En esta guía explorarás el lenguaje de programación Python, comenzando con una introducción a sus características y la creación de programas básicos en un editor interactivo. Aprenderás a manejar entradas y salidas mediante las funciones input() y print(), y profundizarás en el uso de condicionales para tomar decisiones lógicas en sus programas. Posteriormente, te centrarás en la sintaxis de condicionales en Python y cómo implementar ciclos “mientras que” (while) en el contexto del desarrollo de videojuegos, integrando todos estos conceptos para construir soluciones computacionales. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía En esta sesión, se aprenderá qué es Python y cuáles son sus principales características. Crearás tus primeros programas en un editor interactivo utilizando variables y operaciones sencillas. La segunda sesión se centrará en el concepto de entradas y salidas en programación. Se utilizará la función input() de Python para recibir datos del usuario y la función print() para mostrar resultados y mensajes en pantalla, comprendiendo así cómo interactuar con el usuario en un programa. Sesión 2",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": 17,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Crear programas en Python que permitan interactuar con los usuarios.",
+        "Comparar las entradas y salidas disponibles en Python respecto a las de un dispositivo como la micro:bit.",
+        "Reconocer las diferencias entre las variables de tipo texto y numéricas.",
+        "Dispositivo con acceso a Internet o con Anaconda instalado."
+      ],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 40% de avance de la sesión En tus proyectos de programación encontrarás dos conceptos clave: entradas y salidas. Si has trabajado con otros lenguajes como MakeCode, recordarás que las entradas se refieren a cualquier dato o información que se introduce en un sistema, dispositivo o programa para ser procesado. En el contexto de la programación, las entradas pueden provenir de varias fuentes, como el teclado, el ratón, a",
+        "desarrollo": "Conectadas Una estudiante está creando un programa en Python para ayudar a sus amigas y amigos a personalizar saludos. El programa debe pedir a cada usuario que ingrese su nombre utilizando la función input(), y luego imprimir un mensaje de saludo personalizado usando la función print(). Un niño quiere hacer un programa para ayudar a sus amigos y amigas a calcular la edad de sus abuelos(as). El programa debe pedir a cada persona que ingrese el añ",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? Si tus respuestas a las preguntas anteriores fueron “Parcialmente” o “Aún no”, regresa a los contenidos de la sesión, particularmente a \"Lo que sabemos, lo que debemos saber\", lee cuidadosamente y pide apoyo a tu docente co"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Python se puede utilizar con herramientas de accesibilidad, como lectores de pantalla y software de reconocimiento de voz, en caso de ser necesario."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": 25,
+      "resumen": "Reconocer la computación como un campo que se ha beneficiado de la diversidad y la colaboración. Mencionar algunas mujeres que han sido líderes en el desarrollo de la computación. Programar soluciones computacionales usando un lenguaje basado en texto.",
+      "aprendizajes_esperados": [
+        "Reconocer el uso de las estructuras condicionales en diferentes situaciones.",
+        "Diseñar soluciones a situaciones problemas, utilizando correctamente los condicionales.",
+        "Tres copias del Anexo 3.1, dos sets de reacciones del Anexo 3.2."
+      ],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 33% de avance de la sesión Es posible que recuerdes que en grados anteriores aprendiste sobre los condicionales. Los condicionales son esas reglas que permiten que un código o programa se ejecute como queremos, tomando decisiones basadas en ciertas condiciones. En programación, los condicionales se usan para ejecutar diferentes bloques de código dependiendo de si una condición es verdadera o falsa. Los condicionales lo",
+        "desarrollo": "Desconectadas Esto es importante porque señala claramente dónde termina la secuencia de instrucciones, facilitando la comprensión de dónde comienza y termina cada parte del algoritmo. Además de “Si”, podemos usar otras formas para verificar nuestras condiciones: Si no, si: se utiliza para verificar condiciones adicionales si la condición anterior no se cumple. Si no: opcionalmente, se utiliza al final para ejecutar un bloque de código si ninguna",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? Aprovecha este espacio final para hacer un esquema en el que resumas algo de lo que aprendiste. En este punto podrías realizar un comparativo sobre cómo resolverías los retos en un diagrama basado en bloques como MakeCode."
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 3.1",
+        "Anexo 3.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": 30,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Comprender la sintaxis de condicionales en Python.",
+        "Explicar cómo se programan condicionales en Python.",
+        "Aplicar condicionales para resolver problemas prácticos.",
+        "Dispositivo con acceso a Internet o con Anaconda instalado."
+      ],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 60% de avance de la sesión Casi todas las personas hemos jugado algún tipo de videojuego alguna vez, desde juegos simples en el celular hasta algunos más avanzados en consolas y computadoras. ¿Alguna vez te has preguntado cómo se crean estos juegos? Detrás de cada juego hay un mundo de programación y lógica que permite que los personajes se muevan, los niveles cambien y la historia se desarrolle. Ahora que sabemos cons",
+        "desarrollo": "Conectadas Diseñen un programa que lea un número y determine si es o no múltiplo de 3. Programen un algoritmo que permita determinar si un(a) estudiante aprueba o reprueba un curso, sabiendo que aprobará si su promedio de tres calificaciones es mayor o igual a 70; reprueba en caso contrario. Creen un programa que le pida al usuario la temperatura (en grados Celsius). Si la temperatura es menor a 20 grados, imprime “Hace frío”. Tabla 1. Precio por",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? Si tus respuestas a las preguntas anteriores fueron “Parcialmente” o “Aún no”, regresa a la sección \"Lo que sabemos, lo que debemos saber \"y lee cuidadosamente estos contenidos con ayuda de tu docente. Toma nota de las cosa"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": 38,
+      "resumen": "Matemáticas Se desarrollan actividades desconectadas y conectadas que implican el desarrollo de algoritmos y la aplicación de la lógica matemática en situaciones prácticas. De igual manera, se fortalecen conceptos como variables y se proponen ejercicios con operaciones básicas para la resolución de problemas. En esta guía se recuerdan conceptos de la programación trabajados en otros grados y se fomenta el desarrollo de habilidades técnicas para aprender un nuevo lenguaje de programación desde sus aspectos básicos. A continuación, se menciona la conexión de esta guía con otra área del aprendizaje: Conexión con otras áreas Grado 9º EstudiantesGuía 4",
+      "aprendizajes_esperados": [
+        "Utilizar del ciclo “mientras que” en el desarrollo de videojuegos.",
+        "Integrar ciclos y condicionales para controlar el flujo de un juego.",
+        "Aplicar la sintaxis del ciclo “mientras que” en pseudocódigo.",
+        "Dispositivo con acceso a Internet o con Anaconda instalado.",
+        "Un dado."
+      ],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 40% de avance de la sesión En el desarrollo de videojuegos, el uso de ciclos es fundamental para crear bucles de juego que permitan acciones repetitivas, como actualizar la pantalla, detectar entradas del usuario y manejar la lógica del juego. Uno de los ciclos más importantes es el ciclo “mientras que”, el cual repite un bloque de código siempre que una condición específica sea verdadera. Imagina que estás desarrollan",
+        "desarrollo": "Conectadas Sesión 5Grado 9º EstudiantesGuía 4 Para adivinar repetidamente se requiere utilizar un ciclo while. Si el o la usuaria adivina un número mayor que el número seleccionado aleatoriamente, recibe el mensaje “¡Inténtalo de nuevo!. Has ingresado un número demasiado grande”. Si el o la usuaria adivina un número que es menor que el número seleccionado al azar, el usuario obtiene el mensaje “¡Inténtalo de nuevo! Has ingresado un número demasia",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? Antes de irte, completa el tiquete de salida del"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 1.3",
+        "Anexo 3.1",
+        "Anexo 3.2",
+        "Anexo 5.1"
+      ]
+    }
+  ]
+}

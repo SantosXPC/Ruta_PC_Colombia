@@ -1,0 +1,54 @@
+{
+  "codigo": "6.1",
+  "titulo": "Certezas en la incertidumbre",
+  "saberes_previos_requeridos": [
+    "Experiencia previa en el uso del editor de bloques MakeCode (se sugiere haber realizado la guía 1 de grado 5° si no se ha utilizado antes)"
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a trabajar con eventos aleatorios con el fin de caracterizarlos estadísticamente. En el diseño del programa se trabaja con el diagrama de flujo como herramienta para desarrollar los algoritmos, incluyendo el uso de bucles y condicionales, la generación de números aleatorios y el uso de variables en simulación sobre MakeCode y micro:bit.",
+  "aprendizajes": [
+    "Describir el proceso de diseño y desarrollo de un programa que incluye condicionales y bucles, y analizarlo identificando posibles oportunidades de mejora.",
+    "Usar diagramas para representar algoritmos que incluyen condicionales y bucles.",
+    "Explicar el flujo de los algoritmos, cómo cambian las variables durante su ejecución y anticipar los resultados.",
+    "Utilizar condicionales para comparar una variable con un valor.",
+    "Simular un evento o fenómeno de la naturaleza que sucede al azar.",
+    "Definir y utilizar variables numéricas para organizar información y realizar cálculos."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición, Prácticas de datos",
+      "desarrollo": "Se abordan dos formas de plasmar un algoritmo (en palabras y con un diagrama de flujo) mediante la simulación manual del nacimiento de bebés en un hospital usando un dado, organizando datos en una tabla y calculando promedios."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración, Modelación y simulación",
+      "desarrollo": "Se aborda el uso de MakeCode y la micro:bit, el diseño de programas sencillos en bloques para mostrar números al azar de forma indefinida y la utilización de condicionales sencillos."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración, Prácticas de datos",
+      "desarrollo": "Se programa en bloques el algoritmo diseñado, creando variables, realizando cálculos sencillos, repitiendo instrucciones un número fijo de veces y realizando pruebas con miles de números aleatorios generados."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación, Prácticas de datos",
+      "desarrollo": "Se utiliza un simulador en línea (PhET: Centro y Variabilidad) para examinar el azar presente en el lanzamiento de un balón, calcular la mediana y la media, y analizar la distancia típica."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación, Lógica, programación y depuración",
+      "desarrollo": "Se integra lo aprendido para resolver el reto de estimar la cantidad total de lluvia en un año simulando días, semanas y meses con MakeCode y analizando el comportamiento de grandes volúmenes de datos aleatorios."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión directa con Matemáticas, profundizando en el pensamiento aleatorio, promedios, mediana y estadística.",
+    "Glosario incluye conceptos como Procesador, Datos aleatorios, Incertidumbre, Promedio, Mediana y Condicionales.",
+    "Materiales requeridos incluyen dados, dispositivos con acceso a MakeCode o simulador PhET, y los Anexos 1.1 y 1.2.",
+    "Obra bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional, desarrollada por el Ministerio TIC, British Council, ACOFI y la British Computer Society dentro de Colombia Programa."
+  ]
+}

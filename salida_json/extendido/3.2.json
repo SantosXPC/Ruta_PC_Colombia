@@ -1,0 +1,62 @@
+{
+  "codigo": "3.2",
+  "titulo": "El lado creativo",
+  "saberes_previos_requeridos": [
+    "Concepto básico de algoritmo y secuencias de instrucciones.",
+    "Conocimiento general de la interfaz de Scratch y manejo de fondos.",
+    "Uso básico de computadores o tabletas."
+  ],
+  "resumen_de_la_guia": "En esta guía de 6 sesiones, el grupo de estudiantes usa el lenguaje de programación en bloques de Scratch, partiendo desde el diseño de fondos, el uso de diferentes objetos y ejecutando acciones de desplazamiento y eventos con el teclado.",
+  "aprendizajes": [
+    "Entender los lenguajes de programación como un lenguaje formal designado para comunicar instrucciones a un agente de computación.",
+    "Reconocer y utilizar el concepto de algoritmo para nombrar las secuencias de instrucciones que llevan a ejecutar una tarea.",
+    "Reconocer un programa como una secuencia de comandos para realizar una tarea que tiene un inicio, eventos, metas y resultados esperados.",
+    "Predecir el comportamiento de un programa sencillo.",
+    "Reutilizar partes de programas que fueron creados previamente para desarrollar una tarea nueva."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Actividad desconectada para comprender que las actividades cotidianas se dividen en una serie de instrucciones ordenadas (algoritmos) y cómo se comunican a un agente computacional como Tina la robot."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Reconocimiento del entorno de Scratch, aspectos básicos de su interfaz y manejo de fondos (crear, elegir, pintar y subir fondos)."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Identificación de bloques de evento y movimiento mediante actividades conectadas que proponen recorridos cortos relacionados con la geografía colombiana."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Animación sencilla usando el bloque 'fijar tamaño %', reconociendo que los objetos se programan independientemente y cómo guardar proyectos."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Uso del bloque 'al presionar tecla' como nuevo bloque de evento para ejecutar series de instrucciones y permitir movimiento con el teclado en un laberinto."
+    },
+    {
+      "numero": "6",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Actividad evaluativa aplicada en Scratch utilizando el editor de fondos y los bloques vistos en las sesiones anteriores, acompañada de lista de cotejo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con Ciencias Sociales (geografía y relieve colombiano) y Matemáticas (lógica, secuencias y patrones).",
+    "Incluye glosario con conceptos como Algoritmo y Lenguaje de programación.",
+    "Materiales requeridos: computadores o tabletas con acceso a Scratch, proyector y fichas de anexo descargables.",
+    "Publicado por el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC) y el British Council en el marco de Colombia Programa.",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "guia_id": "10.5",
+  "archivo_pdf": "articles-411812_recurso_1.pdf",
+  "isbn": "978-628-7935-32-7",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 10°",
+  "grado_numerico": 10,
+  "guia": "Guía 5",
+  "guia_numerico": 5,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Funciones en Python",
+  "identificacion_de-los_aprendizajes": [
+    "LPD"
+  ],
+  "ejes_tematicos": [
+    "Lógica, programación y depuración"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Python",
+      "nivel": "N1",
+      "subtema_canonico": "python"
+    },
+    {
+      "tema": "Funciones en Python",
+      "nivel": "N0",
+      "subtema_canonico": "python"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "10.4",
+        "grado": "Grado 10°",
+        "titulo": "Recolecta de datos"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "10.6",
+        "grado": "Grado 10°",
+        "titulo": "Evaluación y proyectos"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "9.4",
+            "grado": "Grado 9°",
+            "titulo_guia": "Encuentro con Python",
+            "tema_origen": "Lenguaje Python",
+            "nivel_origen": "N0",
+            "tema_destino": "Python",
+            "nivel_destino": "N1",
+            "subtema_canonico": "python",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "9.4",
+            "grado": "Grado 9°",
+            "titulo_guia": "Encuentro con Python",
+            "tema_origen": "Condicionales y bucles en Python",
+            "nivel_origen": "N0",
+            "tema_destino": "Python",
+            "nivel_destino": "N1",
+            "subtema_canonico": "python",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "9.4",
+            "grado": "Grado 9°",
+            "titulo_guia": "Encuentro con Python",
+            "tema_origen": "Variables en Python",
+            "nivel_origen": "N0",
+            "tema_destino": "Python",
+            "nivel_destino": "N1",
+            "subtema_canonico": "python",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ],
+        "siguientes": [
+          {
+            "guia_id": "11.3",
+            "grado": "Grado 11°",
+            "titulo_guia": "Parqueaderos",
+            "tema_origen": "Funciones en Python",
+            "nivel_origen": "N0",
+            "tema_destino": "Python",
+            "nivel_destino": "N1",
+            "subtema_canonico": "python",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ]
+      }
+    }
+  ]
+}

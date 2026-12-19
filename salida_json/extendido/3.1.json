@@ -1,0 +1,60 @@
+{
+  "codigo": "3.1",
+  "titulo": "Un lenguaje para hablar con los computadores",
+  "saberes_previos_requeridos": [
+    "Revisar y preparar previamente los materiales requeridos para la distribución y recolección.",
+    "Realizar las actividades propuestas antes de trabajarlas con los estudiantes como factor clave en la planeación.",
+    "Asegurar el acceso a computadores y al aplicativo en Internet o la aplicación de escritorio de Scratch instalada."
+  ],
+  "resumen_de_la_guia": "En esta guía sus estudiantes tienen la oportunidad de reconocer el lenguaje de programación en bloques de Scratch. A lo largo de las sesiones, exploran la creación de proyectos interactivos mediante la manipulación desconectada de bloques de código y su posterior aplicación en el entorno conectado de Scratch.",
+  "aprendizajes": [
+    "Entender los lenguajes de programación como un lenguaje formal designado para comunicar instrucciones a un agente de computación.",
+    "Crear programas sencillos utilizando un lenguaje de programación en bloques.",
+    "Reconocer un programa como una secuencia de comandos para realizar una tarea que tiene un inicio, eventos, metas y resultados esperados."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Identificación de múltiples lenguajes para comunicar diferentes tipos de contenidos y expresiones de instrucciones. Uso de actividades desconectadas con instrucciones sencillas para expresar movimientos y construir pequeños programas con bloques de sentencia."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Conocimiento de instrucciones en formato de bloque para programar acciones en Scratch. Interpretación y creación de cortas secuencias de instrucciones para responder a un reto de desplazamiento en un plano cartesiano."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Reconocimiento de más instrucciones de Scratch y abordaje de un reto de programación de mayor dificultad que incluye el bloque de pausa."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Uso por primera vez de Scratch de forma conectada, llevando al editor los bloques trabajados previamente."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Desarrollo de pequeños retos utilizando los bloques de movimiento."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Conectada",
+      "enfoque": "Evaluación",
+      "desarrollo": "Evaluación individual de conocimientos mediante una breve prueba y aplicación de listas de cotejo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Lenguaje (exploración de tipos de lenguaje e interpretación de imágenes) y Matemáticas (conceptos geométricos, grados y ángulos).",
+    "Glosario: Lenguaje de programación, Lenguaje de programación por bloques y Esperar.",
+    "Materiales requeridos: Computadores o tabletas con acceso a Scratch, tarjetas recortadas de anexos y copias de anexos de trabajo.",
+    "Autoría: Ministerio de Tecnologías de la Información y las Comunicaciones, British Council, ACOFI y BCS.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

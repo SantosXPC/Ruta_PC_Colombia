@@ -1,0 +1,115 @@
+{
+  "codigo_progresion": "11.4",
+  "isbn": "978-628-7935-48-8",
+  "licencia": "",
+  "grado": "Grado 11°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Pasar rápido",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "11.4",
+    "ejes_tematicos": [
+      "Computación física"
+    ],
+    "tema_en_poster": "11.4 Pasar rápido",
+    "descripcion_breve_poster": "N2-Pines; N2-Sensore y; N0-Thinkercad; N0-.",
+    "items_literales_poster": [
+      "N2-Pines",
+      "N2-Sensore y",
+      "N0-Thinkercad",
+      "N0-"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Al finalizar esta guía de 5 sesiones de trabajo, se habrá aprendido sobre el concepto de retroalimentación, este concepto es esencial para la creación de sistemas automatizados",
+    "A través de diversas actividades, se avanzará en el uso de la micro:bit en el entorno Tinkercad y su programación para controlar diferentes dispositivos, desde semáforos para mejorar el tráfico en la ciudad hasta sistemas de alarma para la seguridad del hogar",
+    "Estos conocimientos preparan para entender y contribuir al diseño de ciudades más inteligentes y ecológicas",
+    "Con las actividades de esta guía se espera que puedas avanzar en: Grado 11º Guía 4"
+  ],
+  "resumen_de_la_guia": "Sesión 2",
+  "secuencia_de_la_guia": [
+    "Implementar contadores y acumuladores en la programación para realizar seguimientos de eventos, como un conteo en un semáforo para carreras de velocidad. Utilizar la variación de voltaje para controlar actuadores como motores y LED. Integrar sensores (como sensor de proximidad o PIR y fotorresistencias) con actuadores (como motores y parlantes) para crear sistemas automatizados. La Guía 1 del grado 5 introduce el manejo del lenguaje de programación en bloques MakeCode. La Guía 2 del grado 7 introduce el manejo de arreglos en programación. La Guía 3 del grado 6 introduce el manejo de variables en MakeCode. Se utilizarán condicionales anidados en bucles, contadores y acumuladores para reprogramar el semáforo a uno de carreras adaptando su funcionamiento a diferentes situaciones y necesidades. Diseñarán un sistema de alarma de seguridad con un sensor PIR, un piezoeléctrico y un LED, y explorarán cómo ajustar el sonido y la luz mediante la variación de voltaje. Se aprenderá a controlar la velocidad de un motor DC con una fotorresistencia y un transistor TIpin 120, aprendiendo a utilizar la función MAP y sensores para optimizar la eficiencia energética."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 15% de avance de la sesión Anexo",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 15% de avance de la sesión Anexo",
+  "si_se_requiere": "EstudiantesGrado 11º Guía 4 7 Esta unidad trabaja sobre computación física, lo cual implica aprender a interactuar, desde un programa de computador, con el entorno usando sensores y actuadores. Existen dos opciones para lograr este objetivo: En caso de contar con los materiales: implementar dispositivos físicos reales, incluyendo la micro:bit junto con diversos sensores y actuadores, para proporcionar experiencias reales. Esto requerirá la disponibilidad de los materiales solicitados para cada práctica. En caso de no contar con los materiales: explorar la computación física mediante el simulador Tinkercad que ofrece una alternativa al no depender de componentes electrónicos reales. Ten en cuenta que el foco de la guía no es aprender de circuitos eléctricos sino de computación física. En esta guía se optó por la segunda alternativa. Sin embargo, en un contexto donde se cuente con recursos suficientes y tengas aprendizajes previos, también podría implementarse la primera opción. Además, si tu docente desea profundizar, se recomienda realizar una planificación previa utilizando el simulador. Esto permitirá familiarizarse con las herramientas y el contenido, facilitando la orientación en clase y asegurando un uso efectivo del simulador para desarrollar las competencias en computación física. Sobre los materiales Soil Moisture Sensor VCC GND SIG EstudiantesGrado 11º Guía 4 8 A continuación se presentan algunos puntos de conexión con otras áreas: Conexión con otras áreas Ciencias Naturales La guía promueve aprendizajes relacionados con circuitos eléctricos, esto te brinda una base para comprender algunos principios físicos fundamentales detrás de las conexiones. Matemáticas La guía permite aplicar conceptos como proporciones y ecuaciones, promoviendo el pensamiento lógico-matemático. Ingeniería La interacción con sensores, actuadores y microcontroladores introduce conceptos básicos de diseño e implementación de sistemas automatizados, brindando una perspectiva inicial sobre la robótica y la ingeniería de control. Ciencias Sociales Las discusiones sobre el impacto de la automatización y los sistemas inteligentes en la sociedad promueven una visión crítica sobre la tecnología y sus aplicaciones éticas. Soil Moisture Sensor VCC GND SIG EstudiantesGrado 11º Guía 4 9 Objetos o fichas hechas a mano que representen personas. Anexo 1.1, Anexo 1.2 con los 2 vehículos recortados y el plano del peaje, Anexo 1.3 con las instrucciones de la actividad. Aprendizajes esperados Duración sugerida 15% 70% 15% 1Sesión Grado 11º Guía 4 Reconocer cómo la información de entrada se procesa para generar acciones de salida. Entender los conceptos de entrada y salida en la retroalimentación de sistemas automatizados. Identificar cómo la retroalimentación permite ajustar y mejorar el comportamiento del sistema automatizado. Material para la sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por grupo: Lo que sabemos, lo que debemos saber Esta sección corresponde al 15% de avance de la sesión Anexo Anexo 1.1 En esta primera sesión se establecerán las bases para convertirnos en arquitectos(as) de la ciudad del futuro, una ciudad donde la tecnología podría trabajar para el bienestar de sus habitantes. Comenzaremos explorando cómo los conceptos de entrada, salida y retroalimentación son esenciales para el diseño de sistemas inteligentes. Mediante una actividad desconectada simularemos el funcionamiento de las talanqueras automáticas en los peajes de la ciudad del futuro, analizando cómo responden a la presencia de vehículos equipados con un chip o TAG para optimizar la velocidad y seguridad en el paso de los usuarios. Este será nuestro primer paso hacia la creación de una ciudad más eficiente e interconectada. Empecemos por explorar el reto de esta guía, el cual se presenta en el Anexo 1.1. ¿Cómo podríamos aplicar lo que ya sabemos sobre sensores y actuadores para diseñar el sistema automatizado del peaje? ¿Qué conceptos o habilidades adicionales necesitamos aprender para programar la detección del TAG y el control de la talanquera con la micro:bit? No dudes en construir un esquema que refleje lo que entiendes y lo que te falta por aprender para resolverlo. Hasta ahora sabemos que muchos sistemas en nuestro entorno diario funcionan automáticamente, sin necesidad de intervención humana constante. Sabemos que las puertas automáticas de los centros comerciales se abren cuando alguien se acerca y se cierran después de que la persona ha pasado. También hemos observado que para que estos sistemas funcionen correctamente, deben “saber” cuándo actuar y cómo responder a diferentes situaciones.",
+  "si_se_requiere_modificado": "EstudiantesGrado 11º Guía 4 7 Esta unidad trabaja sobre computación física, lo cual implica aprender a interactuar, desde un programa de computador, con el entorno usando sensores y actuadores. Existen dos opciones para lograr este objetivo: En caso de contar con los materiales: implementar dispositivos físicos reales, incluyendo la micro:bit junto con diversos sensores y actuadores, para proporcionar experiencias reales. Esto requerirá la disponibilidad de los materiales solicitados para cada práctica. En caso de no contar con los materiales: explorar la computación física mediante el simulador Tinkercad que ofrece una alternativa al no depender de componentes electrónicos reales. Ten en cuenta que el foco de la guía no es aprender de circuitos eléctricos sino de computación física. En esta guía se optó por la segunda alternativa. Sin embargo, en un contexto donde se cuente con recursos suficientes y tengas aprendizajes previos, también podría implementarse la primera opción. Además, si tu docente desea profundizar, se recomienda realizar una planificación previa utilizando el simulador. Esto permitirá familiarizarse con las herramientas y el contenido, facilitando la orientación en clase y asegurando un uso efectivo del simulador para desarrollar las competencias en computación física. Sobre los materiales Soil Moisture Sensor VCC GND SIG EstudiantesGrado 11º Guía 4 8 A continuación se presentan algunos puntos de conexión con otras áreas: Conexión con otras áreas Ciencias Naturales La guía promueve aprendizajes relacionados con circuitos eléctricos, esto te brinda una base para comprender algunos principios físicos fundamentales detrás de las conexiones. Matemáticas La guía permite aplicar conceptos como proporciones y ecuaciones, promoviendo el pensamiento lógico-matemático. Ingeniería La interacción con sensores, actuadores y microcontroladores introduce conceptos básicos de diseño e implementación de sistemas automatizados, brindando una perspectiva inicial sobre la robótica y la ingeniería de control. Ciencias Sociales Las discusiones sobre el impacto de la automatización y los sistemas inteligentes en la sociedad promueven una visión crítica sobre la tecnología y sus aplicaciones éticas. Soil Moisture Sensor VCC GND SIG EstudiantesGrado 11º Guía 4 9 Objetos o fichas hechas a mano que representen personas. Anexo 1.1, Anexo 1.2 con los 2 vehículos recortados y el plano del peaje, Anexo 1.3 con las instrucciones de la actividad. Aprendizajes esperados Duración sugerida 15% 70% 15% 1Sesión Grado 11º Guía 4 Reconocer cómo la información de entrada se procesa para generar acciones de salida. Entender los conceptos de entrada y salida en la retroalimentación de sistemas automatizados. Identificar cómo la retroalimentación permite ajustar y mejorar el comportamiento del sistema automatizado. Material para la sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por grupo: Lo que sabemos, lo que debemos saber Esta sección corresponde al 15% de avance de la sesión Anexo Anexo 1.1 En esta primera sesión se establecerán las bases para convertirnos en arquitectos(as) de la ciudad del futuro, una ciudad donde la tecnología podría trabajar para el bienestar de sus habitantes. Comenzaremos explorando cómo los conceptos de entrada, salida y retroalimentación son esenciales para el diseño de sistemas inteligentes. Mediante una actividad desconectada simularemos el funcionamiento de las talanqueras automáticas en los peajes de la ciudad del futuro, analizando cómo responden a la presencia de vehículos equipados con un chip o TAG para optimizar la velocidad y seguridad en el paso de los usuarios. Este será nuestro primer paso hacia la creación de una ciudad más eficiente e interconectada. Empecemos por explorar el reto de esta guía, el cual se presenta en el Anexo 1.1. ¿Cómo podríamos aplicar lo que ya sabemos sobre sensores y actuadores para diseñar el sistema automatizado del peaje? ¿Qué conceptos o habilidades adicionales necesitamos aprender para programar la detección del TAG y el control de la talanquera con la micro:bit? No dudes en construir un esquema que refleje lo que entiendes y lo que te falta por aprender para resolverlo. Hasta ahora sabemos que muchos sistemas en nuestro entorno diario funcionan automáticamente, sin necesidad de intervención humana constante. Sabemos que las puertas automáticas de los centros comerciales se abren cuando alguien se acerca y se cierran después de que la persona ha pasado. También hemos observado que para que estos sistemas funcionen correctamente, deben “saber” cuándo actuar y cómo responder a diferentes situaciones.",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. EstudiantesGrado 11º Guía 4 5 Aprendizajes de la guía Al finalizar esta guía de 5 sesiones de trabajo, se habrá aprendido sobre el concepto de retroalimentación, este concepto es esencial para la creación de sistemas automatizados. A través de diversas actividades, se avanzará en el uso de la micro:bit en el entorno Tinkercad y su programación para controlar diferentes dispositivos, desde semáforos para mejorar el tráfico en la ciudad hasta sistemas de alarma para la seguridad del hogar. Estos conocimientos preparan para entender y contribuir al diseño de ciudades más inteligentes y ecológicas. Con las actividades de esta guía se espera que puedas avanzar en: Grado 11º Guía 4 Resumen de la guía Sesión 2",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. EstudiantesGrado 11º Guía 4 5 Aprendizajes de la guía Al finalizar esta guía de 5 sesiones de trabajo, se habrá aprendido sobre el concepto de retroalimentación, este concepto es esencial para la creación de sistemas automatizados. A través de diversas actividades, se avanzará en el uso de la micro:bit en el entorno Tinkercad y su programación para controlar diferentes dispositivos, desde semáforos para mejorar el tráfico en la ciudad hasta sistemas de alarma para la seguridad del hogar. Estos conocimientos preparan para entender y contribuir al diseño de ciudades más inteligentes y ecológicas. Con las actividades de esta guía se espera que puedas avanzar en: Grado 11º Guía 4 Resumen de la guía Sesión 2",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "resumen": "Implementar contadores y acumuladores en la programación para realizar seguimientos de eventos, como un conteo en un semáforo para carreras de velocidad. Utilizar la variación de voltaje para controlar actuadores como motores y LED. Integrar sensores (como sensor de proximidad o PIR y fotorresistencias) con actuadores (como motores y parlantes) para crear sistemas automatizados. La Guía 1 del grado 5 introduce el manejo del lenguaje de programación en bloques MakeCode. La Guía 2 del grado 7 introduce el manejo de arreglos en programación. La Guía 3 del grado 6 introduce el manejo de variables en MakeCode. Se utilizarán condicionales anidados en bucles, contadores y acumuladores para reprogramar el semáforo a uno de carreras adaptando su funcionamiento a diferentes situaciones y necesidades. Diseñarán un sistema de alarma de seguridad con un sensor PIR, un piezoeléctrico y un LED, y explorarán cómo ajustar el sonido y la luz mediante la variación de voltaje. Se aprenderá a controlar la velocidad de un motor DC con una fotorresistencia y un transistor TIpin 120, aprendiendo a utilizar la función MAP y sensores para optimizar la eficiencia energética.",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 1.3"
+      ]
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

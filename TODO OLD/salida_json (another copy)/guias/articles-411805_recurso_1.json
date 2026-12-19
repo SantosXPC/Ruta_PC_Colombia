@@ -1,0 +1,46 @@
+{
+  "guia_id": "9.6",
+  "archivo_pdf": "articles-411805_recurso_1.pdf",
+  "isbn": "978-628-7935-18-1",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 9°",
+  "grado_numerico": 9,
+  "guia": "Guía 6",
+  "guia_numerico": 6,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Evaluación y proyectos",
+  "identificacion_de-los_aprendizajes": [
+    "LPD",
+    "EAP"
+  ],
+  "ejes_tematicos": [
+    "Lógica, programación y depuración",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "aprendizajes": [],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "9.5",
+        "grado": "Grado 9°",
+        "titulo": "Juegos en Python"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "10.1",
+        "grado": "Grado 10°",
+        "titulo": "Certezas en la incertidumbre"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

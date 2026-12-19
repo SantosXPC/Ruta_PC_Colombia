@@ -1,0 +1,146 @@
+{
+  "codigo_progresion": "11.4",
+  "archivo_pdf": "articles-411818_recurso_1.pdf",
+  "isbn": "978-628-7935-48-8",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 11°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Pasar rápido",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "11.4",
+    "ejes_tematicos": [
+      "Computación física"
+    ],
+    "tema_en_poster": "11.4 Pasar rápido",
+    "descripcion_breve_poster": "N2-Pines MakeCode; N2-Sensore y actuadores; N0-Thinkercad; N0Realimentación.",
+    "items_literales_poster": [
+      "N2-Pines MakeCode",
+      "N2-Sensore y actuadores",
+      "N0-Thinkercad",
+      "N0Realimentación"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Al finalizar esta guía de 5 sesiones de trabajo, se habrá aprendido sobre el concepto de retroalimentación, este concepto es esencial para la creación de sistemas automatizados",
+    "A través de diversas actividades, se avanzará en el uso de la micro:bit en el entorno Tinkercad y su programación para controlar diferentes dispositivos, desde semáforos para mejorar el tráfico en la ciudad hasta sistemas de alarma para la seguridad del hogar",
+    "Estos conocimientos preparan para entender y contribuir al diseño de ciudades más inteligentes y ecológicas",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Sesión 2",
+  "secuencia_de_la_guia": [
+    "Implementar contadores y acumuladores en la programación para realizar seguimientos de eventos, como un conteo en un semáforo para carreras de velocidad. Utilizar la variación de voltaje para controlar actuadores como motores y LED. Integrar sensores (como sensor de proximidad o PIR y fotorresistencias) con actuadores (como motores y parlantes) para crear sistemas automatizados. La Guía 1 del grado 5 introduce el manejo del lenguaje de programación en bloques MakeCode. La Guía 2 del grado 7 introduce el manejo de arreglos en programación. La Guía 3 del grado 6 introduce el manejo de variables en MakeCode. Se utilizarán condicionales anidados en bucles, contadores y acumuladores para reprogramar el semáforo a uno de carreras adaptando su funcionamiento a diferentes situaciones y necesidades. Diseñarán un sistema de alarma de seguridad con un sensor PIR, un piezoeléctrico y un LED, y explorarán cómo ajustar el sonido y la luz mediante la variación de voltaje. Se aprenderá a controlar la velocidad de un motor DC con una fotorresistencia y un transistor TIpin 120, aprendiendo a utilizar la función MAP y sensores para optimizar la eficiencia energética."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 15% de avance de la sesión Anexo Anexo 1.1 En esta primera sesión se establecerán las bases para convertirnos en arquitectos(as) de la ciudad del futuro, una ciudad donde la tecnología podría trabajar para el bienestar de sus habitantes. Comenzaremos explorando cómo los conceptos de entrada, salida y retroalimentación son esenciales para el diseño de sistemas inteligentes. Mediante una actividad desconectada simularemos el funcionamiento de las talanqueras automáticas en los peajes de la ciudad del futuro, analizando cómo responden a la presencia de vehículos equipados con un chip o TAG para optimizar la velocidad y seguridad en el paso de los usuarios. Este será nuestro primer paso hacia la creación de una ciudad más eficiente e interconectada. Empecemos por explorar el reto de esta guía, el cual se presenta en el Anexo 1.1. ¿Cómo podríamos aplicar lo que ya sabemos sobre sensores y actuadores para diseñar el sistema automatizado del peaje? ¿Qué conceptos o habilidades adicionales necesitamos aprender para programar la detección del TAG y el control de la talanquera con la micro:bit? No dudes en construir un esquema que refleje lo que entiendes y lo que te falta por aprender para resolverlo. Hasta ahora sabemos que muchos sistemas en nuestro entorno diario funcionan automáticamente, sin necesidad de intervención humana constante. Sabemos que las puertas automáticas de los centros comerciales se abren cuando alguien se acerca y se cierran después de que la persona ha pasado. También hemos observado que para que estos sistemas funcionen correctamente, deben “saber” cuándo actuar y cómo responder a diferentes situaciones. Sesión 1 EstudiantesGrado 11º Guía 4 Figura 1. Lectura de TAG en peaje En esta sesión aprenderás qué partes tienen estos sistemas automáticos e identificarás sus entradas, sus salidas y la retroalimentación. En un sistema automático, la entrada se define como lo que permite recoger la información que un sistema automático necesita para tomar decisiones. Para este ejercicio vas a simular en grupos un sistema de peaje automático como el que se encuentra en muchas carreteras. Figura 2. Dispositivo TAG pegado a la parte interna del vidrio panorámico del vehículo Esto nos lleva a comprender que las máquinas y dispositivos requieren algún tipo de información para decidir cuándo realizar una acción, es decir, lo que llamamos “entrada” y “salida”. Cuando un vehículo se aproxima teniendo pegado en su vidrio delantero un código denominado TAG, Figura 2, el lector del peaje lo lee y procede a levantar la talanquera, ver Figura 1. Si el vehículo no dispone de ese dispositivo, la talanquera no se levantará. Además, la talanquera no debe bajarse hasta que el vehículo haya pasado para no dañarlo. La entrada del sistema, en este caso, sería la detección del dispositivo en el vidrio delantero del vehículo. Sesión 1 EstudiantesGrado 11º Guía 4 Entrada: la información que el sistema recibe para iniciar su operación. En el caso de la talanquera del peaje, la entrada es la detección de un TAG o chip del vehículo por medio de un sensor, como se ve en la Figura 1. Salida: la acción que el sistema ejecuta en respuesta a la entrada recibida. En este caso, la salida es la activación o no de la talanquera, permitiendo o impidiendo el paso del vehículo. Retroalimentación: la información que verifica si el sistema funcionó según lo esperado. En el ejemplo del peaje, la retroalimentación puede ser la confirmación de que la talanquera se abrió correctamente cuando el TAG fue detectado o que permaneció cerrada cuando no se detectó ningún TAG. Glosario La salida es la orden para que la talanquera abra o cierre y la retroalimentación permite saber si el vehículo ya pasó o no. De hecho, existe una segunda retroalimentación y es saber si la talanquera abrió o cerró una vez el sistema dé la orden correspondiente. En esta actividad descubrirás cómo funcionan los conceptos de entrada, salida y retroalimentación simulando un sistema de talanqueras en un peaje que responde de forma automática cuando un vehículo con el TAG válido se acerca. Imaginemos que estamos en un peaje y una talanquera se abre automáticamente al detectar la presencia de un TAG en un vehículo. Ustedes jugarán diferentes roles para ver cómo una simple señal de entrada puede hacer que la talanquera se abra (salida) y cómo el sistema verifica que este realmente se abrió o cerró (retroalimentación). Al final de esta actividad, entenderán mejor cómo estas ideas se utilizan para diseñar y mejorar sistemas automatizados. Usando los dos vehículos recortados del Anexo 1.2, que muestra también un plano de un peaje, simularás con tu grupo el funcionamiento de la talanquera siguiendo las instrucciones dadas en el Anexo 1.3. Anexo Anexo 1.2 Anexo 1.3 Sesión 1 EstudiantesGrado 11º Guía 4",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 15% de avance de la sesión Anexo Anexo 1.1 En esta primera sesión se establecerán las bases para convertirnos en arquitectos(as) de la ciudad del futuro, una ciudad donde la tecnología podría trabajar para el bienestar de sus habitantes. Comenzaremos explorando cómo los conceptos de entrada, salida y retroalimentación son esenciales para el diseño de sistemas inteligentes. Mediante una actividad desconectada simularemos el funcionamiento de las talanqueras automáticas en los peajes de la ciudad del futuro, analizando cómo responden a la presencia de vehículos equipados con un chip o TAG para optimizar la velocidad y seguridad en el paso de los usuarios. Este será nuestro primer paso hacia la creación de una ciudad más eficiente e interconectada. Empecemos por explorar el reto de esta guía, el cual se presenta en el Anexo 1.1. ¿Cómo podríamos aplicar lo que ya sabemos sobre sensores y actuadores para diseñar el sistema automatizado del peaje? ¿Qué conceptos o habilidades adicionales necesitamos aprender para programar la detección del TAG y el control de la talanquera con la micro:bit? No dudes en construir un esquema que refleje lo que entiendes y lo que te falta por aprender para resolverlo. Hasta ahora sabemos que muchos sistemas en nuestro entorno diario funcionan automáticamente, sin necesidad de intervención humana constante. Sabemos que las puertas automáticas de los centros comerciales se abren cuando alguien se acerca y se cierran después de que la persona ha pasado. También hemos observado que para que estos sistemas funcionen correctamente, deben “saber” cuándo actuar y cómo responder a diferentes situaciones. Sesión 1 EstudiantesGrado 11º Guía 4 Figura 1. Lectura de TAG en peaje En esta sesión aprenderás qué partes tienen estos sistemas automáticos e identificarás sus entradas, sus salidas y la retroalimentación. En un sistema automático, la entrada se define como lo que permite recoger la información que un sistema automático necesita para tomar decisiones. Para este ejercicio vas a simular en grupos un sistema de peaje automático como el que se encuentra en muchas carreteras. Figura 2. Dispositivo TAG pegado a la parte interna del vidrio panorámico del vehículo Esto nos lleva a comprender que las máquinas y dispositivos requieren algún tipo de información para decidir cuándo realizar una acción, es decir, lo que llamamos “entrada” y “salida”. Cuando un vehículo se aproxima teniendo pegado en su vidrio delantero un código denominado TAG, Figura 2, el lector del peaje lo lee y procede a levantar la talanquera, ver Figura 1. Si el vehículo no dispone de ese dispositivo, la talanquera no se levantará. Además, la talanquera no debe bajarse hasta que el vehículo haya pasado para no dañarlo. La entrada del sistema, en este caso, sería la detección del dispositivo en el vidrio delantero del vehículo. Sesión 1 EstudiantesGrado 11º Guía 4 Entrada: la información que el sistema recibe para iniciar su operación. En el caso de la talanquera del peaje, la entrada es la detección de un TAG o chip del vehículo por medio de un sensor, como se ve en la Figura 1. Salida: la acción que el sistema ejecuta en respuesta a la entrada recibida. En este caso, la salida es la activación o no de la talanquera, permitiendo o impidiendo el paso del vehículo. Retroalimentación: la información que verifica si el sistema funcionó según lo esperado. En el ejemplo del peaje, la retroalimentación puede ser la confirmación de que la talanquera se abrió correctamente cuando el TAG fue detectado o que permaneció cerrada cuando no se detectó ningún TAG. Glosario La salida es la orden para que la talanquera abra o cierre y la retroalimentación permite saber si el vehículo ya pasó o no. De hecho, existe una segunda retroalimentación y es saber si la talanquera abrió o cerró una vez el sistema dé la orden correspondiente. En esta actividad descubrirás cómo funcionan los conceptos de entrada, salida y retroalimentación simulando un sistema de talanqueras en un peaje que responde de forma automática cuando un vehículo con el TAG válido se acerca. Imaginemos que estamos en un peaje y una talanquera se abre automáticamente al detectar la presencia de un TAG en un vehículo. Ustedes jugarán diferentes roles para ver cómo una simple señal de entrada puede hacer que la talanquera se abra (salida) y cómo el sistema verifica que este realmente se abrió o cerró (retroalimentación). Al final de esta actividad, entenderán mejor cómo estas ideas se utilizan para diseñar y mejorar sistemas automatizados. Usando los dos vehículos recortados del Anexo 1.2, que muestra también un plano de un peaje, simularás con tu grupo el funcionamiento de la talanquera siguiendo las instrucciones dadas en el Anexo 1.3. Anexo Anexo 1.2 Anexo 1.3 Sesión 1 EstudiantesGrado 11º Guía 4",
+  "si_se_requiere": "EstudiantesGrado 11º Guía 4",
+  "si_se_requiere_modificado": "EstudiantesGrado 11º Guía 4",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. EstudiantesGrado 11º Guía 4 Aprendizajes de la guía Al finalizar esta guía de 5 sesiones de trabajo, se habrá aprendido sobre el concepto de retroalimentación, este concepto es esencial para la creación de sistemas automatizados. A través de diversas actividades, se avanzará en el uso de la micro:bit en el entorno Tinkercad y su programación para controlar diferentes dispositivos, desde semáforos para mejorar el tráfico en la ciudad hasta sistemas de alarma para la seguridad del hogar. Estos conocimientos preparan para entender y contribuir al diseño de ciudades más inteligentes y ecológicas. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Sesión 2",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. EstudiantesGrado 11º Guía 4 Aprendizajes de la guía Al finalizar esta guía de 5 sesiones de trabajo, se habrá aprendido sobre el concepto de retroalimentación, este concepto es esencial para la creación de sistemas automatizados. A través de diversas actividades, se avanzará en el uso de la micro:bit en el entorno Tinkercad y su programación para controlar diferentes dispositivos, desde semáforos para mejorar el tráfico en la ciudad hasta sistemas de alarma para la seguridad del hogar. Estos conocimientos preparan para entender y contribuir al diseño de ciudades más inteligentes y ecológicas. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Sesión 2",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "Implementar contadores y acumuladores en la programación para realizar seguimientos de eventos, como un conteo en un semáforo para carreras de velocidad. Utilizar la variación de voltaje para controlar actuadores como motores y LED. Integrar sensores (como sensor de proximidad o PIR y fotorresistencias) con actuadores (como motores y parlantes) para crear sistemas automatizados. La Guía 1 del grado 5 introduce el manejo del lenguaje de programación en bloques MakeCode. La Guía 2 del grado 7 introduce el manejo de arreglos en programación. La Guía 3 del grado 6 introduce el manejo de variables en MakeCode. Se utilizarán condicionales anidados en bucles, contadores y acumuladores para reprogramar el semáforo a uno de carreras adaptando su funcionamiento a diferentes situaciones y necesidades. Diseñarán un sistema de alarma de seguridad con un sensor PIR, un piezoeléctrico y un LED, y explorarán cómo ajustar el sonido y la luz mediante la variación de voltaje. Se aprenderá a controlar la velocidad de un motor DC con una fotorresistencia y un transistor TIpin 120, aprendiendo a utilizar la función MAP y sensores para optimizar la eficiencia energética.",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 15% de avance de la sesión Anexo Anexo 1.1 En esta primera sesión se establecerán las bases para convertirnos en arquitectos(as) de la ciudad del futuro, una ciudad donde la tecnología podría trabajar para el bienestar de sus habitantes. Comenzaremos explorando cómo los conceptos de entrada, salida y retroalimentación son esenciales para el diseño de sistemas inteligentes. Mediante una actividad desconectada simularemo",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 1.3"
+      ]
+    }
+  ]
+}

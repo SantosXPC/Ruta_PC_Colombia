@@ -1,0 +1,64 @@
+{
+  "codigo": "1.2",
+  "titulo": "Patrones y pulseras",
+  "saberes_previos_requeridos": [
+    "Identificación de características físicas básicas en objetos y seres vivos",
+    "Observación de rutinas diarias y secuencias sencillas de acciones",
+    "Disposición para el trabajo colaborativo en parejas y en grupo"
+  ],
+  "resumen_de_la_guia": "En esta guía los estudiantes trabajan en diferentes situaciones para reconocer patrones. Empiezan comparando objetos y encontrando cosas en común, luego ven que se pueden repetir pasos en procesos y finalmente se enfocan en una representación concreta de secuencias para extraer el patrón que se repite. Como actividad práctica, construyen pulseras o collares extendiendo patrones y siguiendo instrucciones.",
+  "aprendizajes": [
+    "Identificar y describir patrones no numéricos y generalizar la regla con hasta 3 elementos y 2 características.",
+    "Extender un patrón no numérico y replicarlo e inventar nuevos patrones.",
+    "Reconocer errores en la extensión de un patrón no numérico.",
+    "Reconocer un patrón y asociarlo como información, datos o secuencias que se repiten.",
+    "Identificar patrones en secuencias de pasos, eventos u horarios escolares.",
+    "Encontrar una regla que describe un patrón en una secuencia de datos.",
+    "Reconocer patrones en los que se utilizan dos características diferentes."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Los estudiantes identifican patrones y atributos en diferentes figuras, comparando animales (mariposas y hormigas) y objetos (casas) para señalar en qué se parecen y en qué se diferencian, estableciendo qué elementos se repiten."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Los estudiantes identifican tareas en acciones y rutinas diarias que se adelantan en diferentes momentos y que se repiten a lo largo de los días, analizando también horarios de clases en parejas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Dadas unas características y reglas, los estudiantes identifican el objeto o la imagen que cumple con estas condiciones, colorean según patrones establecidos y diseñan dijes para sus pulseras."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Los estudiantes abordan el tema de secuencias no numéricas, identificando el patrón que se repite en cada caso asociado a una característica, y descubriendo posibles errores en una secuencia."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Los estudiantes diseñan y construyen pulseras siguiendo patrones basados en secuencias de colores y formas utilizando chaquiras o mostacillas."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación",
+      "desarrollo": "Se realiza una pequeña evaluación individual (Anexo 6.1) con el fin de revisar los aprendizajes logrados con la guía en cuanto a identificación, extensión y creación de patrones no numéricos."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (resolución de problemas relacionados con cantidades mediante generalización de reglas) y Ciencias Naturales.",
+    "Glosario: Patrón definido como un elemento o característica que se repite.",
+    "Materiales requeridos: Anexos fotocopiados, colores, chaquiras o mostacillas de diversos colores y tamaños, y cordones gruesos.",
+    "Incluye adaptaciones específicas para estudiantes con discapacidad visual mediante siluetas texturizadas, en relieve y uso de pares amigos.",
+    "Obra desarrollada en el marco de Colombia Programa, apoyada por el Ministerio TIC, el British Council, BCS y ACOFI, bajo licencia Creative Commons Atribución-NoComercial 4.0 Internacional."
+  ]
+}

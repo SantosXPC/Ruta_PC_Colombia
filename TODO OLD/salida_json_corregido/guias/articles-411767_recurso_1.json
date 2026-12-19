@@ -1,0 +1,57 @@
+{
+  "guia_id": "4.5",
+  "archivo_pdf": "articles-411767_recurso_1.pdf",
+  "isbn": "978-628-7934-55-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 4°",
+  "grado_numerico": 4,
+  "guia": "Guía 5",
+  "guia_numerico": 5,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Imágenes reales o realistas",
+  "identificacion_de-los_aprendizajes": [
+    "SMD",
+    "ECDI"
+  ],
+  "ejes_tematicos": [
+    "Seguridad en el mundo digital",
+    "Ética y confiabilidad de los datos y la información"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Reconocer características de la seguridad de la información personal",
+      "nivel": null,
+      "subtema_canonico": "ciudadania_seguridad_digital"
+    },
+    {
+      "tema": "Reconocer imágenes falsas",
+      "nivel": null,
+      "subtema_canonico": "ciudadania_seguridad_digital"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "4.4",
+        "grado": "Grado 4°",
+        "titulo": "A que te cojo ratón"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "5.1",
+        "grado": "Grado 5°",
+        "titulo": "Luces, códigos y mensajes visuales: introducción a MakeCode"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

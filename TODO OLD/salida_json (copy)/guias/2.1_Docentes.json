@@ -1,0 +1,133 @@
+{
+  "codigo_progresion": "2.1",
+  "isbn": "978-628-7934-23-8",
+  "licencia": "",
+  "grado": "Grado 2°",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Vamos a bailar",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "2.1",
+    "ejes_tematicos": [
+      "Algoritmos, patrones, abstracción y descomposición"
+    ],
+    "tema_en_poster": "2.1 Vamos a bailar",
+    "descripcion_breve_poster": "Descomponer una actividad en; Identiﬁcar pasos que se repiten; Encontrar errores en una.",
+    "items_literales_poster": [
+      "Descomponer una actividad en",
+      "Identiﬁcar pasos que se repiten",
+      "Encontrar errores en una"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía, sus estudiantes trabajan en el marco de hacer una coreografía de danza como un contexto para reflexionar sobre la importancia de tener instrucciones detalladas y organizar pasos para lograr un resultado",
+    "A medida que practican con diferentes tarjetas de movimientos, comparan este proceso organizado y lógico con lo que hacen los computadores",
+    "Con las actividades de esta guía se espera que sus estudiantes progresen en:"
+  ],
+  "resumen_de_la_guia": "Se usan las tarjetas de pasos para crear una coreografía nueva y se comparan los diferentes resultados. Sesión 2 Se trabaja en descomponer un movimiento de baile complejo en pasos más sencillos, reconociendo que otras tareas complejas también se pueden descomponer en tareas más sencillas. Sesión 3 Se analizan secuencias en las que se presentan pasos que se repiten, reemplazando estas instrucciones con una tarjeta que indica cuántas veces se repite el paso. Sesión 4 Se usan tarjetas que describen los pasos de una coreografía para animar una canción conocida y se observa cómo cambiar el orden de las tarjetas afecta el resultado de la coreografía.",
+  "secuencia_de_la_guia": [
+    "A lo largo de las sesiones se encuentran oportunidades para evaluar formativamente, en las actividades de práctica y en los momentos de discusión con toda la clase. Para cada sesión hay un conjunto de aprendizajes esperados que se podrán verificar a partir de los diálogos y productos desarrollados en la clase. Además, la última sesión de la guía incluye una",
+    "Tarjetas del Anexo 1.1 recortadas Anexo 5.1 Tijeras Pegante"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Cabeza, hombros, rodillas y pies y todos aplaudimos a la vez. Primero hay que tocarse la cabeza, luego los hombros, luego las rodillas y luego los pies, luego hay que aplaudir. Esta sección corresponde al 40% de avance de la sesión ¿Qué piensan de esto? Durante las intervenciones en clase es importante asegurarse de que la participación de niñas y niños sea equitativa. Puede usar estrategias como sacar palitos al azar, para evitar que algunos(as) estudiantes monopolicen la palabra. Pregunte: DocentesSesión 1Grado 2° Guía 1 10 Anexos",
+  "lo_que_debemos_saber_modificado": "Cabeza, hombros, rodillas y pies y todos aplaudimos a la vez. Primero hay que tocarse la cabeza, luego los hombros, luego las rodillas y luego los pies, luego hay que aplaudir. Esta sección corresponde al 40% de avance de la sesión ¿Qué piensan de esto? Durante las intervenciones en clase es importante asegurarse de que la participación de niñas y niños sea equitativa. Puede usar estrategias como sacar palitos al azar, para evitar que algunos(as) estudiantes monopolicen la palabra. Pregunte: DocentesSesión 1Grado 2° Guía 1 10 Anexos",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. DocentesGrado 2° Guía 1 5 Aprendizajes de la guía En esta guía, sus estudiantes trabajan en el marco de hacer una coreografía de danza como un contexto para reflexionar sobre la importancia de tener instrucciones detalladas y organizar pasos para lograr un resultado. A medida que practican con diferentes tarjetas de movimientos, comparan este proceso organizado y lógico con lo que hacen los computadores. Con las actividades de esta guía se espera que sus estudiantes progresen en: Resumen de la guía Se usan las tarjetas de pasos para crear una coreografía nueva y se comparan los diferentes resultados. Sesión 2 Se trabaja en descomponer un movimiento de baile complejo en pasos más sencillos, reconociendo que otras tareas complejas también se pueden descomponer en tareas más sencillas. Sesión 3 Se analizan secuencias en las que se presentan pasos que se repiten, reemplazando estas instrucciones con una tarjeta que indica cuántas veces se repite el paso. Sesión 4 Se usan tarjetas que describen los pasos de una coreografía para animar una canción conocida y se observa cómo cambiar el orden de las tarjetas afecta el resultado de la coreografía.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. DocentesGrado 2° Guía 1 5 Aprendizajes de la guía En esta guía, los estudiantes trabajan en el marco de hacer una coreografía de danza como un contexto para reflexionar sobre la importancia de tener instrucciones detalladas y organizar pasos para lograr un resultado. A medida que practican con diferentes tarjetas de movimientos, comparan este proceso organizado y lógico con lo que hacen los computadores. Con las actividades de esta guía se espera que los estudiantes progresen en: Resumen de la guía Se usan las tarjetas de pasos para crear una coreografía nueva y se comparan los diferentes resultados. Sesión 2 Se trabaja en descomponer un movimiento de baile complejo en pasos más sencillos, reconociendo que otras tareas complejas también se pueden descomponer en tareas más sencillas. Sesión 3 Se analizan secuencias en las que se presentan pasos que se repiten, reemplazando estas instrucciones con una tarjeta que indica cuántas veces se repite el paso. Sesión 4 Se usan tarjetas que describen los pasos de una coreografía para animar una canción conocida y se observa cómo cambiar el orden de las tarjetas afecta el resultado de la coreografía.",
+  "nota": "para quien enseña: se espera que sus estudiantes usen las tarjetas de repetir. Sin embargo, si algunos dan una solución sin usarlas, como en la primera parte de la guía se puede aceptar como correcta. Alternativamente, en el momento de la aplicación de la prueba les puede decir que deben usar las tarjetas de repetir, como en los ejercicios finales. Nombres: Usando las siguientes tarjetas deberán hacer los movimientos para jugar a la golosa, empezando en el número 1 y llegando hasta el número 3. Vamos a bailar Parte B Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 2 veces Repetir 3 veces Repetir 2 veces CIELO DocentesAnexosGrado 2° Guía 1 55 Apoya:",
+  "evaluacion": "de la guía.",
+  "preparacion_de_materiales_y_actividades": "Trabajar la computación en contextos diversos es importante para que las niñas vean que las habilidades de pensamiento computacional no solo se usan en los computadores sino en muchos aspectos de la vida cotidiana. DocentesGrado 2° Guía 1 7 Evaluación 7 10 98 Repetir veces Repetir veces Conexión con otras áreas Esta actividad está enfocada en el concepto de algoritmo, por lo que su conexión con otras áreas es limitada. Sin embargo, seguir instrucciones y prestar atención a los pasos de una tarea son habilidades importantes para muchos campos y para la vida en general, por lo que se puede hacer énfasis en esta conexión a lo largo de las diferentes actividades. La identificación de patrones en las coreografías y la repetición de pasos se relaciona con la comprensión de secuencias numéricas y patrones matemáticos. A continuación, se listan algunos puntos de conexión con otras áreas: En esta guía se proponen actividades que implican la realización de movimientos. Si tiene estudiantes con discapacidad física, invíteles a realizar por sí mismos(as) las acciones que puedan. Alternativamente, podrían tomar el rol de dar las instrucciones del movimiento para que otra persona realice las acciones propuestas en cada coreografía. Adaptación Matemáticas La identificación de patrones en las coreografías y la repetición de pasos se relaciona con la comprensión de secuencias no numéricas y patrones matemáticos. Lenguaje Interpretar las gráficas de las tarjetas y verbalizar las acciones requeridas contribuye al desarrollo del lenguaje verbal. DocentesGrado 2° Guía 1 8 Con las actividades de esta sesión se espera que sus estudiantes progresen en: Describir una actividad como una secuencia de pasos. Reconocer que el resultado de una tarea depende del orden de los pasos descritos. Tarjetas del Anexo 1.1 recortadas 1 sobre Aprendizajes esperados Duración sugerida 40% 40% 20% Guía 1Grado 2º Material para la",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [
+    "Matemáticas La identificación de patrones en las coreografías y la repetición de pasos se relaciona con la comprensión de secuencias no numéricas y",
+    "Recoja los materiales y pida a sus estudiantes que se organicen en un círculo para discutir sobre lo que hicieron. Haga preguntas como: Esta sección corresponde al 100% de avance de la sesión",
+    "DocentesSesión 2Grado 2° Guía 1 17 Anexos Anexo 2.1",
+    "DocentesSesión 3Grado 2° Guía 1 24 Esta sección corresponde al 100% de avance de la sesión",
+    "Repetir veces Dígales que esta tarjeta les ayudó a hacer un poco más cortas las instrucciones y que ahora será su turno de practicar con estas tarjetas",
+    "DocentesSesión 5Grado 2° Guía 1 38 Manos a la obra",
+    "Anexo Anexo 6.1 Manos a la obra"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 5",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "resumen": "A lo largo de las sesiones se encuentran oportunidades para evaluar formativamente, en las actividades de práctica y en los momentos de discusión con toda la clase. Para cada sesión hay un conjunto de aprendizajes esperados que se podrán verificar a partir de los diálogos y productos desarrollados en la clase. Además, la última sesión de la guía incluye una",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Reúna a sus estudiantes para contarles sobre la guía en la que van a trabajar en las próximas semanas",
+          "Se llama “Vamos a bailar”",
+          "Dígales que no se equivocaron de clase y están en la hora de tecnología, no la de danzas",
+          "Pronto verán qué tiene que ver el baile con los computadores",
+          "Cuénteles que, a lo largo de varias sesiones de clase, van a ver que hacer una coreografía y la forma en que los computadores hacen cosas son dos procesos que se parecen en muchos aspectos",
+          "Entonces, al hacer la coreografía también irán aprendiendo sobre la computación. ¡Parece divertido!, seguramente se van a entretener y van a aprender con estas actividades",
+          "Lo primero que van a hacer para esta actividad es practicar una coreografía sencilla",
+          "Seguramente han escuchado la canción que dice: Indague si sus estudiantes la conocen",
+          "Si sus estudiantes no la conocen, empiece por recordar la melodía, sin hacer los pasos aún; luego muestre la coreografía",
+          "Pregunte si alguien le puede decir, en palabras, los pasos para el baile que acompaña la canción",
+          "Sus estudiantes pueden decir cosas como:"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Tarjetas del Anexo 1.1 recortadas Anexo 5.1 Tijeras Pegante"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Empiece la sesión como de costumbre, reuniendo a sus estudiantes en un círculo e invitándoles a revisar lo que han aprendido en las últimas clases",
+          "Apóyese en el gráfico de anclaje que ha construido para pedir a una persona voluntaria que le diga, en sus propias palabras, lo que han visto",
+          "Luego, explique que en esta sesión van a trabajar un aspecto muy importante, tanto para las coreografías, como para los computadores",
+          "Van a practicar encontrando errores en una secuencia de instrucciones o pasos",
+          "Esta sección corresponde al 15% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 5.1"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "codigo": "8.3",
+  "titulo": "Interactuando con el medio: pines y sensores",
+  "saberes_previos_requeridos": [
+    "Conversión de números digitales a binarios",
+    "Conceptos básicos de algoritmos y diagramas de flujo",
+    "Uso de variables y condicionales simples"
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a identificar las entradas y las salidas en el marco de la computación física y a utilizar diferentes tipos de variables y arreglos, con el fin de recolectar información e interactuar con el entorno utilizando la tarjeta micro:bit.",
+  "aprendizajes": [
+    "Definir problemas en términos de sus requisitos y limitaciones, identificar características similares a problemas resueltos previamente, y planear un paso a paso para darle solución.",
+    "Controlar la ejecución de un programa o algoritmo usando condicionales, variables numéricas y booleanas, y operadores de comparación.",
+    "Diseñar algoritmos para la solución de problemas incluyendo condicionales, variables, entradas, salidas y bucles.",
+    "Recolectar y manejar datos usando funciones y arreglos de datos sencillos.",
+    "Guardar datos en tablas y variables y hacer operaciones simples sobre estas.",
+    "Utilizar los puertos de entrada y salida de una tarjeta controladora como la micro:bit."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Computación física y sistemas digitales",
+      "desarrollo": "Repaso sobre entradas y salidas en un sistema digital, reconocimiento de sensores y actuadores a través de artefactos cotidianos."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Señales análogas y digitales",
+      "desarrollo": "Exploración de variables físicas continuas, procesos de muestreo, discretización y conversión análoga/digital (A/D y D/A)."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Pines y procesamiento de datos",
+      "desarrollo": "Reconocimiento de la función de los pines en la micro:bit y emulación de algoritmos para calcular máximos, mínimos y promedios."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Uso del editor MakeCode y pines de salida",
+      "desarrollo": "Trabajo con MakeCode, uso del sensor de luz y pines análogos de salida para controlar actuadores como LEDs."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Entradas externas, escalamiento y sensores de conductividad",
+      "desarrollo": "Lectura de datos de entradas externas, escalamiento de variables usando la función mapear y desarrollo de algoritmos para control ambiental."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Esta guía es una adaptación de la ficha Invernaderos desarrollada en 2022 por ACOFI para el programa Coding for Kids.",
+    "Materiales principales: Tarjeta micro:bit, cables, LEDs, resistencias, dispositivos con acceso a MakeCode.",
+    "Glosario incluye conceptos como: Sistema digital, Sensor, Computación física, Actuadores, Discretizar, Muestrear, Conversor A/D, Conductividad y Resistencia.",
+    "Licencia Creative Commons Atribución-NoComercial 4.0 Internacional."
+  ]
+}

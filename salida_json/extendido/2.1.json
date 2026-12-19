@@ -1,0 +1,64 @@
+{
+  "codigo": "2.1",
+  "titulo": "Vamos a bailar",
+  "saberes_previos_requeridos": [
+    "Seguir instrucciones sencillas de manera secuencial.",
+    "Identificar movimientos corporales básicos y partes del cuerpo.",
+    "Reconocer la importancia del orden en la realización de tareas cotidianas."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes trabajan en el marco de hacer una coreografía de danza como contexto para reflexionar sobre la importancia de tener instrucciones detalladas y organizar pasos para lograr un resultado. A medida que practican con diferentes tarjetas de movimientos, comparan este proceso organizado y lógico con lo que hacen los computadores, abordando algoritmos, descomposición, patrones y depuración de errores.",
+  "aprendizajes": [
+    "Desarrollar soluciones a problemas uniendo partes pequeñas.",
+    "Repetir patrones de instrucciones para apoyar la solución de problemas nuevos.",
+    "Reconocer errores sencillos en una serie de instrucciones.",
+    "Seguir un algoritmo representado en imágenes.",
+    "Crear un algoritmo representado en imágenes.",
+    "Descomponer una tarea compleja en varias subtareas o acciones.",
+    "Usar la instrucción repetir para indicar el número de veces que se debe volver a hacer un paso."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se usan tarjetas que describen los pasos de una coreografía para animar una canción conocida y se observa cómo cambiar el orden de las tarjetas afecta el resultado."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se usan las tarjetas de pasos para crear una coreografía nueva incorporando nuevos movimientos y se comparan los diferentes resultados."
+    },
+    {
+      "numero": "Sesion 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se trabaja en descomponer un movimiento de baile complejo en pasos más sencillos, reconociendo que otras tareas complejas también se pueden descomponer."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se analizan secuencias en las que se presentan pasos que se repiten, reemplazando estas instrucciones con una tarjeta que indica cuántas veces se repite el paso."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se revisa la secuencia de tarjetas que describe los pasos de la coreografía para detectar errores y corregirlos."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación formativa y de desempeño",
+      "desarrollo": "Se realiza la evaluación de la guía mediante una parte individual escrita y una parte grupal práctica basada en el juego de la golosa."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con Matemáticas: Identificación de patrones en coreografías y repetición de pasos relacionada con secuencias no numéricas.",
+    "Conexión con Lenguaje: Interpretación de gráficas en tarjetas y verbalización de acciones requeridas.",
+    "Glosario incluye los términos Algoritmo, Paso, Repetición, Descomposición, Secuencia y Error.",
+    "Incluye adaptaciones específicas para estudiantes con discapacidad visual, auditiva y física.",
+    "Obra desarrollada por el Ministerio TIC, British Council, BCS y ACOFI bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

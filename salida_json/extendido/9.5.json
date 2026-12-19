@@ -1,0 +1,59 @@
+{
+  "codigo": "9.5",
+  "titulo": "Juegos en Python",
+  "saberes_previos_requeridos": [
+    "Conocimientos básicos de programación en Python introducidos en la guía 4 de este grado",
+    "Uso de variables numéricas y booleanas",
+    "Estructura de control repetitiva mientras que (while)"
+  ],
+  "resumen_de_la_guia": "Esta guía está diseñada para presentar conceptos más avanzados de programación en Python a lo largo de 5 sesiones. Comienza con el aprendizaje del ciclo para y su implementación, pasa a trabajar con variables tipo string y operaciones básicas sobre ellas, aborda reglas de sintaxis y corrección de errores, y finaliza utilizando la función randint para generar números aleatorios aplicados al desarrollo de un juego de azar interactivo.",
+  "aprendizajes": [
+    "Usar estructuras de condicionales múltiples y diferentes tipos de ciclos para controlar el flujo de ejecución de un programa en Python",
+    "Utilizar funciones e importar módulos para expandir las funcionalidades de un lenguaje basado en texto",
+    "Programar soluciones computacionales usando un lenguaje basado en texto",
+    "Comprender la estructura del ciclo para en pseudocódigo y Python",
+    "Reconocer variables tipo string y realizar operaciones básicas como concatenación, repetición y cálculo de longitud con len()",
+    "Verificar la pertenencia de caracteres usando el operador in",
+    "Entender reglas de sintaxis, identificar y corregir errores comunes en programas",
+    "Crear programas que incluyan generación de números aleatorios con randint"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Introducción al ciclo para en Python",
+      "desarrollo": "Comprender la estructura del ciclo para en pseudocódigo, diferenciarlo del ciclo mientras que, y crear códigos simples utilizando la función range() en Python."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Variables tipo string y operaciones básicas",
+      "desarrollo": "Reconocer variables tipo string, realizar concatenación con el signo +, repetición con *, cálculo de longitud con len(), y acceso a caracteres mediante índices."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Iteración sobre strings y uso del operador in",
+      "desarrollo": "Realizar operaciones básicas con cadenas de texto y verificar la pertenencia de un carácter o secuencia utilizando el ciclo for y el operador in."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Reglas de sintaxis y corrección de errores",
+      "desarrollo": "Entender las reglas de sintaxis en programación, identificar errores comunes de indentación, paréntesis o comillas, y corregirlos en un programa."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Generación de números aleatorios y resolución del reto",
+      "desarrollo": "Utilizar la función randint del módulo random para crear programas con números aleatorios e integrar estructuras condicionales, ciclos y manejo de usuarios para completar el reto del selector de juegos de azar."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (números, propiedades, operaciones y números aleatorios)",
+    "Materiales requeridos: Dispositivo con acceso a Internet y anexos impresos o digitales (Anexo 1.1 y Anexo 5.1)",
+    "Glosario incluido con términos clave como indentación, cadena, string, concatenación, índice, sintaxis, while, randint e import",
+    "Autoría institucional: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, British Computer Society (BCS) y ACOFI",
+    "Licencia Creative Commons Atribución-NoComercial 4.0 Internacional"
+  ]
+}

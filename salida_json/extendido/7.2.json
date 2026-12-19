@@ -1,0 +1,58 @@
+{
+  "codigo": "7.2",
+  "titulo": "Arreglos que ayudan",
+  "saberes_previos_requeridos": [
+    "Uso de variables para representar y almacenar datos",
+    "Conceptos iniciales de sensores y computación física abordados en guías anteriores"
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a aprender a usar arreglos para guardar datos tomados de sensores en el marco de computación física. El trabajo se realiza empleando el editor MakeCode y actividades de computación desconectada, enfocándose en la resolución de un reto para cuidar la salud de personas mayores frente a temperaturas elevadas y exceso de ruido.",
+  "aprendizajes": [
+    "Usar variables para representar y almacenar datos y hacer operaciones sobre estas",
+    "Definir el proceso de toma de datos y su almacenamiento en medios digitales para responder a preguntas",
+    "Utilizar herramientas para depurar un programa",
+    "Utilizar arreglos para guardar y realizar operaciones sobre su contenido",
+    "Utilizar bloques de repetición utilizando un índice que va incrementando en cada iteración",
+    "Utilizar arreglos para guardar imágenes y explicar formas de codificar imágenes",
+    "Realizar cálculos a partir de imágenes en píxeles",
+    "Utilizar sensores para capturar información y organizar datos en arreglos",
+    "Reproducir notas musicales en una salida tipo parlante"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Exploración del concepto de entrada y salida en un sistema digital, estableciendo analogías con los sentidos del cuerpo humano y los sensores de un microprocesador como la micro:bit."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Conectada",
+      "enfoque": "Prácticas de datos y computación física",
+      "desarrollo": "Identificación y uso de arreglos sencillos (de una sola dimensión) para registrar y almacenar información de variables físicas como la temperatura, usando un índice numérico."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Desconectada",
+      "enfoque": "Prácticas de datos",
+      "desarrollo": "Desarrollo de actividades desconectadas para conocer formas en que se almacenan y codifican las imágenes en un computador utilizando píxeles y arreglos."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Conectada",
+      "enfoque": "Computación física y depuración",
+      "desarrollo": "Uso de sensores de luz en la micro:bit para capturar datos a lo largo de un período, almacenándolos en arreglos como listas y calculando valores promedio, haciendo uso de herramientas de depuración."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Conectada",
+      "enfoque": "Computación física y artes",
+      "desarrollo": "Creación de un programa integrado para reproducir melodías y tonos de alerta sonora, aplicando todo lo aprendido para resolver el reto final de monitoreo de temperatura y ruido."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con Ciencias naturales (lectura de temperatura) y Artes (reproducción de notas musicales).",
+    "Incluye glosario con términos clave como Sensor, Sistema digital, Matriz, Especificación y Restricción.",
+    "Materiales requeridos por grupo: dispositivos con acceso a MakeCode, tarjetas micro:bit (opcional), papel cuadriculado y anexos provistos en la guía.",
+    "Obra desarrollada en el marco de la iniciativa Colombia Programa, con el apoyo del Ministerio TIC, el British Council, BCS y ACOFI, bajo licencia Creative Commons Atribución-NoComercial 4.0 Internacional."
+  ]
+}

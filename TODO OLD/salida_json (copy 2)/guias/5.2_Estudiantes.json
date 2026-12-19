@@ -1,0 +1,141 @@
+{
+  "codigo_progresion": "5.2",
+  "archivo_pdf": "articles-411770_recurso_1.pdf",
+  "isbn": "978-628-7934-58-0",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 5°",
+  "guia": "Guía 2",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Salvando tortugas",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "5.2",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "5.2 Salvando tortugas",
+    "descripcion_breve_poster": "N1 MakeCode micro:bit; N0 Condicionales; N0 Conexión.",
+    "items_literales_poster": [
+      "N1 MakeCode micro:bit",
+      "N0 Condicionales",
+      "N0 Conexión"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía te propone 5 sesiones de trabajo que te ayudarán a recordar el concepto de bucles o ciclos para controlar la ejecución de algoritmos y programas sencillos",
+    "Las actividades planteadas te permitirán seguir mejorando tus habilidades de reconocimiento de patrones y te permitirán identificar oportunidades de uso de los bucles para resumir conjuntos de instrucciones",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "En esta sesión se afianza el concepto de bucle a través de la simplificación de instrucciones orales y escritas en algoritmos varios. Se presentan los diagramas de flujo como una forma de escribir y representar instrucciones. A través de actividades desconectadas, la clase practica la lectura de diagramas de flujo que incluyen bucles. Se transfiere el concepto de bucles al editor MakeCode. Se aprende a utilizar bloques para repetir instrucciones en los programas.",
+  "secuencia_de_la_guia": [
+    "Guía 2Grado 5º Usar el sensor de temperatura para recuperar o transmitir datos a un microprocesador. Crear y depurar programas que incluyan bucles de diferentes tipos (repetir, mientras, para siempre). Se continúa usando bucles en MakeCode, pero ahora se controlan los bucles con otras variables de entrada como los botones y el sensor de temperatura. Se aplica lo aprendido para la solución de una problemática realista."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 33% de avance de la sesión Sesión 1Grado 5º Guía 2 Estudiantes “Amarillo… amarillo… amarillo… verde” y los demás deben ejecutar las acciones que correspondan y repetirlas hasta que la persona que dirige elija otro color. Jueguen durante dos minutos y cambien los roles. Al finalizar, discutan: 1. Tomo la camiseta. 2. Doblo la manga izquierda hacia el centro. 3. Doblo la manga derecha hacia el centro. 4. Doblo la parte de arriba hacia abajo. 5. Suelto la camiseta. Pero si tienes muchas camisetas por doblar, el proceso podría verse así: Mientras tenga camisetas por doblar… Tomo la camiseta. 1. Doblo la manga izquierda hacia el centro. 2. Doblo la manga derecha hacia el centro. 3. Doblo la parte de arriba hacia abajo. ¿Fue difícil seguir las secuencias? ¿Cuál fue la instrucción más difícil de realizar? ¿Qué pasó cuando el semáforo cambió de rojo a verde, sin pasar por amarillo? ¿Es posible saber cuántas veces hicieron una acción específica? Así como en el ejercicio anterior, a veces se tienen que repetir acciones mientras se cumple una condición, o hasta que se complete una secuencia. Piensa ahora en otra situación. Considera, por ejemplo, las acciones requeridas para doblar una camiseta, las cuales pueden verse así: Sesión 1Grado 5º Guía 2 Estudiantes 4. Suelto la camiseta. 5. Tomo la camiseta. 6. Doblo la manga izquierda hacia el centro. 7. Doblo la manga derecha hacia el centro. 8. Doblo la parte de arriba hacia abajo. 9. Suelto la camiseta. 10. Tomo la camiseta. 11. Doblo la manga izquierda hacia el centro. 12. Doblo la manga derecha hacia el centro. 13. … ¿Puedes identificar cómo se repiten las instrucciones? Tomo la camiseta. 1. Doblo la manga izquierda hacia el centro. 2. Doblo la manga derecha hacia el centro. 3. Doblo la parte de arriba hacia abajo. 4. Suelto la camiseta. 5. Me pregunto si hay más camisetas por doblar. ¿Notas cómo el uso de bucles mientras que permite simplificar las instrucciones? Una forma más sencilla de escribir lo mismo sería: Mientras haya camisetas por doblar: Sesión 1Grado 5º Guía 2 Estudiantes",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 33% de avance de la sesión Sesión 1Grado 5º Guía 2 Estudiantes “Amarillo… amarillo… amarillo… verde” y los demás deben ejecutar las acciones que correspondan y repetirlas hasta que la persona que dirige elija otro color. Jueguen durante dos minutos y cambien los roles. Al finalizar, discutan: 1. Tomo la camiseta. 2. Doblo la manga izquierda hacia el centro. 3. Doblo la manga derecha hacia el centro. 4. Doblo la parte de arriba hacia abajo. 5. Suelto la camiseta. Pero si tienes muchas camisetas por doblar, el proceso podría verse así: Mientras tenga camisetas por doblar… Tomo la camiseta. 1. Doblo la manga izquierda hacia el centro. 2. Doblo la manga derecha hacia el centro. 3. Doblo la parte de arriba hacia abajo. ¿Fue difícil seguir las secuencias? ¿Cuál fue la instrucción más difícil de realizar? ¿Qué pasó cuando el semáforo cambió de rojo a verde, sin pasar por amarillo? ¿Es posible saber cuántas veces hicieron una acción específica? Así como en el ejercicio anterior, a veces se tienen que repetir acciones mientras se cumple una condición, o hasta que se complete una secuencia. Piensa ahora en otra situación. Considera, por ejemplo, las acciones requeridas para doblar una camiseta, las cuales pueden verse así: Sesión 1Grado 5º Guía 2 Estudiantes 4. Suelto la camiseta. 5. Tomo la camiseta. 6. Doblo la manga izquierda hacia el centro. 7. Doblo la manga derecha hacia el centro. 8. Doblo la parte de arriba hacia abajo. 9. Suelto la camiseta. 10. Tomo la camiseta. 11. Doblo la manga izquierda hacia el centro. 12. Doblo la manga derecha hacia el centro. 13. … ¿Puedes identificar cómo se repiten las instrucciones? Tomo la camiseta. 1. Doblo la manga izquierda hacia el centro. 2. Doblo la manga derecha hacia el centro. 3. Doblo la parte de arriba hacia abajo. 4. Suelto la camiseta. 5. Me pregunto si hay más camisetas por doblar. ¿Notas cómo el uso de bucles mientras que permite simplificar las instrucciones? Una forma más sencilla de escribir lo mismo sería: Mientras haya camisetas por doblar: Sesión 1Grado 5º Guía 2 Estudiantes",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Aprendizajes de la guía Esta guía te propone 5 sesiones de trabajo que te ayudarán a recordar el concepto de bucles o ciclos para controlar la ejecución de algoritmos y programas sencillos. Las actividades planteadas te permitirán seguir mejorando tus habilidades de reconocimiento de patrones y te permitirán identificar oportunidades de uso de los bucles para resumir conjuntos de instrucciones. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía En esta sesión se afianza el concepto de bucle a través de la simplificación de instrucciones orales y escritas en algoritmos varios. Se presentan los diagramas de flujo como una forma de escribir y representar instrucciones. A través de actividades desconectadas, la clase practica la lectura de diagramas de flujo que incluyen bucles. Se transfiere el concepto de bucles al editor MakeCode. Se aprende a utilizar bloques para repetir instrucciones en los programas. Resumen de las sesiones Subdividir tareas complejas en otras más sencillas. Identificar grupos de pasos que se repiten en un algoritmo o programa y reconocerlos como oportunidades para el uso de bucles. Usar diagramas para representar algoritmos que incluyen bucles y condicionales. Usar variables físicas en algoritmos. Lógica, programación y depuración Computación física Algoritmos, patrones, abstracción y descomposición Prácticas de datos Identificación de los aprendizajes Sesión 2 Sesión 3",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Aprendizajes de la guía Esta guía te propone 5 sesiones de trabajo que te ayudarán a recordar el concepto de bucles o ciclos para controlar la ejecución de algoritmos y programas sencillos. Las actividades planteadas te permitirán seguir mejorando tus habilidades de reconocimiento de patrones y te permitirán identificar oportunidades de uso de los bucles para resumir conjuntos de instrucciones. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía En esta sesión se afianza el concepto de bucle a través de la simplificación de instrucciones orales y escritas en algoritmos varios. Se presentan los diagramas de flujo como una forma de escribir y representar instrucciones. A través de actividades desconectadas, la clase practica la lectura de diagramas de flujo que incluyen bucles. Se transfiere el concepto de bucles al editor MakeCode. Se aprende a utilizar bloques para repetir instrucciones en los programas. Resumen de las sesiones Subdividir tareas complejas en otras más sencillas. Identificar grupos de pasos que se repiten en un algoritmo o programa y reconocerlos como oportunidades para el uso de bucles. Usar diagramas para representar algoritmos que incluyen bucles y condicionales. Usar variables físicas en algoritmos. Lógica, programación y depuración Computación física Algoritmos, patrones, abstracción y descomposición Prácticas de datos Identificación de los aprendizajes Sesión 2 Sesión 3",
+  "nota": "Esta guía es una adaptación de la ficha “Salvando a las tortugas”, desarrollada en el 2020 por ACOFI para el programa Coding for Kids, en el marco del convenio 838 entre el Ministerio TIC, Computadores para Educar y el British Council, y editada en el marco de los convenios 764 de 2021 y 698/002 de 2022 suscritos entre el MEN, el Ministerio TIC y el British Council. A continuación, se presenta la conexión con otras áreas: Ciencias naturales En las sesiones 4 y 5 se comienzan a realizar mediciones de una variable física, la temperatura, aprendizaje que podrá servir en pequeñas experiencias en ciencias en un futuro. Conexión con otras áreas Aprendizajes de la guía",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "Guía 2Grado 5º Usar el sensor de temperatura para recuperar o transmitir datos a un microprocesador. Crear y depurar programas que incluyan bucles de diferentes tipos (repetir, mientras, para siempre). Se continúa usando bucles en MakeCode, pero ahora se controlan los bucles con otras variables de entrada como los botones y el sensor de temperatura. Se aplica lo aprendido para la solución de una problemática realista.",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 33% de avance de la sesión Sesión 1Grado 5º Guía 2 Estudiantes “Amarillo… amarillo… amarillo… verde” y los demás deben ejecutar las acciones que correspondan y repetirlas hasta que la persona que dirige elija otro color. Jueguen durante dos minutos y cambien los roles. Al finalizar, discutan: 1. Tomo la camiseta. 2. Doblo la manga izquierda hacia el centro. 3. Doblo la manga derecha hacia el centro. 4. Doblo la parte d",
+        "desarrollo": "Desconectadas Esta sección corresponde al 67% de avance de la sesión Vas a realizar una actividad que te permitirá aplicar lo aprendido sobre bucles. Tal como en el nombre de esta guía, tu trabajo se relacionará con las tortugas. Estos hermosos animales marinos visitan las costas del Pacífico y del Caribe colombianos para poner sus huevos. Tu reto será escribir el algoritmo que deben seguir dos tortugas desde el lugar donde se encuentran hasta el",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Los ejercicios anteriores, de llevar las tortugas hasta su lugar de desove, requerían soluciones con bucles o ciclos. Estos podrían ser de cualquiera de los siguientes tipos: • El bucle que repite un conjunto de instrucciones por un número de veces. • El bucle que repite un conjunto de instruc"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

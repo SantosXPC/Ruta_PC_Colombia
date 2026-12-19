@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Santos Martínez M." />
+  <meta name="description" content="Visor curricular de Pensamiento Computacional (Colombia Programa - MinTIC & MEN, CC BY-NC 4.0). Curaduría y adaptación web por Santos, inspirado en MrL832/topic-sequencing." />
+  <link rel="related" href="https://github.com/MrL832/topic-sequencing" title="Inspiración de secuenciación temática" />
+  <title>Secuencia Curricular — Pensamiento Computacional (Colombia)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Visor curricular interactivo</p>
+        <h1>Secuencia de Pensamiento Computacional</h1>
+        <p class="subtitle">
+          Consulta integrada de Guías Introductorias, Guías de Aula, saberes previos, progresión entre grados y sesiones desde Transición hasta Grado 11°.
+          <br />Basado en Colombia Programa (MinTIC &amp; MEN · CC BY-NC 4.0).
+        </p>
+      </div>
+      <div class="header-actions">
+        <div class="view-tabs" role="tablist" aria-label="Tipo de guía">
+          <button id="tab-guias" class="tab-btn is-active" type="button" role="tab" aria-selected="true">
+            Guías de Aula
+          </button>
+          <button id="tab-intro" class="tab-btn" type="button" role="tab" aria-selected="false">
+            Guías Introductorias
+          </button>
+          <a href="infografias.html" class="tab-btn tab-link" role="tab" aria-selected="false">
+            Infografías
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Filtros y resultados de búsqueda">
+      <div class="controls-grid">
+        <div class="control-field control-search">
+          <label for="filtro-texto">Buscar tema, código o palabra clave</label>
+          <input
+            id="filtro-texto"
+            type="search"
+            placeholder="Ej. micro:bit, T.1, 7.6, Python, patrones, RTI, brechas..."
+            autocomplete="off"
+          />
+        </div>
+
+        <div class="control-field">
+          <label for="filtro-grado">Grado escolar</label>
+          <select id="filtro-grado">
+            <option value="">Todos los grados</option>
+          </select>
+        </div>
+
+        <div id="campo-filtro-eje" class="control-field">
+          <label for="filtro-eje">Eje temático</label>
+          <select id="filtro-eje">
+            <option value="">Todos los ejes</option>
+          </select>
+        </div>
+
+        <div class="control-actions">
+          <button id="btn-limpiar" class="btn-secondary" type="button">Limpiar</button>
+        </div>
+      </div>
+
+      <div class="status-bar" aria-live="polite">
+        <div class="status-left">
+          <span id="contador-resultados">Cargando currículo...</span>
+          <span id="contador-intro" class="intro-badge">Guías Introductorias listas</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="workspace">
+      <aside class="results-pane" aria-label="Listado de guías">
+        <ul id="lista-items" class="guide-list"></ul>
+      </aside>
+
+      <section id="detalle-item" class="detail-pane" aria-live="polite">
+        <div class="empty-state">
+          <h2>Selecciona una guía</h2>
+          <p>Elige un elemento de la lista izquierda para revisar su contenido.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Fuente: Guías oficiales y Guías Introductorias de Colombia Programa · MinTIC &amp; MEN (CC BY-NC 4.0).</span>
+      <span class="footer-credit">
+        Desarrollado con Gemini · Organización/Visor web: <strong>Santos Martínez M.</strong> ·
+        Inspirado en <a href="https://github.com/MrL832/topic-sequencing" target="_blank" rel="noopener noreferrer">MrL832/topic-sequencing</a>
+      </span>
+      <span id="estado-fuentes">Carga automática desde salida_json/</span>
+      <span class="footer-version">v2026.12.18-0107</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

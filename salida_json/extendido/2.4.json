@@ -1,0 +1,65 @@
+{
+  "codigo": "2.4",
+  "titulo": "Animando historias",
+  "saberes_previos_requeridos": [
+    "Conocimientos básicos sobre ScratchJr aprendidos en la Guía 2 de grado 2.",
+    "Manejo de dispositivos electrónicos (computadores, celulares o tabletas).",
+    "Identificación de bloques de movimiento, inicio y finalización."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes trabajan con ScratchJr de forma conectada para crear paso a paso la animación de una historia. Aprenden a cambiar escenarios y personajes, y practican instrucciones como avanzar, saltar, usar bucles, demoras y definir eventos al tocar a otro personaje.",
+  "aprendizajes": [
+    "Usar un editor para programar en un lenguaje de bloques una secuencia sencilla de acciones y verificar su funcionamiento.",
+    "Realizar modificaciones y corregir errores sencillos en un conjunto de instrucciones.",
+    "Crear un programa en un editor de programación en bloques usando instrucciones sencillas.",
+    "Programar una secuencia sencilla en ScratchJr incluyendo bucles.",
+    "Programar una secuencia sencilla en ScratchJr, incluyendo dos códigos (personajes).",
+    "Predecir lo que hace un código que se le entrega y verifica.",
+    "Programar una secuencia sencilla en ScratchJr, incluyendo pausas y cambiando la posición inicial de los personajes.",
+    "Modificar un código para adaptarlo a un nuevo requerimiento.",
+    "Programar una secuencia sencilla en ScratchJr, incluyendo comenzar un código cuando un personaje toque a otro y cambiando la velocidad de los movimientos de los personajes."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración",
+      "desarrollo": "Creación de proyectos en ScratchJr, programación de secuencias sencillas con inicio, movimientos, fin y repetición indefinida, y práctica guiada con el editor."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración",
+      "desarrollo": "Programación de una secuencia sencilla en ScratchJr incluyendo bucles (bloque repetir) para optimizar código."
+    },
+    {
+      "numero": "Sesioni 3",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración",
+      "desarrollo": "Programación de una secuencia sencilla en ScratchJr incluyendo dos códigos (personajes diferentes con acciones simultáneas) y predicción de resultados."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración",
+      "desarrollo": "Programación de una secuencia sencilla en ScratchJr incluyendo pausas (esperar) y cambio de posición inicial de los personajes."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración",
+      "desarrollo": "Programación de una secuencia que inicia cuando un personaje toca a otro, cambio de velocidad en los movimientos y reutilización de códigos."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración",
+      "desarrollo": "Evaluación práctica de cierre mediante la transcripción de una historia elegida (Historia 1: Yendo a la escuela, o Historia 2: Biatlón por equipos) en ScratchJr."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Lenguaje, a través de la creación y animación de historias sencillas.",
+    "Requiere dispositivos electrónicos con la aplicación ScratchJr instalada o el uso alternativo de tableros desconectados de la ruta semilla de Código Verde.",
+    "Materiales: Tarjetas de anexo recortadas, notas autoadhesivas, computadores o tabletas con ScratchJr.",
+    "Autoria a cargo del equipo de Colombia Programa, Ministerio TIC, British Council y ACOFI bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

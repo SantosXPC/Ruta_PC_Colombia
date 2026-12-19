@@ -1,0 +1,138 @@
+{
+  "id": "ruta_5_modelacion_simulacion",
+  "titulo": "Ruta 5 — Modelación y simulación",
+  "imagen": "ruta_5_modelacion_simulacion.png",
+  "total_guias": 8,
+  "nodos": [
+    {
+      "id": "6.2",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "¿Cómo se propagan los virus?",
+      "etiqueta_grafo": "Scratch (N1): funciones (N0)",
+      "lineas_etiqueta": [
+        "Scratch (N1):",
+        "funciones (N0)"
+      ]
+    },
+    {
+      "id": "6.4",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Congélate",
+      "etiqueta_grafo": "Condicionales (N1) y lógica booleana (N1)",
+      "lineas_etiqueta": [
+        "Condicionales (N1)",
+        "y lógica booleana (N1)"
+      ]
+    },
+    {
+      "id": "7.3",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Simulaciones azarosas",
+      "etiqueta_grafo": "MakeCode (N1): bucles (N1), variables aleatorias (N1), funciones (N1) y radio (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1):",
+        "bucles (N1), variables aleatorias (N1), funciones (N1)",
+        "y radio (N0)"
+      ]
+    },
+    {
+      "id": "8.4",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Experimentos físicos y en simulación: modelos computacionales",
+      "etiqueta_grafo": "Modelación y simulación: PhET (N1), Physics Tracker (N0) y simulación (N1)",
+      "lineas_etiqueta": [
+        "Modelación y simulación: PhET (N1),",
+        "Physics Tracker (N0) y",
+        "simulación (N1)"
+      ]
+    },
+    {
+      "id": "9.1",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Programación en la naturaleza",
+      "etiqueta_grafo": "MakeCode (N2): radio (N1), condicionales, lógica (N1) computación física (N1) y funciones (N1)",
+      "lineas_etiqueta": [
+        "MakeCode (N2): radio (N1),",
+        "condicionales, lógica (N1)",
+        "computación física (N1) y funciones (N1)"
+      ]
+    },
+    {
+      "id": "9.3",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Modelando y simulando la naturaleza",
+      "etiqueta_grafo": "Modelación y simulación: simuladores (N1) e información en línea (N1)",
+      "lineas_etiqueta": [
+        "Modelación y simulación:",
+        "simuladores (N1) e",
+        "información en línea (N1)"
+      ]
+    },
+    {
+      "id": "10.1",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Certezas en la incertidumbre",
+      "etiqueta_grafo": "Prácticas de datos: Excel (N2), simulación matemática",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Excel (N2),",
+        "simulación matemática"
+      ]
+    },
+    {
+      "id": "11.5",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Científicas(os) en las aulas",
+      "etiqueta_grafo": "Modelación y simulación: PhET (N0)",
+      "lineas_etiqueta": [
+        "Modelación y simulación:",
+        "PhET (N0)"
+      ]
+    }
+  ],
+  "aristas": [
+    {
+      "from": "6.2",
+      "to": "6.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.4",
+      "to": "7.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.3",
+      "to": "8.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.4",
+      "to": "9.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.1",
+      "to": "9.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.3",
+      "to": "10.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.1",
+      "to": "11.5",
+      "relacion": "Progresión temática"
+    }
+  ]
+}

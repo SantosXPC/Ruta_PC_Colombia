@@ -1,0 +1,76 @@
+/* Bloque DAG interactivo — añadir al final de styles.css */
+.dag-toolbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.dag-btn,
+.dag-link {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface-muted);
+  color: var(--navy);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.dag-btn.is-active {
+  background: var(--navy);
+  color: #ffffff;
+  border-color: var(--navy);
+}
+
+.dag-inspector {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.dag-layer {
+  display: none;
+}
+
+.dag-layer.is-active {
+  display: block;
+}
+
+.dag-canvas-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #f8fafc;
+  padding: 10px;
+}
+
+.dag-svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.dag-edge {
+  opacity: 0.75;
+  transition: opacity 0.15s ease, stroke-width 0.15s ease;
+}
+
+.dag-edge.is-highlighted {
+  opacity: 1;
+  stroke-width: 3.2;
+}
+
+.dag-node {
+  transition: opacity 0.15s ease;
+}
+
+.dag-node.is-dimmed {
+  opacity: 0.35;
+}

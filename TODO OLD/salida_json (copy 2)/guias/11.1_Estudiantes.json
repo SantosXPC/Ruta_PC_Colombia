@@ -1,0 +1,160 @@
+{
+  "codigo_progresion": "11.1",
+  "archivo_pdf": "articles-411815_recurso_1.pdf",
+  "isbn": "978-628-7935-37-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 11°",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "IA en el día a día",
+  "identificacion_de_los_aprendizajes": [
+    "Inteligencia artificial",
+    "Seguridad en el mundo digital",
+    "Equidad en el acceso y la participación en el mundo digital",
+    "Ética y confiabilidad de los datos y la información"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "11.1",
+    "ejes_tematicos": [
+      "Inteligencia artificial"
+    ],
+    "tema_en_poster": "11.1 IA en el día a día",
+    "descripcion_breve_poster": "IA generativa; Implicaciones IA • Limitaciones IA; Rol hombres y mujeres en STEM.",
+    "items_literales_poster": [
+      "IA generativa",
+      "Implicaciones IA • Limitaciones IA",
+      "Rol hombres y mujeres en STEM"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a aprender acerca de la inteligencia artificial y las aplicaciones de inteligencia artificial generativa",
+    "La clase aprenderá sobre el funcionamiento básico de algunas aplicaciones populares y reflexionará sobre las limitaciones y riesgos que involucran las nuevas tecnologías",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Se recuerdan conceptos básicos relacionados con la inteligencia artificial como los datos de entrenamiento, aprendizaje supervisado y el proceso para llegar a una aplicación de clasificación de imágenes. A través de una actividad conectada, se reflexiona sobre la calidad de los datos, los posibles sesgos que añaden los humanos, y los usos de la tecnología para resolver problemas reales.",
+  "secuencia_de_la_guia": [
+    "EstudiantesGrado 11º Guía 1 Esta guía tiene conexión con las áreas de ética, español y ciencias sociales, ya que practicarás la reflexión, el pensamiento crítico y la escritura a través de diferentes actividades.",
+    "A continuación, se presentan algunos puntos de conexión con otras áreas: Conexión con otras áreas Ciencias Sociales Se pueden explorar preguntas sobre la responsabilidad de los desarrolladores de IA, el impacto en el empleo y la privacidad y cómo la IA puede influir en la toma de decisiones sociales.",
+    "Matemáticas La comprensión de cómo funcionan los modelos de lenguaje y los algoritmos de recomendación se basa en conceptos de estadística y probabilidad.",
+    "Se pueden realizar actividades que involucren la recolección y el análisis de datos para entender mejor cómo se entrenan los modelos de IA.",
+    "Lenguaje Al explorar cómo los chatbots generan respuestas, se puede conectar con el análisis de textos literarios y la creación de narrativas.",
+    "EstudiantesGrado 11º Guía 1 Dispositivo con acceso a Internet."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "¿Qué conoces sobre la inteligencia artificial? ¿Cómo aprenden las máquinas? ¿Cómo se diferencian las aplicaciones de inteligencia artificial de las que utilizan programación tradicional? ¿Qué emociones te genera? ¿Crees que la inteligencia artificial puede ser buena o mala? ¿Alguien dijo que le genera miedo? ¿Hay más emociones negativas o positivas? ¿Por qué?¿De dónde salen esas emociones? Esta sección corresponde al 15% de avance de la sesiónEn la guía 5 de grado 5° y laguía 5 de grado 6° se explican conceptos básicos de la inteligencia artificial con más detalle. Si se requiere Sesión 1 EstudiantesGrado 11º Guía 1 Es muy probable que algunas personas sientan miedo por lo desconocido, o rechazo por lo que han visto hasta el momento, mientras que otra, les genere emoción, interés o expectativa por lo que se puede lograr. En esta guía vas a aprender y recordar cosas sobre la inteligencia artificial y su funcionamiento, y también vas a reflexionar e investigar sobre la interacción con los seres humanos y el impacto (positivo o negativo) que puede tener en la vida cotidiana. Como se ha mencionado en otras guías, la inteligencia artificial es el nombre que reciben diferentes algoritmos y aplicaciones que tratan de simular la inteligencia humana. A grandes rasgos, esto incluye a los sistemas que pueden leer el entorno y tomar decisiones de forma autónoma. La inteligencia humana es muy compleja y, así mismo, es el área de la inteligencia artificial. Por eso, la mejor forma de entender qué es la inteligencia artificial suele ser a través de ejemplos. Ten en cuenta que durante esta guía nos enfocaremos en las aplicaciones de inteligencia artificial que utilizan aprendizaje automático (o machine learning, en inglés). Observa la Figura 2 y responde: ¿Qué es la inteligencia artificial o IA? ¿Cuántas aplicaciones conoces o has escuchado mencionar? ¿Puedes agregar otras? ¿En dónde has visto estas aplicaciones? Sesión 1 EstudiantesGrado 11º Guía 1 Figura 1. Clasificación automática en galería de fotos Figura 2. Aplicaciones de inteligencia artificial Estas aplicaciones están presentes en muchos dispositivos hoy en día. Por ejemplo, el reconocimiento facial permite desbloquear algunos celulares y computadores con tu rostro, sugerir etiquetas automáticas a una foto que subes a tu red social o permitir que busques en Internet a partir de una imagen que tomas con tu celular. Google Fotos es una aplicación gratuita que te ayuda a organizar y almacenar tus fotos y videos de forma inteligente. Imagina que tienes miles de fotos en tu teléfono: Google Fotos las ordena automáticamente en álbumes temáticos, como se ve en la Figura 1. IA Aprendizaje automático Carros autónomos Robots autónomos Recomendaciones personalizadas Reconocimiento facial Chatbots ¿Cómo aprendió? Sesión 1 EstudiantesGrado 11º Guía 1 ¿Cómo crees que supo reconocer al gato de la foto? ¿Se podría decir que ambas fotos son idénticas? ¿Podrían compararse ambas fotos usando un condicional en algún lenguaje de programación? ¿Por qué se dice que el algoritmo “aprende”? ¿Qué está sucediendo en la imagen? ¿Por qué crees que lo pide? ¿Qué tienen de particular las fotos? ¿Es fácil definir si ambas son la misma persona? Analiza la imagen y discute con quien tienes al lado. Hablen de cómo funciona la aplicación y qué se necesita para que un algoritmo como estos pueda lograr su objetivo. Los algoritmos de aprendizaje automático aprenden a partir de ejemplos. Es decir, que no existe una programación explícita definida por ti o el equipo de programación, sino que se entregan cientos o miles de ejemplos de lo que se quiere lograr y es el algoritmo el que aprende a partir de los datos. Los algoritmos identifican patrones en los datos y entregan una predicción. Entre más ejemplos de buena calidad se tengan, será más fácil identificar patrones en ellos. No es sorpresa que los algoritmos funcionen tan bien. Tan solo imagina cuántas fotos puede tener una persona de su mascota y cuántos millones de personas usan la aplicación todos los días. La imagen muestra cómo la aplicación pide a sus usuarios etiquetar manualmente sus fotos. En la siguiente actividad vas a ver todos estos conceptos en acción. En la Figura 3 también se puede ver una captura de Google Fotos. Figura 3. Clasificación automática en galería de fotos Sesión 1 EstudiantesGrado 11º Guía 1 Aprendizaje automático: cómo las computadoras reconocen patrones y toman decisiones sin ser programadas explícitamente. Datos de entrenamiento: conjunto de ejemplos utilizados para enseñar a un modelo a identificar patrones y hacer predicciones. Etiquetar: asignar una categoría o valor específico a los datos, como identificar y marcar imágenes, palabras o textos con una descripción precisa, lo que permite que el modelo aprenda de esos ejemplos para realizar tareas similares en el futuro. Sesgo: influencia de prejuicios o patrones no representativos en los datos de entrenamiento que pueden llevar a que el modelo produzca resultados injustos, incorrectos o discriminatorios al hacer predicciones o tomar decisiones. Predicción: resultado generado por un modelo basado en datos de entrada. El modelo utiliza patrones aprendidos durante el entrenamiento para estimar o anticipar un valor o resultado futuro, como la clasificación de una imagen o la estimación de una variable numérica. Glosario Sesión 1 EstudiantesGrado 11º Guía 1 Reúnete con personas, siguiendo las indicaciones de tu docente. En esta actividad vas a utilizar la plataforma Code.org para desarrollar una inteligencia artificial que ayude a cuidar los océanos. Primero, lean la copia del Anexo 1.1: ¿De qué va a tratar la actividad?",
+  "lo_que_debemos_saber_modificado": "¿Qué conoces sobre la inteligencia artificial? ¿Cómo aprenden las máquinas? ¿Cómo se diferencian las aplicaciones de inteligencia artificial de las que utilizan programación tradicional? ¿Qué emociones te genera? ¿Crees que la inteligencia artificial puede ser buena o mala? ¿Alguien dijo que le genera miedo? ¿Hay más emociones negativas o positivas? ¿Por qué?¿De dónde salen esas emociones? Esta sección corresponde al 15% de avance de la sesiónEn la guía 5 de grado 5° y laguía 5 de grado 6° se explican conceptos básicos de la inteligencia artificial con más detalle. Si se requiere Sesión 1 EstudiantesGrado 11º Guía 1 Es muy probable que algunas personas sientan miedo por lo desconocido, o rechazo por lo que han visto hasta el momento, mientras que otra, les genere emoción, interés o expectativa por lo que se puede lograr. En esta guía vas a aprender y recordar cosas sobre la inteligencia artificial y su funcionamiento, y también vas a reflexionar e investigar sobre la interacción con los seres humanos y el impacto (positivo o negativo) que puede tener en la vida cotidiana. Como se ha mencionado en otras guías, la inteligencia artificial es el nombre que reciben diferentes algoritmos y aplicaciones que tratan de simular la inteligencia humana. A grandes rasgos, esto incluye a los sistemas que pueden leer el entorno y tomar decisiones de forma autónoma. La inteligencia humana es muy compleja y, así mismo, es el área de la inteligencia artificial. Por eso, la mejor forma de entender qué es la inteligencia artificial suele ser a través de ejemplos. Ten en cuenta que durante esta guía nos enfocaremos en las aplicaciones de inteligencia artificial que utilizan aprendizaje automático (o machine learning, en inglés). Observa la Figura 2 y responde: ¿Qué es la inteligencia artificial o IA? ¿Cuántas aplicaciones conoces o has escuchado mencionar? ¿Puedes agregar otras? ¿En dónde has visto estas aplicaciones? Sesión 1 EstudiantesGrado 11º Guía 1 Figura 1. Clasificación automática en galería de fotos Figura 2. Aplicaciones de inteligencia artificial Estas aplicaciones están presentes en muchos dispositivos hoy en día. Por ejemplo, el reconocimiento facial permite desbloquear algunos celulares y computadores con tu rostro, sugerir etiquetas automáticas a una foto que subes a tu red social o permitir que busques en Internet a partir de una imagen que tomas con tu celular. Google Fotos es una aplicación gratuita que te ayuda a organizar y almacenar tus fotos y videos de forma inteligente. Imagina que tienes miles de fotos en tu teléfono: Google Fotos las ordena automáticamente en álbumes temáticos, como se ve en la Figura 1. IA Aprendizaje automático Carros autónomos Robots autónomos Recomendaciones personalizadas Reconocimiento facial Chatbots ¿Cómo aprendió? Sesión 1 EstudiantesGrado 11º Guía 1 ¿Cómo crees que supo reconocer al gato de la foto? ¿Se podría decir que ambas fotos son idénticas? ¿Podrían compararse ambas fotos usando un condicional en algún lenguaje de programación? ¿Por qué se dice que el algoritmo “aprende”? ¿Qué está sucediendo en la imagen? ¿Por qué crees que lo pide? ¿Qué tienen de particular las fotos? ¿Es fácil definir si ambas son la misma persona? Analiza la imagen y discute con quien tienes al lado. Hablen de cómo funciona la aplicación y qué se necesita para que un algoritmo como estos pueda lograr su objetivo. Los algoritmos de aprendizaje automático aprenden a partir de ejemplos. Es decir, que no existe una programación explícita definida por ti o el equipo de programación, sino que se entregan cientos o miles de ejemplos de lo que se quiere lograr y es el algoritmo el que aprende a partir de los datos. Los algoritmos identifican patrones en los datos y entregan una predicción. Entre más ejemplos de buena calidad se tengan, será más fácil identificar patrones en ellos. No es sorpresa que los algoritmos funcionen tan bien. Tan solo imagina cuántas fotos puede tener una persona de su mascota y cuántos millones de personas usan la aplicación todos los días. La imagen muestra cómo la aplicación pide a sus usuarios etiquetar manualmente sus fotos. En la siguiente actividad vas a ver todos estos conceptos en acción. En la Figura 3 también se puede ver una captura de Google Fotos. Figura 3. Clasificación automática en galería de fotos Sesión 1 EstudiantesGrado 11º Guía 1 Aprendizaje automático: cómo las computadoras reconocen patrones y toman decisiones sin ser programadas explícitamente. Datos de entrenamiento: conjunto de ejemplos utilizados para enseñar a un modelo a identificar patrones y hacer predicciones. Etiquetar: asignar una categoría o valor específico a los datos, como identificar y marcar imágenes, palabras o textos con una descripción precisa, lo que permite que el modelo aprenda de esos ejemplos para realizar tareas similares en el futuro. Sesgo: influencia de prejuicios o patrones no representativos en los datos de entrenamiento que pueden llevar a que el modelo produzca resultados injustos, incorrectos o discriminatorios al hacer predicciones o tomar decisiones. Predicción: resultado generado por un modelo basado en datos de entrada. El modelo utiliza patrones aprendidos durante el entrenamiento para estimar o anticipar un valor o resultado futuro, como la clasificación de una imagen o la estimación de una variable numérica. Glosario Sesión 1 EstudiantesGrado 11º Guía 1 Reúnete con personas, siguiendo las indicaciones de tu docente. En esta actividad vas a utilizar la plataforma Code.org para desarrollar una inteligencia artificial que ayude a cuidar los océanos. Primero, lean la copia del Anexo 1.1: ¿De qué va a tratar la actividad?",
+  "si_se_requiere": "Se continúa explorando la inteligencia artificial generativa bajo la pregunta de por qué los chatbots suenan tan parecidos a los humanos. Se aprende acerca de la prueba de Turing y se trabaja en la creación de un pódcast que promueve la reflexión sobre el parecido entre los humanos y los chatbots. Esta sesión presenta más conceptos relacionados a la inteligencia artificial. A través de una actividad se identifica la importancia de la intervención humana para obtener mejores resultados. Se analiza un dilema ético sobre la inteligencia artificial en la educación y se exploran diferentes perspectivas. Explicar las limitaciones de la inteligencia artificial y por qué sus resultados pueden tener errores. Identificar modelos a seguir, tanto mujeres como hombres, en las áreas STEM, y explicar cómo la computación impulsa su carrera profesional. Guía 5 de grado 5° y guía 5 de grado 6° para aprendizajes iniciales sobre inteligencia artificial y aprendizaje automático. Guía 5 de grado 7° para aprendizajes sobre algoritmos de",
+  "si_se_requiere_modificado": "Se continúa explorando la inteligencia artificial generativa bajo la pregunta de por qué los chatbots suenan tan parecidos a los humanos. Se aprende acerca de la prueba de Turing y se trabaja en la creación de un pódcast que promueve la reflexión sobre el parecido entre los humanos y los chatbots. Esta sesión presenta más conceptos relacionados a la inteligencia artificial. A través de una actividad se identifica la importancia de la intervención humana para obtener mejores resultados. Se analiza un dilema ético sobre la inteligencia artificial en la educación y se exploran diferentes perspectivas. Explicar las limitaciones de la inteligencia artificial y por qué sus resultados pueden tener errores. Identificar modelos a seguir, tanto mujeres como hombres, en las áreas STEM, y explicar cómo la computación impulsa su carrera profesional. Guía 5 de grado 5° y guía 5 de grado 6° para aprendizajes iniciales sobre inteligencia artificial y aprendizaje automático. Guía 5 de grado 7° para aprendizajes sobre algoritmos de",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a aprender acerca de la inteligencia artificial y las aplicaciones de inteligencia artificial generativa. La clase aprenderá sobre el funcionamiento básico de algunas aplicaciones populares y reflexionará sobre las limitaciones y riesgos que involucran las nuevas tecnologías. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Se recuerdan conceptos básicos relacionados con la inteligencia artificial como los datos de entrenamiento, aprendizaje supervisado y el proceso para llegar a una aplicación de clasificación de imágenes. A través de una actividad conectada, se reflexiona sobre la calidad de los datos, los posibles sesgos que añaden los humanos, y los usos de la tecnología para resolver problemas reales. Resumen de las sesiones Explicar el funcionamiento básico de la inteligencia artificial generativa. Analizar las implicaciones, oportunidades y desafíos que la inteligencia artificial promueve en la sociedad. Inteligencia artificial Ética y confiabilidad de los datos y la información Equidad en el acceso y la participación en el mundo digital Se presenta el funcionamiento de los grandes modelos de lenguaje, como ChatGPT y Gemini. Se explica por qué las respuestas se basan en la estadística y la probabilidad, y se hacen algunas pruebas para obtener respuestas. Seguridad en el mundo digital Identificación de los aprendizajes Sesión 2",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a aprender acerca de la inteligencia artificial y las aplicaciones de inteligencia artificial generativa. La clase aprenderá sobre el funcionamiento básico de algunas aplicaciones populares y reflexionará sobre las limitaciones y riesgos que involucran las nuevas tecnologías. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Se recuerdan conceptos básicos relacionados con la inteligencia artificial como los datos de entrenamiento, aprendizaje supervisado y el proceso para llegar a una aplicación de clasificación de imágenes. A través de una actividad conectada, se reflexiona sobre la calidad de los datos, los posibles sesgos que añaden los humanos, y los usos de la tecnología para resolver problemas reales. Resumen de las sesiones Explicar el funcionamiento básico de la inteligencia artificial generativa. Analizar las implicaciones, oportunidades y desafíos que la inteligencia artificial promueve en la sociedad. Inteligencia artificial Ética y confiabilidad de los datos y la información Equidad en el acceso y la participación en el mundo digital Se presenta el funcionamiento de los grandes modelos de lenguaje, como ChatGPT y Gemini. Se explica por qué las respuestas se basan en la estadística y la probabilidad, y se hacen algunas pruebas para obtener respuestas. Seguridad en el mundo digital Identificación de los aprendizajes Sesión 2",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "EstudiantesGrado 11º Guía 1",
+      "aprendizajes_esperados": [
+        "EstudiantesGrado 11º Guía 1 Esta guía tiene conexión con las áreas de ética, español y ciencias sociales, ya que practicarás la reflexión, el pensamiento crítico y la escritura a través de diferentes actividades.",
+        "A continuación, se presentan algunos puntos de conexión con otras áreas: Conexión con otras áreas Ciencias Sociales Se pueden explorar preguntas sobre la responsabilidad de los desarrolladores de IA, el impacto en el empleo y la privacidad y cómo la IA puede influir en la toma de decisiones sociales.",
+        "Matemáticas La comprensión de cómo funcionan los modelos de lenguaje y los algoritmos de recomendación se basa en conceptos de estadística y probabilidad.",
+        "Se pueden realizar actividades que involucren la recolección y el análisis de datos para entender mejor cómo se entrenan los modelos de IA.",
+        "Lenguaje Al explorar cómo los chatbots generan respuestas, se puede conectar con el análisis de textos literarios y la creación de narrativas.",
+        "EstudiantesGrado 11º Guía 1 Dispositivo con acceso a Internet."
+      ],
+      "momentos_clase": {
+        "inicio": "¿Qué conoces sobre la inteligencia artificial? ¿Cómo aprenden las máquinas? ¿Cómo se diferencian las aplicaciones de inteligencia artificial de las que utilizan programación tradicional? ¿Qué emociones te genera? ¿Crees que la inteligencia artificial puede ser buena o mala? ¿Alguien dijo que le genera miedo? ¿Hay más emociones negativas o positivas? ¿Por qué?¿De dónde salen esas emociones? Esta sección corresponde al 15% de avance de la sesiónEn",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Antes de empezar, piensa en tus respuestas y compártelas con el resto de la clase",
+          "Aprovecha este momento para recordar lo que aprendiste sobre la inteligencia artificial en grados anteriores y los diferentes tipos de aplicaciones que utilizaste o programaste",
+          "Ahora piensa en cómo te relacionas tú con las aplicaciones de inteligencia artificial y cómo imaginas el futuro",
+          "Tu docente puede escribir en el tablero las diferentes emociones que menciones tú y el resto del salón."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    }
+  ]
+}

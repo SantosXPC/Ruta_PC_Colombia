@@ -1,0 +1,30 @@
+{
+  "codigo": "4.0",
+  "titulo": "Guía introductoria a la colección de grado 4°",
+  "saberes_previos_requeridos": [
+    "Conocimientos previos necesarios para abordar el grado según los DBA de matemáticas y tecnología",
+    "Evaluación diagnóstica inspirada en las evaluaciones del grado anterior para detectar problemas y avances",
+    "Revisar la progresión de aprendizajes entre grados (Anexo C) para identificar si los estudiantes requieren guías de grados anteriores"
+  ],
+  "resumen_de_la_guia": "Esta guía inicial o guía cero es un recurso orientador para docentes que presenta la estructura de la colección de grado 4°, incluyendo recomendaciones pedagógicas sobre instrucción explícita, el enfoque Usa-Modifica-Crea (UMC), actividades desconectadas y conectadas, gestión de aula, evaluación formativa, estrategias de diferenciación (RTI) y equidad de género.",
+  "aprendizajes": [
+    "Desarrollar habilidades de pensamiento computacional de forma estructurada e inclusiva",
+    "Fomentar la participación equitativa y el cierre de brechas de género en áreas STEM",
+    "Comprender y aplicar la secuencia didáctica Usa-Modifica-Crea (UMC)",
+    "Implementar prácticas de instrucción explícita y evaluación formativa"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Guía introductoria",
+      "modalidad": "Desconectada y Conectada",
+      "enfoque": "Orientación pedagógica y metodológica para docentes",
+      "desarrollo": "Presentación de la colección, lineamientos de enseñanza explícita, gestión de aula con roles (programación por pares, coordinador, administrador), evaluación formativa y uso de anexos."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Obra bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional",
+    "Resultado de la iniciativa Colombia Programa del Ministerio TIC y el British Council, con asesoría de la British Computer Society (BCS) y la Asociación Colombiana de Facultades de Ingeniería (ACOFI)",
+    "Incluye Anexo A (Matriz con criterios de evaluación), Anexo B (Aprendizajes propuestos para el grado), Anexo C (Progresión de aprendizajes entre grados) y Anexo D (Tecnologías computacionales utilizadas)",
+    "Estructura de las sesiones basada en tres momentos: Inicio (Lo que sabemos, lo que debemos saber), Desarrollo (Manos a la obra - Desconectadas y Conectadas) y Cierre (Antes de irnos)"
+  ]
+}

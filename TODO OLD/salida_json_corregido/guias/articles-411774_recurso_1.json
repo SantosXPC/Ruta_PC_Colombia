@@ -1,0 +1,48 @@
+{
+  "guia_id": "5.6",
+  "archivo_pdf": "articles-411774_recurso_1.pdf",
+  "isbn": "978-628-7934-67-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 5°",
+  "grado_numerico": 5,
+  "guia": "Guía 6",
+  "guia_numerico": 6,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Evaluación y proyectos",
+  "identificacion_de-los_aprendizajes": [
+    "LPD",
+    "PD",
+    "CF"
+  ],
+  "ejes_tematicos": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "aprendizajes": [],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "5.5",
+        "grado": "Grado 5°",
+        "titulo": "Máquinas que aprenden"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "6.1",
+        "grado": "Grado 6°",
+        "titulo": "Certezas en la incertidumbre"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

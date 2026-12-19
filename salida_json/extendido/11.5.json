@@ -1,0 +1,57 @@
+{
+  "codigo": "11.5",
+  "titulo": "Científicas(os) en las aulas",
+  "saberes_previos_requeridos": [
+    "Conceptos de fuerza y fuerza neta.",
+    "Fricción y tipos de fricción (estática y cinética).",
+    "Conceptos de energía, energía potencial, energía cinética y energía mecánica.",
+    "Concepto de potencia y su relación con el tiempo y la transferencia de energía.",
+    "Primera ley de la termodinámica.",
+    "Transferencia de energía térmica a nivel microscópico."
+  ],
+  "resumen_de_la_guia": "La guía utiliza las capacidades de los computadores para simular fenómenos complejos de la naturaleza mediante simuladores en línea (PhET), permitiendo a los estudiantes experimentar sobre fuerzas, gravedad, fricción, energía mecánica, centrales hidroeléctricas y procesos térmicos, comprendiendo el potencial y las limitaciones de las simulaciones computacionales.",
+  "aprendizajes": [
+    "Usar simuladores virtuales como recurso para realizar actividades científicas.",
+    "Recoger, procesar e interpretar datos para aplicarlos en un contexto de la vida real.",
+    "Generar predicciones sobre el comportamiento de algunos fenómenos y comprobarlas a partir de simulaciones.",
+    "Utilizar simulaciones interactivas para identificar, reconocer y describir diferentes fenómenos asociados a la física, química y biología."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Conectada",
+      "enfoque": "Prácticas de datos y Modelación y simulación",
+      "desarrollo": "Se presenta el simulador PhET. Se utilizan dos de sus simulaciones para afianzar la comprensión de los conceptos de fuerza, fuerza neta y fricción estática y cinética o dinámica por medio de la resolución de un caso de estudio y de la elaboración y análisis de una gráfica."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación",
+      "desarrollo": "Se explora cómo la energía se transfiere en distintos contextos mediante el uso de un simulador interactivo. A través de la simulación, se analiza cómo varían las energías al modificar la masa de un patinador y cómo la energía mecánica total se conserva en el sistema."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación",
+      "desarrollo": "Se explora el concepto de potencia y su relación con la energía, complementando el entendimiento sobre la transferencia de energía. Se usará el simulador PhET para examinar cómo diferentes variables afectan la transferencia de energía en un sistema físico."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación",
+      "desarrollo": "Se aplican los conceptos de energía y trabajo mecánico para analizar el funcionamiento de una central hidroeléctrica. Se aprenden los conceptos de energía potencial y cinética y se estudia el fenómeno utilizando una simulación."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación",
+      "desarrollo": "Se profundiza en los procesos de transferencia de energía térmica. Se reflexiona sobre la eficiencia energética y las variables involucradas en objetos térmicos mediante una simulación de calentamiento y enfriamiento."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con el área de ciencias naturales y física, imitando el trabajo real de un científico mediante la formulación de hipótesis, recolección de datos y análisis.",
+    "Materiales requeridos: Dispositivo con acceso al simulador PhET (en línea o descargado) y los anexos correspondientes a cada sesión.",
+    "Glosario incluido con definiciones de energía cinética, energía potencial, energía mecánica e hidroeléctrica.",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional, apoyada por el Ministerio TIC, British Council y Colombia Programa."
+  ]
+}

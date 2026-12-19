@@ -1,0 +1,32 @@
+{
+  "codigo": "9.0",
+  "titulo": "Guía introductoria a la colección de grado 9°",
+  "saberes_previos_requeridos": [
+    "Revisar la progresión de aprendizajes entre grados descrita en el Anexo C.",
+    "Verificar que las y los estudiantes posean las competencias fundamentales de grados anteriores para abordar los contenidos específicos de la colección de noveno grado.",
+    "Comprobar la disponibilidad y actualización de los equipos de cómputo y conectividad según las tecnologías requeridas en cada guía."
+  ],
+  "resumen_de_la_guia": "Esta guía introductoria o 'guía cero' orienta a los docentes en el uso pedagógico de la colección de pensamiento computacional para el grado 9°. Presenta la estructura general de las actividades, las orientaciones didácticas basadas en instrucción explícita y la estrategia PRIMM, enfoques para cerrar brechas de género, pautas de evaluación formativa, diferenciación (RTI) y estrategias de inclusión para estudiantes con discapacidades sensoriales, motrices y cognitivas.",
+  "aprendizajes": [
+    "Programar soluciones computacionales usando lenguajes de bloques y de texto (Python).",
+    "Usar estructuras de condicionales múltiples, iterar sobre listas, cadenas de texto y arreglos.",
+    "Utilizar contadores, variables de estado y funciones para organizar y optimizar programas.",
+    "Identificar características de conjuntos de datos estructurados y crear visualizaciones.",
+    "Simular y analizar eventos y fenómenos complejos mediante herramientas digitales y modelación.",
+    "Reconocer limitaciones, sesgos en los datos y la importancia de la equidad y la diversidad en la computación."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "0",
+      "modalidad": "Desconectada",
+      "enfoque": "Orientación pedagógica y metodológica para docentes",
+      "desarrollo": "Presentación general de la colección del grado 9°, revisión de anexos de evaluación y progresión, modalidades de uso en el aula, estrategias de enseñanza explícita, gestión de aula, trabajo en equipo y adaptaciones para la inclusión."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council Colombia y ACOFI.",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "ISBN: 978-628-7935-08-2.",
+    "Incluye anexos detallados: Matriz con criterios de evaluación (Anexo A), Aprendizajes propuestos para el grado (Anexo B), Progresión de aprendizajes entre grados (Anexo C), Tecnologías computacionales utilizadas (Anexo D) y Respuestas al cuestionario evaluativo (Anexo E)."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "codigo": "7.5",
+  "titulo": "El algoritmo de YouTube",
+  "saberes_previos_requeridos": [
+    "Conceptos básicos sobre tecnología y su uso cotidiano.",
+    "Familiaridad inicial con el funcionamiento general de plataformas digitales como YouTube."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a aprender acerca de algunos conceptos relacionados con la inteligencia artificial, a través de actividades, en su mayoría desconectadas. Los estudiantes reflexionan sobre los intereses que hay detrás de un algoritmo e identifican cómo estas decisiones impactan sus vidas y las de los demás.",
+  "aprendizajes": [
+    "Explicar de forma simple los algoritmos de recomendación y su funcionamiento.",
+    "Explicar la importancia de la no discriminación, la privacidad, la transparencia y la seguridad en el contexto de la IA.",
+    "Utilizar la tecnología de manera segura, respetuosa, responsable y protegida, incluida la protección de la identidad y la privacidad en línea.",
+    "Identificar casos de uso de la computación según las preferencias personales y mencionar algunos de sus beneficios."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Desconectada",
+      "enfoque": "Seguridad en el mundo digital, inteligencia artificial, ética y confiabilidad de los datos y la información",
+      "desarrollo": "Los estudiantes reciben cartones de bingo (Anexo 1.1) y trabajan en equipos para identificar qué predicciones puede realizar un sistema y el conjunto de datos que utiliza, reconociendo los sistemas de IA en la vida cotidiana."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Desconectada",
+      "enfoque": "Inteligencia artificial y optimización",
+      "desarrollo": "Se reflexiona sobre los intereses que existen en la creación de algoritmos mediante el diseño de la receta del mejor desayuno (Anexo 2.1). Se discute cómo las personas tienen distintas preferencias y cómo los algoritmos de recomendación aprenden a replicarlas y optimizarlas."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Desconectada",
+      "enfoque": "Ética y matriz ética",
+      "desarrollo": "Se presenta el concepto de personas interesadas en un sistema. Se identifica cómo los intereses cambian de persona a persona y se realiza una actividad de creación de una matriz ética (Anexo 3.1) para analizar superposiciones y conflictos de intereses."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Conectada",
+      "enfoque": "Sistemas de IA en plataformas de video",
+      "desarrollo": "Se reconocen los distintos sistemas de IA de la plataforma YouTube (algoritmo de anuncios, de recomendación, clasificador de comentarios, etc.). Utilizando el Anexo 4.1, los estudiantes identifican qué intenta predecir el algoritmo y el conjunto de datos que utiliza."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Conectada",
+      "enfoque": "Privacidad, seguridad y pensamiento crítico",
+      "desarrollo": "Se realiza una lectura basada en un artículo sobre los cambios en el contenido infantil de YouTube (Anexo 5.1). Los estudiantes debaten qué partes interesadas son las más influyentes y reflexionan sobre la seguridad, la privacidad y los cambios propuestos en YouTube Kids."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ciencias Sociales (integración mediante la creación de matrices éticas y el análisis de intereses de grupos sociales).",
+    "Glosario incluido: Datos de entrenamiento, Algoritmo de aprendizaje, Matriz ética, Optimizar.",
+    "Materiales requeridos: Anexos del 1.1 al 5.2, papel periódico, notas autoadhesivas.",
+    "Autoría y adaptación: Adaptado del material An Ethics of Artificial Intelligence Curriculum for Middle School Students (Blakeley H. Payne, MIT Media Lab Personal Robots Group). Publicado por el Ministerio TIC, British Council y ACOFI bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

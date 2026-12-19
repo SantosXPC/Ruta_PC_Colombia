@@ -1,0 +1,172 @@
+{
+  "codigo_progresion": "3.3",
+  "archivo_pdf": "articles-411758_recurso_1.pdf",
+  "isbn": "978-628-7934-38-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 3°",
+  "guia": "Guía 3",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Por las ramas",
+  "identificacion_de_los_aprendizajes": [],
+  "progresion_aprendizajes": {
+    "codigo": "3.3",
+    "ejes_tematicos": [
+      "Prácticas de datos"
+    ],
+    "tema_en_poster": "3.3 Por las ramas",
+    "descripcion_breve_poster": "Hacer clasiﬁcaciones binarias; Organizar según criterios.",
+    "items_literales_poster": [
+      "Hacer clasiﬁcaciones binarias",
+      "Organizar según criterios"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía de 6 sesiones, sus estudiantes describen objetos utilizando sus características",
+    "Sus estudiantes aprenden a hacer preguntas de sí y no para clasificar objetos, y crean sus bases de datos de ramificación",
+    "Con las actividades de esta guía se espera que sus estudiantes puedan:"
+  ],
+  "resumen_de_la_guia": "Sus estudiantes aprenden a utilizar preguntas de sí/no para encontrar un objeto en un grupo, validando si cumplen o no con una condición. También aprenden a sugerir formas de separar objetos en dos grupos, a escribir sus propias preguntas de sí/no para separar objetos en dos grupos y a crear una pregunta de sí/no relacionada con un atributo.",
+  "secuencia_de_la_guia": [
+    "Estos aprendizajes se encuentran en la sección “Aprendizajes esperados”.",
+    "Sus estudiantes continúan desarrollando su comprensión para ordenar objetos/imágenes en una estructura de base de datos ramificada o árbol. Aprenden a usar una herramienta de base de datos en línea para organizar objetos en una base de datos ramificada y crean sus propias preguntas con respuestas de sí o no. En esta sesión sus estudiantes utilizan el término “atributo” para describir objetos. En esta sesión sus estudiantes planifican de forma independiente una base de datos ramificada que identificará diferentes tipos de dinosaurios. Sus estudiantes organizan las preguntas y los objetos en una estructura de árbol, antes de probar la estructura. En esta sesión se invita a sus estudiantes a realizar una"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 40% de avance de la sesión ¿Cuándo desayunas? ¿Cómo llegas a la escuela cada mañana? ¿Está lloviendo? ¿Cuál es tu comida favorita? ¿Es un loro un pájaro? ¿Las paredes del aula son rosadas? ¿Qué hay de diferente en cada respuesta? ¿Cuál es tu comida favorita? ¿Está lloviendo? Déles tiempo para debatir la pregunta. Explique a sus estudiantes que algunas preguntas requieren diferentes tipos de respuestas. Ahora, escriba la siguiente pregunta en el tablero: Luego de permitir algunas respuestas, explique que algunas preguntas necesitan respuestas más largas. Esto significa que se puede dar una opinión o añadir más detalles a la respuesta. Otras preguntas son objetivas y solo necesitan una respuesta de sí o no, como la siguiente pregunta: Luego, pregunte: Sesión 1Grado 3º Guía 3 Docentes Finalmente, explique a sus estudiantes que durante esta clase aprenderán a utilizar preguntas de sí/no para encontrar un objeto en un grupo, así como sugerir formas de separar objetos en dos grupos, escribir sus propias preguntas de sí/no para separar objetos en dos grupos y crear una pregunta de sí/no relacionada con un atributo. Vuelva a las preguntas iniciales y pida a sus estudiantes que clasifiquen cuáles se pueden responder con sí o con no. Solicite a sus estudiantes que den algunos ejemplos de preguntas que se respondan con sí o no. En caso de que formulen preguntas compuestas como ¿hoy es lunes o martes? o ¿está lloviendo o está nublado?, debe explicarles que responder “sí” no nos da mucha información. Pídales que reformulen sus preguntas dividiéndolas en dos: ¿es lunes?, ¿es martes?, ¿está lloviendo?, ¿está nublado? Muestre a sus estudiantes una colección de objetos como la de Anexo 1.1. Explíqueles que usted eligió un objeto secreto (por ejemplo, la libreta) y que la clase debe adivinar cuál es el objeto secreto. Sus estudiantes deben pensar en preguntas con respuestas claras de sí o no para preguntarle. Dígales que usted no va a dar pistas ni a responder preguntas abiertas. Manos Esta sección corresponde al 80% de avance de la sesióna la obra Anexo Anexo 1.1 Sesión 1Grado 3º Guía 3 Docentes Repita el ejercicio eligiendo otro objeto, para asegurarse de que comprenden la actividad. La siguiente parte de la actividad debe completarse con objetos físicos del aula. El Anexo 1.1 puede utilizarse como alternativa. Actividad 1: Muestre los objetos que están en el Anexo 1.1. Divida a sus estudiantes en grupos. Por turnos, sus estudiantes eligen un objeto y el resto de sus estudiantes puede hacer preguntas de sí/no para encontrar el objeto. A continuación, sus estudiantes cambian de papel y repiten la actividad. Actividad 2: Agrupe los tres elementos de la Figura 1 y enciérrelos en un cuadrado para demostrar que hacen parte de un solo conjunto. ¿Es afilado? ¿Está hecho de (tipo de material)? ¿Es liso? Si es necesario, proporcione una pregunta de ejemplo: “¿Es de color rojo?” Como la respuesta es sí, “elimine” todos los objetos que no sean de color rojo (si cuenta con estudiantes con discapacidad visual, utilice características identificables al tacto). Para “eliminar” los objetos, puede arrastrarlos hacia otro lado de la mesa. Pida a sus estudiantes que sigan debatiendo qué preguntas podrían hacer para encontrar el objeto. Tome las preguntas sugeridas por sus estudiantes y separe los objetos que no correspondan. Por ejemplo, “¿Está afilado?”, “No”: separe las tijeras y el lápiz de color rojo. Si un alumno plantea una pregunta que no tiene respuesta afirmativa o negativa, dé una respuesta ambigua y explique que no se pueden separar cosas si la pregunta no es afirmativa o negativa. Las posibles preguntas pueden ser: Sesión 1Grado 3º Guía 3 Docentes Explique a sus estudiantes que han estado utilizando atributos para agrupar los objetos. Muestre los atributos (‘color’ y ‘material’) para ilustrar su explicación. Procedan a agrupar los objetos según esos atributos. Entregue una copia del Anexo 1.2 y pida a sus estudiantes que, en parejas, completen la tabla. Puede ayudarles haciendo preguntas como: “Tiene metal” y “No tiene metal” “Está hecho de madera” y “no está hecho de madera”. “Se puede utilizar para cortar papel” y “no se puede utilizar para cortar papel”. Anexo Anexo 1.2 Figura 1. Objetos para escribir Figura 2. Materiales escolares Solicite a sus estudiantes que formen parejas, piensen y compartan: ¿Cómo consideran que se han agrupado estos objetos? (los grupos son ‘no escribe’ y ‘escribe’) Usted puede aceptar otras sugerencias similares como ‘no dibuja’ y ‘dibuja’ o ‘no hace líneas’ y ‘hace líneas’). Acepte las sugerencias y escriba los nombres de los grupos en el tablero. A continuación, muestre los elementos que estaban en los grupos. Pregunte de qué otra manera se pueden agrupar. Anime a sus estudiantes a pensar en distintas formas de agrupar los objetos y a no utilizar únicamente el color. Arrastre los objetos a los espacios previstos. Las posibles respuestas pueden ser: Sesión 1Grado 3º Guía 3 Docentes Atributos: características o propiedades que describen un objeto o elemento, como su tamaño, color o posición, y que determinan su comportamiento o apariencia en un programa. Glosario Cierre la sesión pidiendo a sus estudiantes que compartan algunas de las preguntas que escribieron en la última actividad. Pregunte a sus estudiantes: Escuche algunas ideas. Pida a sus estudiantes que observen a su alrededor y encuentren elementos u objetos que estén agrupados (por ejemplo, libros, material de clase, sus propios cuadernos) y pídales que propongan una pregunta para esa clasificación. Finalice diciendo que hay muchas formas de agrupar, y que se usan todos los días. Por ejemplo, cada salón es un grupo y todos sus estudiantes tienen características en común. Pregunte por otros tipos de grupos y objetos que se agrupan. Ayúdeles a pensar en contextos diferentes a la escuela, como el mercado o sus juguetes.",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 40% de avance de la sesión ¿Cuándo desayunas? ¿Cómo llegas a la escuela cada mañana? ¿Está lloviendo? ¿Cuál es tu comida favorita? ¿Es un loro un pájaro? ¿Las paredes del aula son rosadas? ¿Qué hay de diferente en cada respuesta? ¿Cuál es tu comida favorita? ¿Está lloviendo? Déles tiempo para debatir la pregunta. Explique a los estudiantes que algunas preguntas requieren diferentes tipos de respuestas. Ahora, escriba la siguiente pregunta en el tablero: Luego de permitir algunas respuestas, explique que algunas preguntas necesitan respuestas más largas. Esto significa que se puede dar una opinión o añadir más detalles a la respuesta. Otras preguntas son objetivas y solo necesitan una respuesta de sí o no, como la siguiente pregunta: Luego, pregunte: Sesión 1Grado 3º Guía 3 Docentes Finalmente, explique a los estudiantes que durante esta clase aprenderán a utilizar preguntas de sí/no para encontrar un objeto en un grupo, así como sugerir formas de separar objetos en dos grupos, escribir sus propias preguntas de sí/no para separar objetos en dos grupos y crear una pregunta de sí/no relacionada con un atributo. Vuelva a las preguntas iniciales y pida a los estudiantes que clasifiquen cuáles se pueden responder con sí o con no. Solicite a los estudiantes que den algunos ejemplos de preguntas que se respondan con sí o no. En caso de que formulen preguntas compuestas como ¿hoy es lunes o martes? o ¿está lloviendo o está nublado?, debe explicarles que responder “sí” no nos da mucha información. Pídales que reformulen sus preguntas dividiéndolas en dos: ¿es lunes?, ¿es martes?, ¿está lloviendo?, ¿está nublado? Muestre a los estudiantes una colección de objetos como la de Anexo 1.1. Explíqueles que usted eligió un objeto secreto (por ejemplo, la libreta) y que la clase debe adivinar cuál es el objeto secreto. los estudiantes deben pensar en preguntas con respuestas claras de sí o no para preguntarle. Dígales que usted no va a dar pistas ni a responder preguntas abiertas. Manos Esta sección corresponde al 80% de avance de la sesióna la obra Anexo Anexo 1.1 Sesión 1Grado 3º Guía 3 Docentes Repita el ejercicio eligiendo otro objeto, para asegurarse de que comprenden la actividad. La siguiente parte de la actividad debe completarse con objetos físicos del aula. El Anexo 1.1 puede utilizarse como alternativa. Actividad 1: Muestre los objetos que están en el Anexo 1.1. Divida a los estudiantes en grupos. Por turnos, los estudiantes eligen un objeto y el resto de los estudiantes puede hacer preguntas de sí/no para encontrar el objeto. A continuación, los estudiantes cambian de papel y repiten la actividad. Actividad 2: Agrupe los tres elementos de la Figura 1 y enciérrelos en un cuadrado para demostrar que hacen parte de un solo conjunto. ¿Es afilado? ¿Está hecho de (tipo de material)? ¿Es liso? Si es necesario, proporcione una pregunta de ejemplo: “¿Es de color rojo?” Como la respuesta es sí, “elimine” todos los objetos que no sean de color rojo (si cuenta con estudiantes con discapacidad visual, utilice características identificables al tacto). Para “eliminar” los objetos, puede arrastrarlos hacia otro lado de la mesa. Pida a los estudiantes que sigan debatiendo qué preguntas podrían hacer para encontrar el objeto. Tome las preguntas sugeridas por los estudiantes y separe los objetos que no correspondan. Por ejemplo, “¿Está afilado?”, “No”: separe las tijeras y el lápiz de color rojo. Si un alumno plantea una pregunta que no tiene respuesta afirmativa o negativa, dé una respuesta ambigua y explique que no se pueden separar cosas si la pregunta no es afirmativa o negativa. Las posibles preguntas pueden ser: Sesión 1Grado 3º Guía 3 Docentes Explique a los estudiantes que han estado utilizando atributos para agrupar los objetos. Muestre los atributos (‘color’ y ‘material’) para ilustrar su explicación. Procedan a agrupar los objetos según esos atributos. Entregue una copia del Anexo 1.2 y pida a los estudiantes que, en parejas, completen la tabla. Puede ayudarles haciendo preguntas como: “Tiene metal” y “No tiene metal” “Está hecho de madera” y “no está hecho de madera”. “Se puede utilizar para cortar papel” y “no se puede utilizar para cortar papel”. Anexo Anexo 1.2 Figura 1. Objetos para escribir Figura 2. Materiales escolares Solicite a los estudiantes que formen parejas, piensen y compartan: ¿Cómo consideran que se han agrupado estos objetos? (los grupos son ‘no escribe’ y ‘escribe’) Usted puede aceptar otras sugerencias similares como ‘no dibuja’ y ‘dibuja’ o ‘no hace líneas’ y ‘hace líneas’). Acepte las sugerencias y escriba los nombres de los grupos en el tablero. A continuación, muestre los elementos que estaban en los grupos. Pregunte de qué otra manera se pueden agrupar. Anime a los estudiantes a pensar en distintas formas de agrupar los objetos y a no utilizar únicamente el color. Arrastre los objetos a los espacios previstos. Las posibles respuestas pueden ser: Sesión 1Grado 3º Guía 3 Docentes Atributos: características o propiedades que describen un objeto o elemento, como su tamaño, color o posición, y que determinan su comportamiento o apariencia en un programa. Glosario Cierre la sesión pidiendo a los estudiantes que compartan algunas de las preguntas que escribieron en la última actividad. Pregunte a los estudiantes: Escuche algunas ideas. Pida a los estudiantes que observen a su alrededor y encuentren elementos u objetos que estén agrupados (por ejemplo, libros, material de clase, sus propios cuadernos) y pídales que propongan una pregunta para esa clasificación. Finalice diciendo que hay muchas formas de agrupar, y que se usan todos los días. Por ejemplo, cada salón es un grupo y todos los estudiantes tienen características en común. Pregunte por otros tipos de grupos y objetos que se agrupan. Ayúdeles a pensar en contextos diferentes a la escuela, como el mercado o sus juguetes.",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía En esta guía de 6 sesiones, sus estudiantes describen objetos utilizando sus características. Sus estudiantes aprenden a hacer preguntas de sí y no para clasificar objetos, y crean sus bases de datos de ramificación. Con las actividades de esta guía se espera que sus estudiantes puedan: Resumen de la guía Sus estudiantes aprenden a utilizar preguntas de sí/no para encontrar un objeto en un grupo, validando si cumplen o no con una condición. También aprenden a sugerir formas de separar objetos en dos grupos, a escribir sus propias preguntas de sí/no para separar objetos en dos grupos y a crear una pregunta de sí/no relacionada con un atributo.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía En esta guía de 6 sesiones, los estudiantes describen objetos utilizando sus características. los estudiantes aprenden a hacer preguntas de sí y no para clasificar objetos, y crean sus bases de datos de ramificación. Con las actividades de esta guía se espera que los estudiantes puedan: Resumen de la guía los estudiantes aprenden a utilizar preguntas de sí/no para encontrar un objeto en un grupo, validando si cumplen o no con una condición. También aprenden a sugerir formas de separar objetos en dos grupos, a escribir sus propias preguntas de sí/no para separar objetos en dos grupos y a crear una pregunta de sí/no relacionada con un atributo.",
+  "nota": "",
+  "evaluacion": "Se proponen cuatro herramientas para apoyarle en la evaluación de sus estudiantes: Al comienzo de este documento se mencionan los aprendizajes que enmarcan el trabajo en esta guía, bajo el título de “Aprendizajes de la guía”. Cada sesión comienza con la indicación de los aprendizajes esperados. Estos aprendizajes se encuentran en la sección “Aprendizajes esperados”.",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [
+    "Invite a sus estudiantes a observar la Figura 1. Pida a sus estudiantes utilizar la base de datos de ramificación, individualmente o en parejas, para identificar una oruga, una mariquita y un caracol. Puede ayudarlos a encontrar la ruta para"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Estos aprendizajes se encuentran en la sección “Aprendizajes esperados”."
+      ],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "pagina_pdf": null,
+      "resumen": "Sus estudiantes continúan desarrollando su comprensión para ordenar objetos/imágenes en una estructura de base de datos ramificada o árbol. Aprenden a usar una herramienta de base de datos en línea para organizar objetos en una base de datos ramificada y crean sus propias preguntas con respuestas de sí o no. En esta sesión sus estudiantes utilizan el término “atributo” para describir objetos. En esta sesión sus estudiantes planifican de forma independiente una base de datos ramificada que identificará diferentes tipos de dinosaurios. Sus estudiantes organizan las preguntas y los objetos en una estructura de árbol, antes de probar la estructura. En esta sesión se invita a sus estudiantes a realizar una",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 40% de avance de la sesión ¿Cuándo desayunas? ¿Cómo llegas a la escuela cada mañana? ¿Está lloviendo? ¿Cuál es tu comida favorita? ¿Es un loro un pájaro? ¿Las paredes del aula son rosadas? ¿Qué hay de diferente en cada respuesta? ¿Cuál es tu comida favorita? ¿Está lloviendo? Déles tiempo para debatir la pregunta. Explique a sus estudiantes que algunas preguntas requieren diferentes tipos de respuestas. Ahora, escriba l",
+        "desarrollo": "¿Qué creen que necesitan antes de poder comenzar a crear una base de datos ramificada? ¿Tiene patas? Anexo Anexo 3.1 Anexo 3.2 Anexo 3.3 Sesión 3Grado 3º Guía 3 Docentes ¿Las preguntas se centran en los atributos correctos? ¿Se han organizado los objetos en los grupos correctos? ¿En qué podría mejorar la base de datos? ¿Qué tendrían que cambiar?",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión ¿Qué pregunta podría utilizarse para el atributo ‘material’? ¿Qué otras preguntas serían importantes? ¿Qué preguntas podrían hacer para formar dos grupos de tamaño similar? Permita que sus estudiantes completen la tabla durante unos minutos. Sesión 1Grado 3º Guía 3 Docentes Seleccionar un atri"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en:"
+        ],
+        "material_por_grupo": [],
+        "material_por_estudiante": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Antes de dar a conocer los aprendizajes esperados de esta sesión, escriba en el tablero las siguientes preguntas: Organice a sus estudiantes en parejas y pídales que, por turnos, se hagan las preguntas y las respondan",
+          "Anímelos a pensar detenidamente en las respuestas de cada pregunta y anote las respuestas de sus estudiantes."
+        ]
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 3.1",
+        "Anexo 3.2",
+        "Anexo 3.3",
+        "Anexo 4.1",
+        "Anexo 4.2"
+      ]
+    }
+  ]
+}

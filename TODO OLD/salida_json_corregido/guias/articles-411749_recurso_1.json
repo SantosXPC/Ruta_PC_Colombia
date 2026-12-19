@@ -1,0 +1,60 @@
+{
+  "guia_id": "2.1",
+  "archivo_pdf": "articles-411749_recurso_1.pdf",
+  "isbn": "978-628-7934-23-8",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 2°",
+  "grado_numerico": 2,
+  "guia": "Guía 1",
+  "guia_numerico": 1,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Vamos a bailar",
+  "identificacion_de-los_aprendizajes": [
+    "APAD"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Descomponer una actividad en pasos",
+      "nivel": null,
+      "subtema_canonico": "instrucciones_secuencias"
+    },
+    {
+      "tema": "Identificar pasos que se repiten",
+      "nivel": null,
+      "subtema_canonico": "bucles"
+    },
+    {
+      "tema": "Encontrar errores en una secuencia de pasos",
+      "nivel": null,
+      "subtema_canonico": "depuracion"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "1.5",
+        "grado": "Grado 1°",
+        "titulo": "Tecnología digital a mi alrededor"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "2.2",
+        "grado": "Grado 2°",
+        "titulo": "Las misiones: nuevos lenguajes"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

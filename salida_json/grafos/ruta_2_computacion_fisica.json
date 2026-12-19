@@ -1,0 +1,271 @@
+{
+  "id": "ruta_2_computacion_fisica",
+  "titulo": "Ruta 2 — Computación física y robótica",
+  "imagen": "ruta_2_computacion_fisica.png",
+  "total_guias": 16,
+  "nodos": [
+    {
+      "id": "1.3",
+      "grado": "Grado 1°",
+      "nivel": "Primaria",
+      "titulo": "Una abeja en búsqueda de una flor",
+      "etiqueta_grafo": "Programación robot Bee-bot",
+      "lineas_etiqueta": [
+        "Programación",
+        "robot Bee-bot"
+      ]
+    },
+    {
+      "id": "4.2",
+      "grado": "Grado 4°",
+      "nivel": "Primaria",
+      "titulo": "¡Qué ruido!",
+      "etiqueta_grafo": "I/O (N0), sensores (N0) y registro de datos (N0)",
+      "lineas_etiqueta": [
+        "I/O (N0),",
+        "sensores (N0) y",
+        "registro de datos (N0)"
+      ]
+    },
+    {
+      "id": "5.1",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Luces, códigos y mensajes visuales: introducción a MakeCode",
+      "etiqueta_grafo": "Computación física: MakeCode - micro:bit (N0)",
+      "lineas_etiqueta": [
+        "Computación física:",
+        "MakeCode - micro:bit (N0)"
+      ]
+    },
+    {
+      "id": "5.2",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Salvando a las tortugas: bucles",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales y conexión (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales y conexión (N0)"
+      ]
+    },
+    {
+      "id": "5.3",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Saliendo de un laberinto con ayuda de un algoritmo: condicionales",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales (N1)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales (N1)"
+      ]
+    },
+    {
+      "id": "6.1",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Certezas en la incertidumbre",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales (N1), variables aleatorias (N0) y bucles (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales (N1),",
+        "variables aleatorias (N0) y bucles (N0)"
+      ]
+    },
+    {
+      "id": "6.3",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Invernaderos",
+      "etiqueta_grafo": "MakeCode - micro:bit: variables (N0), sensores (N0), operaciones (N0) y pines (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit:",
+        "variables (N0), sensores (N0),",
+        "operaciones (N0) y pines (N0)"
+      ]
+    },
+    {
+      "id": "7.2",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Arreglos que ayudan",
+      "etiqueta_grafo": "micro:bit: I/O (N1), sensores (N1), arreglos (N0), variables/operaciones (N2), y depuración (N0)",
+      "lineas_etiqueta": [
+        "micro:bit: I/O (N1), sensores (N1),",
+        "arreglos (N0), variables/operaciones (N2),",
+        "y depuración (N0)"
+      ]
+    },
+    {
+      "id": "7.3",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Simulaciones azarosas",
+      "etiqueta_grafo": "MakeCode (N1): bucles (N1), variables aleatorias (N1), funciones (N1) y radio (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1):",
+        "bucles (N1), variables aleatorias (N1), funciones (N1)",
+        "y radio (N0)"
+      ]
+    },
+    {
+      "id": "8.1",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Helicóptero marciano: arreglos y funciones",
+      "etiqueta_grafo": "MakeCode (N1): funciones (N1), arreglos (N1), condicionales (N1) y estadística básica (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1): funciones (N1),",
+        "arreglos (N1), condicionales (N1) y",
+        "estadística básica (N0)"
+      ]
+    },
+    {
+      "id": "8.2",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Llegar más rápido: arreglos y grafos",
+      "etiqueta_grafo": "Binario (N0), arreglos (N1), variables (N1), funciones (N1) y estadística básica (N0)",
+      "lineas_etiqueta": [
+        "Binario (N0), arreglos (N1),",
+        "variables (N1), funciones (N1) y",
+        "estadística básica (N0)"
+      ]
+    },
+    {
+      "id": "8.3",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Interactuando con el medio: pines y sensores",
+      "etiqueta_grafo": "MakeCode (N1) - micro:bit: I/O análogo y digital (N2), arreglos (N1) y condicionales (N1)",
+      "lineas_etiqueta": [
+        "MakeCode (N1) - micro:bit: I/O análogo y digital (N2),",
+        "arreglos (N1) y",
+        "condicionales (N1)"
+      ]
+    },
+    {
+      "id": "9.1",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Programación en la naturaleza",
+      "etiqueta_grafo": "MakeCode (N2): radio (N1), condicionales, lógica (N1) computación física (N1) y funciones (N1)",
+      "lineas_etiqueta": [
+        "MakeCode (N2): radio (N1),",
+        "condicionales, lógica (N1)",
+        "computación física (N1) y funciones (N1)"
+      ]
+    },
+    {
+      "id": "10.4",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Recolecta de datos",
+      "etiqueta_grafo": "Prácticas de datos: Phyphox (N0)",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Phyphox (N0)"
+      ]
+    },
+    {
+      "id": "11.3",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Parqueaderos",
+      "etiqueta_grafo": "Python (N1): Tinkercad (N0)",
+      "lineas_etiqueta": [
+        "Python (N1):",
+        "Tinkercad (N0)"
+      ]
+    },
+    {
+      "id": "11.4",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Pasar rápido",
+      "etiqueta_grafo": "MakeCode (N2): pines (N2), sensores y actuadores (N2) y realimentación (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N2):",
+        "pines (N2), sensores y actuadores (N2)",
+        "y realimentación (N0)"
+      ]
+    }
+  ],
+  "aristas": [
+    {
+      "from": "1.3",
+      "to": "4.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "4.2",
+      "to": "5.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.1",
+      "to": "5.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.2",
+      "to": "5.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.3",
+      "to": "6.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.1",
+      "to": "6.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.3",
+      "to": "7.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.2",
+      "to": "7.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.3",
+      "to": "8.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.1",
+      "to": "8.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.2",
+      "to": "8.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.3",
+      "to": "9.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.1",
+      "to": "10.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.4",
+      "to": "11.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "11.3",
+      "to": "11.4",
+      "relacion": "Progresión temática"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "codigo": "10.0",
+  "titulo": "Guía introductoria a la colección de grado 10°",
+  "saberes_previos_requeridos": [
+    "Verificar que los estudiantes cuenten con los saberes previos necesarios para abordar los nuevos aprendizajes de cada guía temática.",
+    "Comprobar mediante evaluación diagnóstica el nivel en conceptos fundamentales de matemáticas, tecnología y lenguajes de programación requeridos en las guías siguientes."
+  ],
+  "resumen_de_la_guia": "Esta guía inicial o guía cero orienta a los docentes en el uso pedagógico de la colección de pensamiento computacional para el grado 10°. Proporciona directrices sobre adecuaciones curriculares, mediación docente, gestión de aula, evaluación formativa, estrategias de diferenciación (RTI) y fomento de la equidad de género e inclusión. Además, presenta una vista general de las guías del grado y sus respectivos anexos.",
+  "aprendizajes": [
+    "Aplicar la descomposición, abstracción y pensamiento algorítmico para resolver retos y tareas.",
+    "Diferenciar entre declarar, inicializar y asignar variables.",
+    "Automatizar tareas simples relacionadas a otras áreas de conocimiento.",
+    "Crear casos de prueba para validar la ejecución de sus programas.",
+    "Interpretar los mensajes de error y usarlos para identificar y corregir errores en programas.",
+    "Declarar y asignar variables de diferentes tipos y usarlas de manera apropiada.",
+    "Implementar buenas prácticas de visualización para presentar resultados.",
+    "Recoger, procesar e interpretar datos para aplicarlos en contextos de la vida real.",
+    "Generar predicciones sobre el comportamiento de fenómenos y comprobarlas mediante simulaciones.",
+    "Recolectar datos del entorno utilizando sensores de dispositivos móviles.",
+    "Reflexionar sobre temas de interés global y analizar estereotipos en relación con las profesiones."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "0",
+      "modalidad": "Desconectada y Conectada",
+      "enfoque": "Introductorio y metodológico para docentes",
+      "desarrollo": "Presentación de la estructura de las guías, orientaciones pedagógicas generales, estrategias de enseñanza explícita, metodologías de trabajo en equipo y pautas de inclusión y equidad de género."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council Colombia y Asociación Colombiana de Facultades de Ingeniería (ACOFI).",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "ISBN: 978-628-7935-20-4",
+    "Incluye Anexos A (matriz de evaluación), B (aprendizajes del grado), C (progresión entre grados), D (tecnologías computacionales) y E (respuestas a cuestionarios evaluativos)."
+  ]
+}

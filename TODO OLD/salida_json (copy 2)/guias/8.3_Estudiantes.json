@@ -1,0 +1,74 @@
+{
+  "codigo_progresion": "8.3",
+  "archivo_pdf": "articles-411794_recurso_1.pdf",
+  "isbn": "978-628-7935-04-4",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 8°",
+  "guia": "Guía 3",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Interactuando con el medio",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "8.3",
+    "ejes_tematicos": [
+      "Computación física"
+    ],
+    "tema_en_poster": "8.3 Interactuando con el medio",
+    "descripcion_breve_poster": "N1 MakeCode; N2 micro:bit; Entradas/salidas, pines, análogo, digital.; N1 Arreglos; N1 Condicionales.",
+    "items_literales_poster": [
+      "N1 MakeCode",
+      "N2 micro:bit",
+      "Entradas/salidas, pines, análogo, digital.",
+      "N1 Arreglos",
+      "N1 Condicionales"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a identificar las entradas y las salidas en el marco de la computación física y a utilizar diferentes tipos de variables y arreglos, con el fin de recolectar información e interactuar con el entorno",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Definir problemas en términos de sus requisitos y limitaciones, identificar características similares a problemas resueltos previamente, y planear un paso a paso para darle solución. Controlar la ejecución de un programa o algoritmo usando condicionales, variables numéricas y booleanas, y operadores de comparación (mayor, menor, igual). Lógica, programación y depuración Computación física Prácticas de datos En esta sesión se repasan los conceptos de entradas y salidas, así como sensores y actuadores en un sistema digital. En esta sesión se plantea una aproximación a las nociones de señales análogas y digitales y el proceso utilizado para pasar de la una a la otra. En esta sesión se hace uso de los sensores internos y de los pines para conexiones externas en la micro:bit, así como el tratamiento de información recibida usando una actividad desconectada.",
+  "secuencia_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a identificar las entradas y las salidas en el marco de la computación física y a utilizar diferentes tipos de variables y arreglos, con el fin de recolectar información e interactuar con el entorno",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "¿Qué sentidos utilizamos las personas para recoger información del entorno? Sesión 1 Estudiantes Una entrada es el medio por el cual un dispositivo digital, como un celular o un computador, recibe información del exterior. Al igual que los seres humanos, que tenemos 5 sentidos que son nuestras “entradas” de información, los dispositivos pueden tener diferentes entradas para recibir diferentes tipos de información. La micro:bit, al igual que cualquier otro procesador, forman parte de sistemas digitales, puede conectarse con su entorno para interactuar con él y tomar mediciones de diferentes variables físicas, convirtiéndolas en datos que puede procesar con la intención de registrarlos o de ejecutar acciones controladas de acuerdo con las magnitudes de las señales que capte. Estas señales se pueden categorizar en señales de entrada y señales de salida. Cada vez más artefactos utilizan tecnologías digitales para funcionar. En la guía anterior conociste un helicóptero-robot. Los robots rara vez se parecen a seres humanos como los que usualmente se presentan en las películas. Son dispositivos con tecnologías digitales de gran complejidad. Este campo se denomina computación física. • Las señales de entrada como medidas de temperatura, presión, humedad, distancia, sonido, iluminación, color, ubicación en el planeta, dirección, aceleración y el estado de un botón, son capturadas por los sensores internos, así como por externos que se pueden conectar a la micro:bit. • Las señales de salida sirven para controlar una pantalla, luces, motores, parlantes, y otros dispositivos llamados periféricos. Señales de entrada Sensores Procesamiento de las señales en datos Procesamiento de las señales en datos Procesamiento de los datos en programación Procesamiento de los datos en programación Señales de salida Control de actuadores Sesión 1 Estudiantes Figura 1. Dron para fumigación agrícola Examina la Figura 1. Lo que ves en la imagen es un dron, un vehículo aéreo no tripulado, una especie de helicóptero que cuenta con varias hélices. Existen drones que se manejan a control remoto, que igualmente funcionan con un pequeño computador instalado internamente. El dron de la imagen, por ejemplo, se utiliza en agricultura de precisión, aplica productos a un cultivo de forma que sea una cantidad apropiada a las necesidades y no se produzca sobredosificación, uno de los problemas de la agricultura tradicional. Piensa en este artefacto llamado dron y trata de responder a estas preguntas: Observa nuevamente la Figura 1. Identificarás que en ese dron se deben manejar los motores: control de velocidad para subir y bajar, inclinación para avanzar, y también en el manejo de los aspersores que se encargan de rociar el producto que cargan. La computación física hace, en general, referencia a computadores que son capaces de interactuar con el contexto: toman mediciones con sus entradas, sus sensores, procesan la información y actúan sobre el mundo con sus salidas por medio de actuadores o accionamientos. En nuestro alrededor existen muchos ejemplos de computación física, aunque no los veamos. Los ascensores, los autos y los aviones son algunos ejemplos. ¿Qué debe medir del entorno para hacer bien su labor? ¿Qué acciones debe poder ejecutar? Sesión 1 Estudiantes",
+  "lo_que_debemos_saber_modificado": "¿Qué sentidos utilizamos las personas para recoger información del entorno? Sesión 1 Estudiantes Una entrada es el medio por el cual un dispositivo digital, como un celular o un computador, recibe información del exterior. Al igual que los seres humanos, que tenemos 5 sentidos que son nuestras “entradas” de información, los dispositivos pueden tener diferentes entradas para recibir diferentes tipos de información. La micro:bit, al igual que cualquier otro procesador, forman parte de sistemas digitales, puede conectarse con su entorno para interactuar con él y tomar mediciones de diferentes variables físicas, convirtiéndolas en datos que puede procesar con la intención de registrarlos o de ejecutar acciones controladas de acuerdo con las magnitudes de las señales que capte. Estas señales se pueden categorizar en señales de entrada y señales de salida. Cada vez más artefactos utilizan tecnologías digitales para funcionar. En la guía anterior conociste un helicóptero-robot. Los robots rara vez se parecen a seres humanos como los que usualmente se presentan en las películas. Son dispositivos con tecnologías digitales de gran complejidad. Este campo se denomina computación física. • Las señales de entrada como medidas de temperatura, presión, humedad, distancia, sonido, iluminación, color, ubicación en el planeta, dirección, aceleración y el estado de un botón, son capturadas por los sensores internos, así como por externos que se pueden conectar a la micro:bit. • Las señales de salida sirven para controlar una pantalla, luces, motores, parlantes, y otros dispositivos llamados periféricos. Señales de entrada Sensores Procesamiento de las señales en datos Procesamiento de las señales en datos Procesamiento de los datos en programación Procesamiento de los datos en programación Señales de salida Control de actuadores Sesión 1 Estudiantes Figura 1. Dron para fumigación agrícola Examina la Figura 1. Lo que ves en la imagen es un dron, un vehículo aéreo no tripulado, una especie de helicóptero que cuenta con varias hélices. Existen drones que se manejan a control remoto, que igualmente funcionan con un pequeño computador instalado internamente. El dron de la imagen, por ejemplo, se utiliza en agricultura de precisión, aplica productos a un cultivo de forma que sea una cantidad apropiada a las necesidades y no se produzca sobredosificación, uno de los problemas de la agricultura tradicional. Piensa en este artefacto llamado dron y trata de responder a estas preguntas: Observa nuevamente la Figura 1. Identificarás que en ese dron se deben manejar los motores: control de velocidad para subir y bajar, inclinación para avanzar, y también en el manejo de los aspersores que se encargan de rociar el producto que cargan. La computación física hace, en general, referencia a computadores que son capaces de interactuar con el contexto: toman mediciones con sus entradas, sus sensores, procesan la información y actúan sobre el mundo con sus salidas por medio de actuadores o accionamientos. En nuestro alrededor existen muchos ejemplos de computación física, aunque no los veamos. Los ascensores, los autos y los aviones son algunos ejemplos. ¿Qué debe medir del entorno para hacer bien su labor? ¿Qué acciones debe poder ejecutar? Sesión 1 Estudiantes",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a identificar las entradas y las salidas en el marco de la computación física y a utilizar diferentes tipos de variables y arreglos, con el fin de recolectar información e interactuar con el entorno. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Definir problemas en términos de sus requisitos y limitaciones, identificar características similares a problemas resueltos previamente, y planear un paso a paso para darle solución. Controlar la ejecución de un programa o algoritmo usando condicionales, variables numéricas y booleanas, y operadores de comparación (mayor, menor, igual). Lógica, programación y depuración Computación física Prácticas de datos En esta sesión se repasan los conceptos de entradas y salidas, así como sensores y actuadores en un sistema digital. En esta sesión se plantea una aproximación a las nociones de señales análogas y digitales y el proceso utilizado para pasar de la una a la otra. En esta sesión se hace uso de los sensores internos y de los pines para conexiones externas en la micro:bit, así como el tratamiento de información recibida usando una actividad desconectada. Resumen de las sesiones * Esta guía es una adaptación de la ficha “Invernaderos”, desarrollada en 2022 por ACOFI para el programa Coding for Kids, en el marco del convenio 8/002 de 2022 suscrito entre el MEN, el Ministerio TIC y el British Council, e igualmente una continuación de la guía 3 de grado 6°. Guía 3Grado 8º Identificación de los aprendizajes Sesión 2 Sesión 3",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a identificar las entradas y las salidas en el marco de la computación física y a utilizar diferentes tipos de variables y arreglos, con el fin de recolectar información e interactuar con el entorno. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Definir problemas en términos de sus requisitos y limitaciones, identificar características similares a problemas resueltos previamente, y planear un paso a paso para darle solución. Controlar la ejecución de un programa o algoritmo usando condicionales, variables numéricas y booleanas, y operadores de comparación (mayor, menor, igual). Lógica, programación y depuración Computación física Prácticas de datos En esta sesión se repasan los conceptos de entradas y salidas, así como sensores y actuadores en un sistema digital. En esta sesión se plantea una aproximación a las nociones de señales análogas y digitales y el proceso utilizado para pasar de la una a la otra. En esta sesión se hace uso de los sensores internos y de los pines para conexiones externas en la micro:bit, así como el tratamiento de información recibida usando una actividad desconectada. Resumen de las sesiones * Esta guía es una adaptación de la ficha “Invernaderos”, desarrollada en 2022 por ACOFI para el programa Coding for Kids, en el marco del convenio 8/002 de 2022 suscrito entre el MEN, el Ministerio TIC y el British Council, e igualmente una continuación de la guía 3 de grado 6°. Guía 3Grado 8º Identificación de los aprendizajes Sesión 2 Sesión 3",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": 10,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "¿Qué sentidos utilizamos las personas para recoger información del entorno? Sesión 1 Estudiantes Una entrada es el medio por el cual un dispositivo digital, como un celular o un computador, recibe información del exterior. Al igual que los seres humanos, que tenemos 5 sentidos que son nuestras “entradas” de información, los dispositivos pueden tener diferentes entradas para recibir diferentes tipos de información. La micro:bit, al igual que cualq",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

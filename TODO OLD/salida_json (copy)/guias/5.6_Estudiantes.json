@@ -1,0 +1,142 @@
+{
+  "codigo_progresion": "5.6",
+  "isbn": "",
+  "licencia": "",
+  "grado": "Grado 5°",
+  "guia": "Guía 6",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Evaluación y proyectos",
+  "identificacion_de_los_aprendizajes": [],
+  "progresion_aprendizajes": {
+    "codigo": "5.6",
+    "ejes_tematicos": [
+      "Computación física"
+    ],
+    "tema_en_poster": "5.6 Evaluación y proyectos",
+    "descripcion_breve_poster": "",
+    "items_literales_poster": [],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Computación física",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido",
+    "Se propone un instrumento de evaluación que permite medir la apropiación de los aprendizajes logrados con las guías de este grado",
+    "Además, se sugieren algunos proyectos con el fin de que, con la ayuda de tu docente, puedas seleccionar uno y desarrollarlo junto a un grupo de compañeras y compañeros o usarlos como inspiración para crear su propia idea de proyecto enmarcada en dar solución a una de las necesidades que hayan identificado en su entorno",
+    "Desarrollar un proyecto es una excelente forma de aplicar de forma tangible todo lo que se ha aprendido",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "",
+  "secuencia_de_la_guia": [
+    "Anexo 2.1",
+    "Guía 6Grado 5º"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "1 2 3 12 Sesión 2Grado 5º Guía 6 Estudiantes Prototipa y prueba: ahora es momento de hacer un prototipo, es decir, una versión inicial de la solución que estás proponiendo. Cuando la tengas lista, la pruebas y ves qué funciona y qué no. Si algo no está bien, ¡regresa al paso de prototipado y mejora tu idea! Finaliza la solución: cuando tengas una solución que funcione bien, la desarrollas por completo. Esto incluye construir la solución final y asegurarte de que funcione como lo esperabas. Si necesitamos ajustar algo, ¡siempre puedes volver un paso atrás y hacer mejoras! 5 4 Por ejemplo, imagina la situación de Rubén: Rubén es un apasionado por la naturaleza y disfruta cuidar las plantas que tiene en su balcón. Sin embargo, ha notado que en los días que hace mucho calor, sus plantas se resecan y hasta se les han quemado las hojas. Rubén quisiera implementar una alarma que le avise cuando sus plantas estén en riesgo y , para poder reubicarlas por un tiempo. Aunque no tiene mucho dinero, cree que, con sus conocimientos de programación y una micro:bit, podría lograrlo. 13 Sesión 2Grado 5º Guía 6 Estudiantes Observa el esquema en la Figura 1 y nota cómo los tres primeros pasos para solucionar el proyecto ya se ven reflejados ahí. Figura 1. Pasos para solucionar el proyecto 3. Idea Lista de posibles ideas Comprar un termómetro grande. Programar una alarma que recuerde revisar constantemente la temperatura. Programar una micro:bit para que suene cuando la temperatura sea alta. 2. Estructura ¿Cuáles son las especificaciones? La solución debe alertar al dueño. Debe medir la temperatura. ¿Cuáles son las restricciones? Debe ser una solución de bajo costo. Idea que voy a desarrollar en el prototipo Programar una micro:bit para que suene cuando la temperatura sea alta. 1. Empatiza Las plantas sufren cuando la temperatura está muy alta. ¿Cuál es el problema central? Su plan de proyecto podría verse así 14 Sesión 2Grado 5º Guía 6 Estudiantes",
+  "lo_que_debemos_saber_modificado": "1 2 3 12 Sesión 2Grado 5º Guía 6 Estudiantes Prototipa y prueba: ahora es momento de hacer un prototipo, es decir, una versión inicial de la solución que estás proponiendo. Cuando la tengas lista, la pruebas y ves qué funciona y qué no. Si algo no está bien, ¡regresa al paso de prototipado y mejora tu idea! Finaliza la solución: cuando tengas una solución que funcione bien, la desarrollas por completo. Esto incluye construir la solución final y asegurarte de que funcione como lo esperabas. Si necesitamos ajustar algo, ¡siempre puedes volver un paso atrás y hacer mejoras! 5 4 Por ejemplo, imagina la situación de Rubén: Rubén es un apasionado por la naturaleza y disfruta cuidar las plantas que tiene en su balcón. Sin embargo, ha notado que en los días que hace mucho calor, sus plantas se resecan y hasta se les han quemado las hojas. Rubén quisiera implementar una alarma que le avise cuando sus plantas estén en riesgo y , para poder reubicarlas por un tiempo. Aunque no tiene mucho dinero, cree que, con sus conocimientos de programación y una micro:bit, podría lograrlo. 13 Sesión 2Grado 5º Guía 6 Estudiantes Observa el esquema en la Figura 1 y nota cómo los tres primeros pasos para solucionar el proyecto ya se ven reflejados ahí. Figura 1. Pasos para solucionar el proyecto 3. Idea Lista de posibles ideas Comprar un termómetro grande. Programar una alarma que recuerde revisar constantemente la temperatura. Programar una micro:bit para que suene cuando la temperatura sea alta. 2. Estructura ¿Cuáles son las especificaciones? La solución debe alertar al dueño. Debe medir la temperatura. ¿Cuáles son las restricciones? Debe ser una solución de bajo costo. Idea que voy a desarrollar en el prototipo Programar una micro:bit para que suene cuando la temperatura sea alta. 1. Empatiza Las plantas sufren cuando la temperatura está muy alta. ¿Cuál es el problema central? Su plan de proyecto podría verse así 14 Sesión 2Grado 5º Guía 6 Estudiantes",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Grado 5º Guía 6 Estudiantes 7 Aprendizajes de la guía Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido. Se propone un instrumento de",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Grado 5º Guía 6 Estudiantes 7 Aprendizajes de la guía Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido. Se propone un instrumento de",
+  "nota": "cómo los tres primeros pasos para solucionar el proyecto ya se ven reflejados ahí. Figura 1. Pasos para solucionar el proyecto 3. Idea Lista de posibles ideas Comprar un termómetro grande. Programar una alarma que recuerde revisar constantemente la temperatura. Programar una micro:bit para que suene cuando la temperatura sea alta. 2. Estructura ¿Cuáles son las especificaciones? La solución debe alertar al dueño. Debe medir la temperatura. ¿Cuáles son las restricciones? Debe ser una solución de bajo costo. Idea que voy a desarrollar en el prototipo Programar una micro:bit para que suene cuando la temperatura sea alta. 1. Empatiza Las plantas sufren cuando la temperatura está muy alta. ¿Cuál es el problema central? Su plan de proyecto podría verse así 14",
+  "evaluacion": "y proyectos Grado 5º Guía 6 Estudiantes Apoya: Evaluación y proyectos Grado 5º Guía 6 Estudiantes Apoya: Yeimi Carina Murcia Yela Ministra TIC Giovanny Andrés López Cabezas Viceministro de Transformación Digital Gloria Patricia Perdomo Rangel Viceministra de Conectividad William Alexander Sánchez Martínez Director (e) de Apropiación de TIC Lorena Paola Fortich Tulena Jefe de la Oficina Asesora de Prensa Equipo Comunicaciones DATIC Manuel Alejandro Guerrero Aponte Carlos Andrés Méndez Silva Equipo Técnico Cristhiam Fernando Jácome Jiménez Miller Jimmy Alarcón Ricardo Cañón Moreno BRITISH COUNCIL COLOMBIA Felipe Villar Stein Director de país Laura Barragán Montaña Directora de programas de Educación, Inglés y Artes Marianella Ortiz Montes Jefe de Colegios Óscar Daniel Barrios Díaz Jefe de Implementación Colombia Programa Equipo operativo Juanita Camila Ruiz Díaz Jesica Lubrano Lavadera Dayra Maritza Paz Calderón Saúl Fabián Torres César Augusto Herrera Lozano Myriam Nathalia Salinas Tarazona Paula Álvarez Peña Elizabeth Marín Giraldo Equipo técnico Ana Lorena Molina Castro Alejandro Espinal Duque Vanesa Abad Rendón Raisa Marcela Ortiz Cardona Juan Camilo Londoño Estrada Edición y revisión técnica de versiones finales Alejandro Espinal Duque Ana Lorena Molina Castro Heidy Esperanza Gordillo Bogota Juan Camilo Londoño Estrada Apoyo en la edición y revisión académica y técnica (versión 1) Vanesa Abad Rendón Raisa Marcela Ortiz Cardona Consultora experta Heidy Esperanza Gordillo Bogota Edición Juanita Camila Ruiz Díaz Alexandra Ruiz Correa BRITISH COMPUTER SOCIETY (BCS) – Consultoría internacional Julia Adamson Directora General de Educación y Beneficio Público Niel McLean Jefe de Educación Claire Williams Coordinadora de Alianzas ASOCIACIÓN COLOMBIANA DE FACULTADES DE INGENIERÍA - ACOFI Edición general Mauricio Duque Escobar Coordinación pedagógica Margarita Gómez Sarmiento Mariana Arboleda Flórez Rafael Amador Rodríguez Coordinación de producción Harry Luque Camargo Asesoría estrategia equidad Paola González Valcárcel Asesoría primera infancia Juana Carrizosa Umaña Autoría Alex González Jurado Arlet Orozco Marbello Harry Luque Camargo Isabella Estrada Reyes Lucio Chávez Mariño Margarita Gómez Sarmiento Mariana Arboleda Flórez Mauricio Duque Escobar Paola González Valcárcel Rafael Amador Rodríguez Rocío Cardona Gómez Saray Piñerez Zambrano Yimzay Molina Ramo Esta obra se encuentra bajo una Licencia Creative Commons Atribución- No Comercial 4.0 Internacional. https://creativecommons.org/ licenses/by-nc/4.0/ Diseño, diagramación, ilustración, y revisión de estilo MINISTERIO DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES “La presente guía corresponde a una versión modificada del material originalmente diseñado por el equipo de autores de ACOFI, en tanto incorpora ajustes, actualizaciones y contribuciones posteriores realizadas por el equipo del British Council y el Ministerio de Tecnologías de la Información y las Comunicaciones, bajo la autorización correspondiente, para su publicación final”. ISBN: 978-628-7934-67-2 Estimadas y estimados educadores, estudiantes y comunidad educativa: Colombia es un país de talento y de oportunidades que no siempre han estado al alcance de todas y todos. Entre ellas, la tecnología, que en las zonas más apartadas aún se percibe como un privilegio lejano. Con la convicción de conectar territorios y cerrar brechas, emprendimos una transformación en el Ministerio TIC para acercarlo más a las regiones y a sus realidades. Creemos en una tecnología que llegue con propósito a la vida de las personas, que permita cerrar brechas, abrir caminos y acompañar el desarrollo de las comunidades en todo el país. Hoy, en ese camino, en el que ya hemos formado a cerca de un millón de colombianas y colombianos en habilidades digitales, presentamos las Guías de Pensamiento Computacional de Colombia Programa, una apuesta concreta para llevar estas oportunidades a las aulas del país. Este material es el resultado de un trabajo colectivo en el que más de 2.000 docentes de 420 sedes educativas aportaron su experiencia y conocimiento para su construcción. Además, contó con la asesoría de la British Computer Society (BCS), entidad del Reino Unido con más de 20 años de experiencia en la incorporación del pensamiento computacional en el currículo educativo, gracias al convenio de cooperación internacional suscrito con el British Council Colombia. Estas guías trazan una ruta pedagógica para que niñas, niños y jóvenes desarrollen nuevas formas de pensar, aprendan a resolver problemas y construyan soluciones. Son un recurso pensado para acompañar la labor de los y las docentes que enseñan pensamiento computacional. Su uso requiere la mirada y la adaptación de quienes enseñan, teniendo en cuenta el contexto y las particularidades de cada estudiante. Con ellas buscamos que las nuevas generaciones pasen de ser usuarias de la tecnología a protagonistas de su creación y transformación; que puedan comprenderla, dominarla y ponerla al servicio de sus propias vidas y de sus comunidades. Queremos que, sin importar el lugar donde se estudie, en una zona rural, en la Amazonía o en una ciudad, existan las mismas oportunidades para desarrollar talento digital. El gobierno del presidente Petro le cumplió a los colombianos y las colombianas y, por eso, buscamos que más niñas y jóvenes se reconozcan como creadoras, y que cada docente cuente con herramientas para transformar su aula. Porque cuando conectamos territorios, abrimos oportunidades para que Colombia avance con equidad, desarrollo y justicia social. Invitamos a estudiantes, docentes y comunidades a apropiarse de estas guías, a disfrutarlas y a llevarlas a su vida diaria. Porque cuando la educación digital llega a los territorios, no solo transforma el aprendizaje: transforma comunidades enteras y abre caminos para construir un mejor país. Carina Murcia Yela Ministra de Tecnologías de la Información y las Comunicaciones Gobierno de Colombia Prólogo Ministerio de Tecnologías de la Información y las Comunicaciones Por más de 87 años, el British Council ha tenido presencia en el país, buscando construir lazos de confianza y cooperación entre el Reino Unido y Colombia. Uno de los mejores ejemplos de lo que podemos lograr a través de estas alianzas es Colombia Programa. Esta iniciativa, que desde hace tres años y de la mano con el Ministerio de Tecnologías de la Información y las Comunicaciones nos ha permitido alcanzar un objetivo ambicioso: ofrecer espacios de formación y recursos de alta calidad para que docentes y estudiantes de los colegios públicos del país desarrollen sus habilidades digitales y el pensamiento computacional con un enfoque de género. Esta publicación marca un hito particularmente importante, pues con ella entregamos al país un material sin precedentes en América Latina y comparable con muy pocos a nivel mundial. Se trata de 79 guías pedagógicas que suman más de 4.000 páginas y contienen 30 sesiones por cada grado, desde transición hasta undécimo. Con estas, maestras y maestros podrán facilitar al menos una hora de clase semanal orientada al desarrollo del pensamiento computacional de sus estudiantes. Basta preguntarse qué otra área o asignatura en Colombia cuenta con un material semejante —en términos de amplitud, rigurosidad y acceso gratuito— para dimensionar la relevancia de este esfuerzo para el sector educativo y tecnológico del país. Al abrir estas páginas impresas o navegar su versión digital, encontrarán una gran variedad de actividades que proponen a niños, niñas y jóvenes nuevas formas de acercarse a los temas más relevantes del presente, como el uso de la inteligencia artificial desde un enfoque ético y seguro. También verán cómo esta y otras temáticas se articulan con diversas áreas del conocimiento, promoviendo el trabajo colaborativo entre docentes y estudiantes y convirtiendo el pensamiento computacional en un puente entre las matemáticas, las ciencias, el arte y el lenguaje. Encontrarán también en estas páginas orientaciones y sugerencias sobre cómo adaptar las actividades a diferentes contextos y necesidades. Por ejemplo, cómo desarrollar habilidades de pensamiento computacional en instituciones sin conectividad o incluso sin electricidad; cómo fomentar la equidad de género para que más niñas y jóvenes se interesen por la programación y las áreas STEM; o cómo ajustar ciertas actividades para que estudiantes en condición de discapacidad puedan participar plenamente. Lo que quizá no sea visible a primera vista es el arduo proceso que hizo posible llegar a este punto. Un equipo de 25 personas se dedicó durante más de un año a diseñar y revisar cada una de las 79 guías. Contamos, además, con la asesoría de la British Computer Society (BCS), a través de expertos que participaron y lideraron reformas curriculares en Inglaterra en el área de ciencias de la computación. Asimismo, realizamos 38 mesas de validación en cinco regiones del país, en las que 1.755 docentes revisaron y comentaron los primeros borradores. A esto se suman las innumerables horas que más de 2.100 docentes “pares expertos”, pertenecientes a los 420 Nodos de Desarrollo de Pensamiento Computacional en todo el país, dedicaron en 2025 a pilotear las guías en sus aulas, asegurando así su pertinencia para los contextos educativos reales. A cada uno de estos maestros y maestras, directivas docentes, mentores(as), tutores, expertos(as), académicos(as) y funcionarios(as) del British Council y de los Ministerios de las TIC y de Educación, así como a los y las estudiantes que nos acompañaron en este proceso, infinitas gracias por permitir que hoy Colombia cuente con esta herramienta tan poderosa. Desde el British Council, sabemos que estas guías de pensamiento computacional abrirán nuevas posibilidades para que, a través del trabajo y esfuerzo de docentes en el aula, los y las estudiantes accedan a nuevas formas de pensar, de interactuar con la tecnología y de desarrollar capacidades alineadas con las demandas del mercado laboral presente y futuro. De lograrlo, conseguiremos el sueño que ha guiado esta labor y la alianza de Colombia Programa: que cada niña, niño y joven en Colombia pueda construir el futuro digital y material que desee. Esperamos que las disfruten y que juntos podamos aprovechar al máximo su potencial. Felipe Villar Stein Director British Council Colombia British Council Prólogo El camino recorrido para llegar a estas guías Creación Validación y pilotaje Ajustes finales 1 2 8 de noviembre de 2023 El Ministerio TIC y el British Council firman el convenio 1247 que da inicio a Colombia Programa. Diciembre 2025 a abril 2026 Implementación de ajustes finales. Mayo a octubre 2024 1.755 docentes en 38 mesas de trabajo de las 5 regiones del país, validan la versión inicial de las guías y proponen ajustes para hacerlas más adaptables e inclusivas. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Agosto 2024 a mayo 2025 Diagramación e impresión de las guías para entrega a los nodos de pensamiento computacional. Marzo a septiembre 2025 2.100 docentes de los 420 nodos prueban las guías en sus aulas. Se recopilan sugerencias de ajustes a partir de este ejercicio. Octubre a noviembre 2025 Análisis de resultados y recomendaciones para ajustes de la versión final de las guías. Grado 5º Guía 6 Estudiantes 7 Aprendizajes de la guía Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido. Se propone un instrumento de evaluación que permite medir la apropiación de los aprendizajes logrados con las guías de este grado. Además, se sugieren algunos proyectos con el fin de que, con la ayuda de tu docente, puedas seleccionar uno y desarrollarlo junto a un grupo de compañeras y compañeros o usarlos como inspiración para crear su propia idea de proyecto enmarcada en dar solución a una de las necesidades que hayan identificado en su entorno. Desarrollar un proyecto es una excelente forma de aplicar de forma tangible todo lo que se ha aprendido. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Se plantea la aplicación de una prueba de papel y lápiz para verificar los conocimientos logrados. Se presentan los pasos de Pensamiento de Diseño para la creación de proyectos tecnológicos y se plantea el desarrollo de un proyecto desde su estructuración hasta la creación de un prototipo físico funcional. Si no dispones de micro:bits, se puede verificar la programación únicamente desde el simulador que tiene MakeCode.",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2-4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4-7",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Anexo 2.1",
+        "Guía 6Grado 5º"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "2Sesión Sesión 2Grado 5º Guía 6 Estudiantes La palabra ‘proyectos’ se usa de diferentes maneras en distintas situaciones",
+          "Para esta guía, piensa en un proyecto como una tarea que los humanos hacen para darle solución a un problema",
+          "Ten presente también que llegar a esta solución, o al menos parte de esta, requiere seguir una serie de pasos",
+          "En esta guía, te vas a enfocar en proyectos que tienen que ver con la tecnología puesta al servicio de la resolución de problemas",
+          "Existen muchos tipos de proyectos",
+          "Un proyecto tecnológico es cuando se usa la tecnología, como los computadores, para resolver problemas que se pueden enfrentar en la vida diaria",
+          "Una propuesta de pasos típicos en un proyecto tecnológico es la que se conoce como Pensamiento de Diseño (Design Thinking) y consta de los siguientes pasos: Empatiza: primero, identifica y describe cuál es el problema que quieres resolver",
+          "Puedes hacer un dibujo o un esquema para ayudarte a entenderlo mejor",
+          "Estructura: luego, piensa en cómo debería ser la solución. ¿Qué tienes que lograr, es decir, cuáles son las especificaciones? ¿Qué cosas necesitas considerar? ¿Qué restricciones se deben cumplir? Es como hacer un mapa para saber adónde vas",
+          "Usa la información para completar tu esquema",
+          "Idea: después, ¡deja volar tu imaginación! Piensa en diferentes maneras de resolver el problema",
+          "Investiga soluciones o partes de solución que se relacionen con el problema",
+          "No te preocupes si algunas ideas no son prácticas",
+          "Se trata solo de explorar posibilidades."
+        ],
+        "material_por_estudiante": [
+          "1Sesión Sesión 1Grado 5º Guía 6 Estudiantes En esta sesión vas a realizar una prueba de conocimientos básicos, de forma individual (Anexo 1.1), con el objetivo de medir el nivel de aprendizaje que has alcanzado con las guías que has trabajado",
+          "Ten en cuenta que: Después de que tú y las demás personas de la clase hayan completado esta prueba y se hayan recogido las hojas de respuestas, tu docente liderará la resolución de los ejercicios planteados y, así, podrás aclarar dudas y consolidar aprendizajes",
+          "Prueba de papel y lápiz 1 2 3 5 4 6 Debes completar la prueba en el tiempo que tu docente te indique",
+          "Debes responderla de forma individual",
+          "No puedes hacer uso de ningún dispositivo electrónico al resolverla",
+          "Necesitas contar con una hoja en blanco, lápiz y papel, para que puedas, por ejemplo, hacer diagramas de flujo que te ayuden a entender los diagramas de bloques",
+          "Debes elegir solo una opción de respuesta por pregunta",
+          "Es recomendable que respondas con lápiz para que puedas borrar y cambiar tus respuestas si así lo requieres en algún momento",
+          "Levanta la mano si tienes alguna duda sobre las preguntas, no para solicitar apoyo con las respuestas",
+          "Anexo Anexo 1.1 2 páginas 10 Identificar las especificaciones y las restricciones del problema",
+          "Estructurar una situación problema que se busca solucionar mediante un proyecto tecnológico",
+          "Aprendizajes esperados Anexo 2.1",
+          "Guía 6Grado 5º Con las actividades de esta sesión se espera que puedas avanzar en: Material para la sesión Material por grupo: 2Sesión Sesión 2Grado 5º Guía 6 Estudiantes La palabra ‘proyectos’ se usa de diferentes maneras en distintas situaciones",
+          "Para esta guía, piensa en un proyecto como una tarea que los humanos hacen para darle solución a un problema",
+          "Ten presente también que llegar a esta solución, o al menos parte de esta, requiere seguir una serie de pasos",
+          "En esta guía, te vas a enfocar en proyectos que tienen que ver con la tecnología puesta al servicio de la resolución de problemas",
+          "Existen muchos tipos de proyectos",
+          "Un proyecto tecnológico es cuando se usa la tecnología, como los computadores, para resolver problemas que se pueden enfrentar en la vida diaria",
+          "Una propuesta de pasos típicos en un proyecto tecnológico es la que se conoce como Pensamiento de Diseño (Design Thinking) y consta de los siguientes pasos: Empatiza: primero, identifica y describe cuál es el problema que quieres resolver",
+          "Puedes hacer un dibujo o un esquema para ayudarte a entenderlo mejor",
+          "Estructura: luego, piensa en cómo debería ser la solución. ¿Qué tienes que lograr, es decir, cuáles son las especificaciones? ¿Qué cosas necesitas considerar? ¿Qué restricciones se deben cumplir? Es como hacer un mapa para saber adónde vas",
+          "Usa la información para completar tu esquema",
+          "Idea: después, ¡deja volar tu imaginación! Piensa en diferentes maneras de resolver el problema",
+          "Investiga soluciones o partes de solución que se relacionen con el problema",
+          "No te preocupes si algunas ideas no son prácticas",
+          "Se trata solo de explorar posibilidades."
+        ]
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 2.1",
+        "Anexo 4.1",
+        "Anexo 4.2",
+        "Anexo 5.1",
+        "Anexo 5.2",
+        "Anexo 5.3"
+      ]
+    }
+  ]
+}

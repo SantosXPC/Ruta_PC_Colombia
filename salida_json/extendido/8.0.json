@@ -1,0 +1,30 @@
+{
+  "codigo": "8.0",
+  "titulo": "Guía introductoria a la colección de grado 8°",
+  "saberes_previos_requeridos": [
+    "Revisar el Anexo C para verificar los aprendizajes previos requeridos de los grados anteriores.",
+    "Comprender las particularidades, limitaciones y nivel de conocimiento de los estudiantes en cuanto a pensamiento computacional y uso de tecnologías digitales.",
+    "Realizar una evaluación diagnóstica inspirada en las evaluaciones de grados anteriores para determinar el punto de partida del grupo."
+  ],
+  "resumen_de_la_guia": "Esta guía inicial o guía cero proporciona orientaciones pedagógicas, metodológicas y de gestión de aula para los docentes que enseñan pensamiento computacional en el grado 8°. Incluye la descripción general de las seis guías de la colección del grado, recomendaciones para la inclusión, evaluación formativa, estrategias de diferenciación (como RTI), enfoque de género y los anexos de evaluación y progresión.",
+  "aprendizajes": [
+    "Desarrollar buenas prácticas de enseñanza para incrementar la inclusión y el logro de los aprendizajes previstos.",
+    "Fomentar el pensamiento computacional a través de actividades desconectadas y conectadas usando la estrategia Usa-Modifica-Crea (UMC).",
+    "Promover la equidad de género, la autoeficacia y la motivación hacia la computación y las áreas STEM.",
+    "Implementar metodologías de instrucción explícita, gestión de aula efectiva y trabajo colaborativo mediante roles (programación por pares)."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "0",
+      "modalidad": "Desconectada y Conectada (Orientación Docente)",
+      "enfoque": "Introducción institucional, pedagógica y metodológica al grado 8°",
+      "desarrollo": "Presentación de la estructura de las guías, orientaciones sobre adecuaciones curriculares, mediación docente, gestión de aula, diseño universal del aprendizaje (DUA), estrategias de diferenciación y uso de los anexos (matriz de evaluación, aprendizajes, progresión, tecnologías y respuestas)."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con áreas como Matemáticas, Ciencias Naturales, Lenguaje y Arte.",
+    "Uso de herramientas tecnológicas de la colección: MakeCode, micro:bit, Scratch, PhET, Physics Tracker y entornos de simulación e inteligencia artificial.",
+    "Incluye anexos detallados: Matriz con criterios de evaluación (Anexo A), Aprendizajes propuestos (Anexo B), Progresión de aprendizajes entre grados (Anexo C), Tecnologías computacionales utilizadas (Anexo D) y Hoja de respuestas (Anexo E).",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional, apoyada por el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), el British Council y ACOFI."
+  ]
+}

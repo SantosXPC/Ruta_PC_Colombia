@@ -1,0 +1,58 @@
+{
+  "codigo": "8.2",
+  "titulo": "Llegar más rápido: arreglos y grafos",
+  "saberes_previos_requeridos": [
+    "Experiencia previa en el manejo del editor MakeCode.",
+    "Uso y creación de variables.",
+    "Conceptos básicos de arreglos introducidos en guías de grados anteriores.",
+    "Uso inicial de funciones según conocimientos previos de grado 7°."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a aprender sobre representaciones de datos en variables, arreglos y grafos. Se utilizan arreglos y variables para realizar búsquedas, cálculos de rutas y procesamiento de datos mediante el editor MakeCode y actividades desconectadas.",
+  "aprendizajes": [
+    "Representar tareas visualmente por medio de grafos y diagramas.",
+    "Implementar condicionales que utilizan variables, eventos, operadores de comparación y operadores lógicos.",
+    "Usar diferentes tipos de variables, incluyendo arreglos, dentro del desarrollo de un programa, algoritmo o simulación.",
+    "Definir y utilizar variables y arreglos para guardar información y realizar cálculos en un programa.",
+    "Utilizar un grafo para almacenar información de rutas en un mapa y realizar cálculos con sus datos.",
+    "Definir una función para encontrar el valor más pequeño en un arreglo.",
+    "Recorrer arreglos para poder realizar diferentes tipos de operaciones con sus valores."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción, descomposición y prácticas de datos",
+      "desarrollo": "Se repasa el uso de arreglos y variables en la micro:bit para almacenar y utilizar información. Se aborda la equivalencia decimal de números binarios y la relación entre la memoria del computador y la programación. Se realiza una simulación de toma de temperaturas durante 20 días calculando el promedio."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones y representación de datos",
+      "desarrollo": "Se introduce el concepto de los grafos y su relación con los mapas de rutas. Se realiza un ejercicio con papel y lápiz utilizando un grafo para determinar las posibles rutas desde un punto de origen A hacia un punto de destino Z, calculando tiempos de recorrido."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se realiza una prueba manual de un algoritmo utilizando papel y lápiz para identificar el valor más pequeño dentro de un arreglo. Posteriormente, se utiliza MakeCode para crear una función que permita encontrar el valor mínimo en un arreglo de cualquier tamaño."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Prácticas de datos y programación",
+      "desarrollo": "Se desarrolla un programa en MakeCode con la capacidad de buscar en un arreglo y contar la cantidad de veces que aparece un valor específico entre los datos almacenados, explorando conceptos de tendencia central como la moda y el promedio."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Resolución de problemas y optimización",
+      "desarrollo": "Se crea y utiliza la información almacenada en un arreglo grande de rutas para encontrar la opción más corta o rápida, consolidando el uso de arreglos, búsqueda de mínimos y procesamiento de datos con MakeCode."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (uso de la media, valores máximos y mínimos, y representación de relaciones mediante grafos).",
+    "Materiales requeridos: Dispositivo con acceso a MakeCode, tarjeta micro:bit y anexos impresos para actividades desconectadas.",
+    "Glosario incluido sobre conceptos como Bit, Byte, Palabra (word), Grafo, Nodos, Aristas, Tendencia central, Moda, Promedio y Mediana.",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional, desarrollada en el marco de la alianza entre el Ministerio TIC, el British Council y Colombia Programa."
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "codigo_progresion": "8.5",
+  "archivo_pdf": "articles-411796_recurso_1.pdf",
+  "isbn": "978-628-7935-03-7",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 8°",
+  "guia": "Guía 5",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Asistente virtual",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Inteligencia artificial",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "8.5",
+    "ejes_tematicos": [
+      "Inteligencia artificial",
+      "Lógica, programación y depuración",
+      "Equidad en el acceso y la participación en el mundo digital"
+    ],
+    "tema_en_poster": "8.5 Asistente virtual",
+    "descripcion_breve_poster": "N1Arreglos y listas; N1 Operadores booleanos; Algoritmos IA vs, programación; Utilidad de la IA; Importancia de la diversidad en IA.",
+    "items_literales_poster": [
+      "N1Arreglos y listas",
+      "N1 Operadores booleanos",
+      "Algoritmos IA vs, programación",
+      "Utilidad de la IA",
+      "Importancia de la diversidad en IA"
+    ],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Lógica, programación y depuración",
+        "nivel_habilidad": ""
+      },
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Equidad en el acceso y la participación en el mundo digital",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones orientadas a aprender a crear un asistente virtual en Scratch1",
+    "Se comienza implementando con programación tradicional para ver sus limitaciones",
+    "Luego se procede a entrenar y validar un modelo de Inteligencia Artificial (IA) de reconocimiento de texto por medio de aprendizaje automático supervisado",
+    "Finalmente, el modelo de IA se implementa en Scratch incluyendo umbrales de acción",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Explicar las diferencias entre la programación tradicional y la de la IA. Explicar un proceso de desarrollo de una aplicación de IA. Reconocer la computación como un campo que se ha beneficiado de la diversidad y la colaboración. Inteligencia artificial",
+  "secuencia_de_la_guia": [
+    "En esta sesión se mejora el asistente virtual permitiéndole reconocer algunas variaciones de las instrucciones que conoce por medio de listas. Se continúa usando programación tradicional. Prácticas de datos Lógica, programación y depuración Equidad en el acceso y la participación en el mundo digital Guía 5Grado 8º",
+    "En esta sesión se identifican patrones como introducción al aprendizaje automático. Luego se entrena un modelo por medio de aprendizaje automático supervisado de reconocimiento de texto para el asistente virtual. En esta sesión se abordan componentes de una IA con aprendizaje automático, al igual que etapas de desarrollo de un modelo de IA. La clase entrena modelos y los valida con IA colaborativa, reconociendo la importancia de la participación de personas diferentes en el desarrollo. En esta sesión se presentan la confianza del modelo y los umbrales de acción. Las y los estudiantes los agregan a su modelo de IA para finalmente implementarlo en un asistente virtual en Scratch. Archivos para descargar Archivos de esta guía: usando este código QR se podrán descargar los archivos que se utilizarán en esta guía."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Anexos Anexo 1. 2 ¿Qué sabes sobre inteligencia artificial (IA)? ¿Ya has utilizado la IA? Prepárate para compartir tus respuestas. La IA es un sistema que realiza predicciones o toma decisiones a partir de información. Realizan tareas complejas para las que consideramos se requiere inteligencia. No tiene una forma específica, como la de un robot. De hecho, está más estrechamente relacionada con programas de computador. Como sabes, la IA ya está entre nosotras y nosotros y cada vez será más probable que la uses, aun sin darte cuenta. Por ejemplo, si has utilizado un buscador de Internet como Google o Bing, has usado IA. Si has escrito en un celular inteligente con predictor de texto, has usado IA. Si has visto videos o has escuchado música en Internet de plataformas como YouTube, Netflix o Spotify, has usado IA. Otro ejemplo de IA son los asistentes virtuales. ¿Qué sabes al respecto? En la Figura 1 encontrarás los logos de cuatro de ellos. Si se requiere Grado 8º Guía 5 Sesión 1 Estudiantes ¿Reconoces alguno? ¿Para qué sirven? Los asistentes virtuales son programas que pueden realizar tareas diversas por medio de una comunicación natural con sus usuarios. Por ejemplo, pueden administrar su correo electrónico, mensajes de texto y llamadas e incluso controlar dispositivos como un televisor inteligente. Otra característica que hace que la comunicación de las y los usuarios con estos asistentes sea más fluida es que son capaces de escuchar y de hablar, como si se estuviera conversando con una persona. Las últimas versiones de estos asistentes entienden el lenguaje natural, por lo que no requieren el uso de términos especiales, como sí sucede cuando se programa. Tu docente puede mostrarte un video o hacerte una demostración del funcionamiento de alguno de estos asistentes virtuales: Siri de Apple, el asistente de Google o Alexa de Amazon. Asistente virtual: un programa que puede realizar tareas diversas por medio de una comunicación natural con el usuario. Glosario Recuerda que al comienzo de la guía se encuentra el código QR y el enlace para descargar los archivos requeridos. Grado 8º Guía 5 Sesión 1 Estudiantes Cuando lo hayan hecho, deberían ver la imagen de fondo de una habitación con una lámpara, un reproductor de sonido y un personaje. Este personaje será su asistente virtual.",
+  "lo_que_debemos_saber_modificado": "Anexos Anexo 1. 2 ¿Qué sabes sobre inteligencia artificial (IA)? ¿Ya has utilizado la IA? Prepárate para compartir tus respuestas. La IA es un sistema que realiza predicciones o toma decisiones a partir de información. Realizan tareas complejas para las que consideramos se requiere inteligencia. No tiene una forma específica, como la de un robot. De hecho, está más estrechamente relacionada con programas de computador. Como sabes, la IA ya está entre nosotras y nosotros y cada vez será más probable que la uses, aun sin darte cuenta. Por ejemplo, si has utilizado un buscador de Internet como Google o Bing, has usado IA. Si has escrito en un celular inteligente con predictor de texto, has usado IA. Si has visto videos o has escuchado música en Internet de plataformas como YouTube, Netflix o Spotify, has usado IA. Otro ejemplo de IA son los asistentes virtuales. ¿Qué sabes al respecto? En la Figura 1 encontrarás los logos de cuatro de ellos. Si se requiere Grado 8º Guía 5 Sesión 1 Estudiantes ¿Reconoces alguno? ¿Para qué sirven? Los asistentes virtuales son programas que pueden realizar tareas diversas por medio de una comunicación natural con sus usuarios. Por ejemplo, pueden administrar su correo electrónico, mensajes de texto y llamadas e incluso controlar dispositivos como un televisor inteligente. Otra característica que hace que la comunicación de las y los usuarios con estos asistentes sea más fluida es que son capaces de escuchar y de hablar, como si se estuviera conversando con una persona. Las últimas versiones de estos asistentes entienden el lenguaje natural, por lo que no requieren el uso de términos especiales, como sí sucede cuando se programa. Tu docente puede mostrarte un video o hacerte una demostración del funcionamiento de alguno de estos asistentes virtuales: Siri de Apple, el asistente de Google o Alexa de Amazon. Asistente virtual: un programa que puede realizar tareas diversas por medio de una comunicación natural con el usuario. Glosario Recuerda que al comienzo de la guía se encuentra el código QR y el enlace para descargar los archivos requeridos. Grado 8º Guía 5 Sesión 1 Estudiantes Cuando lo hayan hecho, deberían ver la imagen de fondo de una habitación con una lámpara, un reproductor de sonido y un personaje. Este personaje será su asistente virtual.",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones orientadas a aprender a crear un asistente virtual en Scratch1. Se comienza implementando con programación tradicional para ver sus limitaciones. Luego se procede a entrenar y validar un modelo de Inteligencia Artificial (IA) de reconocimiento de texto por medio de aprendizaje automático supervisado. Finalmente, el modelo de IA se implementa en Scratch incluyendo umbrales de acción. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Explicar las diferencias entre la programación tradicional y la de la IA. Explicar un proceso de desarrollo de una aplicación de IA. Reconocer la computación como un campo que se ha beneficiado de la diversidad y la colaboración. Inteligencia artificial",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones orientadas a aprender a crear un asistente virtual en Scratch1. Se comienza implementando con programación tradicional para ver sus limitaciones. Luego se procede a entrenar y validar un modelo de Inteligencia Artificial (IA) de reconocimiento de texto por medio de aprendizaje automático supervisado. Finalmente, el modelo de IA se implementa en Scratch incluyendo umbrales de acción. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Explicar las diferencias entre la programación tradicional y la de la IA. Explicar un proceso de desarrollo de una aplicación de IA. Reconocer la computación como un campo que se ha beneficiado de la diversidad y la colaboración. Inteligencia artificial",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": 11,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "Anexos Anexo 1. 2 ¿Qué sabes sobre inteligencia artificial (IA)? ¿Ya has utilizado la IA? Prepárate para compartir tus respuestas. La IA es un sistema que realiza predicciones o toma decisiones a partir de información. Realizan tareas complejas para las que consideramos se requiere inteligencia. No tiene una forma específica, como la de un robot. De hecho, está más estrechamente relacionada con programas de computador. Como sabes, la IA ya está e",
+        "desarrollo": "Esta sección corresponde al 85% de avance de la sesiónConectadas Ahora vas a crear una primera versión del prototipo de asistente virtual en Scratch que se solicita en el reto. En este caso lograrás que controle dos dispositivos dispuestos en el escenario. Organízate en grupos de 2 a 3, de acuerdo con las indicaciones de tu docente. Antes de continuar, necesitan un dispositivo con acceso a Scratch y el archivo Base.sb3. Si ya cuentan con esto, ca",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? Si tus respuestas a las preguntas anteriores fueron “Parcialmente” o “Aún no”, lee nuevamente los contenidos y toma nota de algunos usos de la IA en la cotidianidad. Amplía esta información, si es preciso, por medio de una"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": 20,
+      "resumen": "En esta sesión se mejora el asistente virtual permitiéndole reconocer algunas variaciones de las instrucciones que conoce por medio de listas. Se continúa usando programación tradicional. Prácticas de datos Lógica, programación y depuración Equidad en el acceso y la participación en el mundo digital Guía 5Grado 8º",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "En esta sesión tú y tu equipo de trabajo continuarán mejorando su asistente virtual. En la sesión anterior lograron que prendiera o apagara un equipo de sonido o una lámpara escribiéndole una instrucción. Este es un primer paso para la creación de su prototipo, pues no tuvieron que escribir un código o instrucción extraña para que se realizara la acción, e incluso ustedes podían elegir la instrucción que querían que su asistente ejecutara. Sin em",
+        "desarrollo": "Esta sección corresponde al 85% de avance de la sesiónConectadas Organízate en grupos de 2 a 3 personas, de acuerdo con las indicaciones de tu docente. Comparen su lista de variaciones de la instrucción y comenten las soluciones que plantearon. Elijan 3 de las variaciones y una solución e impleméntenla en el proyecto que encuentran en el archivo Prender_equipo.sb3, que descargaron desde el enlace al comienzo de la guía. Recuerden que deben cargar",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? Si tus respuestas a las preguntas anteriores fueron “Parcialmente” o “Aún no”, revisa nuevamente los contenidos de esta sesión, tratando de seguir paso a paso las instrucciones que se ofrecen. Mientras lo haces, toma nota d"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 2.1",
+        "Anexo 3.1",
+        "Anexo 3.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": 31,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "En esta sesión vas a aprender cómo hacer la comunicación con tu asistente virtual aún más natural y fluida. En la sesión anterior usaste una lista para incluir diferentes formas de decir la misma instrucción. ¿Crees que sería una buena idea continuar agregando instrucciones a tu lista hasta que tu asistente virtual entienda todas las posibles formas de decir una instrucción? Quizás te hayas dado cuenta de que hay demasiadas formas de pedir lo mis",
+        "desarrollo": "Esta sección corresponde al 80% de avance de la sesiónConectadas Ahora van a entrenar una IA usando el aprendizaje automático supervisado para mejorar la comprensión del lenguaje natural del asistente virtual que están programando en Scratch. Continúen trabajando en grupos, según las indicaciones de su docente. Vayan al siguiente enlace: https://machinelearningforkids.co.uk/ En caso de que la página no les aparezca en español, cambien el idioma h",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? 2 páginas 3 ¿Puedes comparar las diferencias entre el aprendizaje automático y la programación tradicional? Sí Parcialmente Aún no Si tus respuestas a las preguntas anteriores fueron “Parcialmente” o “Aún no”, devuélvete, p"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 3.1",
+        "Anexo 3.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": 44,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "En la sesión anterior entrenaste una IA para que reconociera un patrón en varias versiones de las instrucciones para tu asistente virtual. En esta sesión mejoraremos aún más esa IA entrenada. Continúa para ver cómo. Un sistema de IA de aprendizaje automático tiene tres componentes principales que se muestran en la siguiente imagen. A diferencia de la programación tradicional, en estos sistemas no basta con tener un algoritmo. Requieren aprender a",
+        "desarrollo": "Esta sección corresponde al 85% de avance de la sesiónConectadas Vamos a ver la importancia de validar un modelo. Organízate en grupos de 2 a 3 personas, de acuerdo con las indicaciones de tu docente. Vuelvan a crear un proyecto de reconocimiento de texto en el siguiente enlace: https://machinelearningforkids.co.uk/, tal como lo hicieron en la sesión pasada. Van a volver a crear las cuatro etiquetas correspondientes a las cuatro acciones que su a",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? ¿Puedes explicar la relación entre los componentes de una IA de aprendizaje automático y la creación de un modelo? Sí Parcialmente Aún no ¿Puedes explicar en qué consisten las etapas de entrenamiento y validación de un mode"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 3.2",
+        "Anexo 4.1",
+        "Anexo 4.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": 53,
+      "resumen": "En esta sesión se identifican patrones como introducción al aprendizaje automático. Luego se entrena un modelo por medio de aprendizaje automático supervisado de reconocimiento de texto para el asistente virtual. En esta sesión se abordan componentes de una IA con aprendizaje automático, al igual que etapas de desarrollo de un modelo de IA. La clase entrena modelos y los valida con IA colaborativa, reconociendo la importancia de la participación de personas diferentes en el desarrollo. En esta sesión se presentan la confianza del modelo y los umbrales de acción. Las y los estudiantes los agregan a su modelo de IA para finalmente implementarlo en un asistente virtual en Scratch. Archivos para descargar Archivos de esta guía: usando este código QR se podrán descargar los archivos que se utilizarán en esta guía.",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "Es el momento de resolver el reto que se encuentra en el Anexo 1.2. Vuelve a leerlo antes de seguir. En la sesión anterior validaste tu modelo usando la ayuda de varias de tus compañeras y compañeros de clase. Ahora le haremos un ajuste final a ese modelo y luego lo cargaremos en tu asistente virtual Picó en Scratch. Primero, compara brevemente los resultados de la programación tradicional que hiciste en las sesiones 1 y 2 con los modelos de IA r",
+        "desarrollo": "Esta sección corresponde al 85% de avance de la sesiónConectadas Ahora que, como grupo, validaron el modelo, lo reentrenaron de ser necesario y fijaron umbrales de acción en caso de considerarlos necesarios, su modelo está listo para cargarse en Scratch y ser usado por Picó. Para esto, deben volver a crear un proyecto de reconocimiento de texto en el siguiente enlace: https://machinelearningforkids. co.uk/, tal como lo hicieron en las dos sesione",
+        "cierre": "Esta sección corresponde al 100% de avance de la sesión Revisa los aprendizajes de la sesión. ¿Crees que lograste alcanzarlos? ¿Puedes explicar la confianza de un modelo de IA? Sí Parcialmente Aún no ¿Puedes justificar la utilización de umbrales de acción en un modelo de IA? Sí Parcialmente Aún no ¿Puedes entrenar un modelo de IA y desarrollar un a"
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1",
+        "Anexo 3.1",
+        "Anexo 3.2",
+        "Anexo 4.1",
+        "Anexo 4.2",
+        "Anexo 5.1",
+        "Anexo 5.2"
+      ]
+    }
+  ]
+}

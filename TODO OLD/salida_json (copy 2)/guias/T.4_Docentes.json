@@ -1,0 +1,213 @@
+{
+  "codigo_progresion": "T.4",
+  "archivo_pdf": "articles-411788_recurso_1.pdf",
+  "isbn": "978-628-7934-03-0",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Transición",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Artistas de formas y colores",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "T.4",
+    "ejes_tematicos": [
+      "Algoritmos, patrones, abstracción y descomposición"
+    ],
+    "tema_en_poster": "T.4 Artistas de formas y colores",
+    "descripcion_breve_poster": "Comparar patrones; Crear secuencias usando características; Seguir instrucciones.",
+    "items_literales_poster": [
+      "Comparar patrones",
+      "Crear secuencias usando características",
+      "Seguir instrucciones"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía se trabaja a partir de diferentes actividades en torno al arte para practicar habilidades de detección de patrones, utilizando formas y colores diferentes",
+    "A través de distintos materiales, se reconocen, replican y extienden patrones que se emplean para construir objetos artísticos",
+    "Con las actividades de esta guía se espera progresar en los siguientes aprendizajes:"
+  ],
+  "resumen_de_la_guia": "En esta guía se trabaja a partir de diferentes actividades en torno al arte para practicar habilidades de detección de patrones, utilizando formas y colores diferentes. A través de distintos materiales, se reconocen, replican y extienden patrones que se emplean para construir objetos artísticos. Con las actividades de esta guía se espera",
+  "secuencia_de_la_guia": [
+    "que se espera que pueda observar en sus estudiantes",
+    "Estos aprendizajes son fundamentales para el desarrollo del pensamiento computacional",
+    "Además, en cada guía se presentan como anexos una matriz con criterios de evaluación y observación (Anexo 0.1) y una matriz de observación de habilidades (Anexo 0.2)",
+    "Esta guía aborda el tema de orientación espacial, uno de los aspectos que se trabajan en matemáticas como precursores del uso del plano cartesiano y la interpretación de gráficas",
+    "A continuación, se listan algunos puntos de conexión con otras áreas: Es importante considerar que la articulación de los aprendizajes en esta guía con el currículo institucional es, según la ley, responsabilidad de cada institución educativa",
+    "Matemáticas emergentes Permite explorar patrones identificables mediante la observación del entorno, como las simetrías en las hojas o los patrones de color en los animales",
+    "Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible",
+    "Muchos materiales pueden ser reemplazados con opciones similares",
+    "En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula",
+    "Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión",
+    "Preparación de materiales y actividades Conexiones con las dimensiones de desarrollo Identificar diferencias y semejanzas en patrones de estampados",
+    "Aprendizajes esperados"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Anexo Anexo 1.1 ¿Les parece que son iguales o diferentes? Esta sección corresponde al 40% de avance de la sesión Usar contextos como el arte para aprender conceptos abstractos, como patrones o secuencias, facilita el involucramiento de las niñas, que con frecuencia se conectan bien con este tipo de actividades. 4 páginas Sesión 1Transición Guía 4 Docentes Ahora, muestre la mitad correspondiente a alguno de los patrones y pregunte si los dos estampados son iguales. Invite a sus estudiantes a tratar de decir el patrón que ven y ver que las dos mitades lo tienen. Para mostrar el patrón del ejemplo, puede decir: Globo, arcoíris, globo, arcoíris... Si cuenta con estudiantes con discapacidad visual en su aula, podría hacer uso de telas de diferentes texturas, idealmente al relieve, para que puedan hacer comparación e identificación de patrones de forma táctil. Adaptación Sesión 1 Muestre algunos ejemplos de este tipo de arte, como los que se ven a continuación: Explique la actividad de la sesión. Coloque las mitades de los patrones del Anexo 1.1 en el piso. Indique que la actividad es parecida a la lotería, porque deben encontrar las parejas que correspondan, pero esta vez las parejas son del mismo estampado. Organice a sus estudiantes en parejas y entregue a cada pareja un sobre con las tarjetas del Anexo 1.1 recortadas. Permítales trabajar en encontrar las mitades del mismo estampado, para practicar sus habilidades de detección de patrones. Ayude a quienes tienen dificultades. Cuando la mayoría de las parejas hayan terminado, recoja los materiales y diga:",
+  "lo_que_debemos_saber_modificado": "Anexo Anexo 1.1 ¿Les parece que son iguales o diferentes? Esta sección corresponde al 40% de avance de la sesión Usar contextos como el arte para aprender conceptos abstractos, como patrones o secuencias, facilita el involucramiento de las niñas, que con frecuencia se conectan bien con este tipo de actividades. 4 páginas Sesión 1Transición Guía 4 Docentes Ahora, muestre la mitad correspondiente a alguno de los patrones y pregunte si los dos estampados son iguales. Invite a los estudiantes a tratar de decir el patrón que ven y ver que las dos mitades lo tienen. Para mostrar el patrón del ejemplo, puede decir: Globo, arcoíris, globo, arcoíris... Si cuenta con estudiantes con discapacidad visual en su aula, podría hacer uso de telas de diferentes texturas, idealmente al relieve, para que puedan hacer comparación e identificación de patrones de forma táctil. Adaptación Sesión 1 Muestre algunos ejemplos de este tipo de arte, como los que se ven a continuación: Explique la actividad de la sesión. Coloque las mitades de los patrones del Anexo 1.1 en el piso. Indique que la actividad es parecida a la lotería, porque deben encontrar las parejas que correspondan, pero esta vez las parejas son del mismo estampado. Organice a los estudiantes en parejas y entregue a cada pareja un sobre con las tarjetas del Anexo 1.1 recortadas. Permítales trabajar en encontrar las mitades del mismo estampado, para practicar sus habilidades de detección de patrones. Ayude a quienes tienen dificultades. Cuando la mayoría de las parejas hayan terminado, recoja los materiales y diga:",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Aprendizajes de la guía En esta guía se trabaja a partir de diferentes actividades en torno al arte para practicar habilidades de detección de patrones, utilizando formas y colores diferentes. A través de distintos materiales, se reconocen, replican y extienden patrones que se emplean para construir objetos artísticos. Con las actividades de esta guía se espera progresar en los siguientes aprendizajes: Resumen de la guía En esta sesión se trabaja la noción de igual o diferente en patrones de estampados. El grupo comienza buscando parejas con el mismo patrón de estampado y luego construye una obra de retazos, garantizando que solo queden patrones diferentes cerca. Sesión 2 En esta sesión se introduce el concepto de teselación, es decir, un patrón de figuras planas que completan un área sin dejar espacios vacíos, sin usar la palabra de forma explícita. Primero, reconocen patrones que se repiten en la naturaleza y en su entorno, y luego utilizan triángulos de colores para replicar y extender patrones de diferente nivel de complejidad. Al final, se les invita a crear sus propios patrones.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Aprendizajes de la guía En esta guía se trabaja a partir de diferentes actividades en torno al arte para practicar habilidades de detección de patrones, utilizando formas y colores diferentes. A través de distintos materiales, se reconocen, replican y extienden patrones que se emplean para construir objetos artísticos. Con las actividades de esta guía se espera progresar en los siguientes aprendizajes: Resumen de la guía En esta sesión se trabaja la noción de igual o diferente en patrones de estampados. El grupo comienza buscando parejas con el mismo patrón de estampado y luego construye una obra de retazos, garantizando que solo queden patrones diferentes cerca. Sesión 2 En esta sesión se introduce el concepto de teselación, es decir, un patrón de figuras planas que completan un área sin dejar espacios vacíos, sin usar la palabra de forma explícita. Primero, reconocen patrones que se repiten en la naturaleza y en su entorno, y luego utilizan triángulos de colores para replicar y extender patrones de diferente nivel de complejidad. Al final, se les invita a crear sus propios patrones.",
+  "nota": "El objetivo es que sus estudiantes identifiquen patrones en forma de teselaciones mediante ejemplos, sin partir de una definición. De hecho, lo importante es detectar y completar patrones más que aprender el término mismo. Sus estudiantes aprenden sobre simetría, sin usar el término de forma explícita, encontrando la mitad correspondiente al lado faltante de un dibujo y reconociendo el patrón que se repite. Crean una mariposa con un patrón preestablecido, pintando solo la mitad y doblándola para lograr que la otra mitad tenga el mismo patrón. En esta sesión se presenta la idea de seguir instrucciones descritas gráficamente. Sus estudiantes conocen una forma de describir las instrucciones y practican encontrando formas en el dibujo de una abejita. Como actividad final, rasgan su dibujo y lo reconstruyen, reconociendo patrones en los colores y formas. En esta sesión se comparte una de las actividades realizadas con los padres, las madres y las personas que cuidan de sus estudiantes.",
+  "evaluacion": "Dada la naturaleza de este grado de educación, no se proponen actividades explícitas de aprendizaje y evaluación en pensamiento computacional. Sin embargo, en cada actividad se mencionan aprendizajes esperados que se espera que pueda observar en sus estudiantes. Estos aprendizajes son fundamentales para el desarrollo del pensamiento computacional. Además, en cada guía se presentan como anexos una matriz con criterios de evaluación y observación (Anexo 0.1) y una matriz de observación de habilidades (Anexo 0.2).",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [
+    "Sesión 1 Muestre algunos ejemplos de este tipo de arte, como los que se ven a continuación: Explique la actividad de la sesión. Coloque las mitades de los",
+    "Nota La idea es que sus estudiantes identifiquen patrones en forma de"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "En esta sesión se introduce una secuencia corta en la que usan dos características diferentes (tamaño y color). La secuencia está representada en cuadrados que deben replicarse, garantizando que se mantenga la combinación de forma y color. Luego de practicar sus habilidades usando cuadrados de limpiapipas (alambres recubiertos de algodón o pelusilla a los que se les puede dar diversas formas), se utilizan algunos de los patrones para hacer un móvil.",
+      "aprendizajes_esperados": [
+        "que se espera que pueda observar en sus estudiantes",
+        "Estos aprendizajes son fundamentales para el desarrollo del pensamiento computacional",
+        "Además, en cada guía se presentan como anexos una matriz con criterios de evaluación y observación (Anexo 0.1) y una matriz de observación de habilidades (Anexo 0.2)",
+        "Esta guía aborda el tema de orientación espacial, uno de los aspectos que se trabajan en matemáticas como precursores del uso del plano cartesiano y la interpretación de gráficas",
+        "A continuación, se listan algunos puntos de conexión con otras áreas: Es importante considerar que la articulación de los aprendizajes en esta guía con el currículo institucional es, según la ley, responsabilidad de cada institución educativa",
+        "Matemáticas emergentes Permite explorar patrones identificables mediante la observación del entorno, como las simetrías en las hojas o los patrones de color en los animales",
+        "Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible",
+        "Muchos materiales pueden ser reemplazados con opciones similares",
+        "En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula",
+        "Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión",
+        "Preparación de materiales y actividades Conexiones con las dimensiones de desarrollo Identificar diferencias y semejanzas en patrones de estampados",
+        "Aprendizajes esperados"
+      ],
+      "momentos_clase": {
+        "inicio": "Anexo Anexo 1.1 ¿Les parece que son iguales o diferentes? Esta sección corresponde al 40% de avance de la sesión Usar contextos como el arte para aprender conceptos abstractos, como patrones o secuencias, facilita el involucramiento de las niñas, que con frecuencia se conectan bien con este tipo de actividades. 4 páginas Sesión 1Transición Guía 4 Docentes Ahora, muestre la mitad correspondiente a alguno de los patrones y pregunte si los dos estam",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Guía 4Transición Reúna a sus estudiantes en un círculo en el piso para contarles lo que van a trabajar en las próximas semanas",
+          "Pregúnteles si les gusta hacer actividades de arte, como colorear, pintar o hacer manualidades",
+          "Escuche sus comentarios y dígales que en las próximas sesiones van a practicar actividades de arte, pero lo van a hacer con el objetivo de lograr nuevos aprendizajes, como seguir instrucciones o encontrar elementos que se parecen y se repiten en un diseño o en un dibujo",
+          "Indique que la primera actividad que practicarán será encontrar diseños iguales y, para eso, usarán estampados con diferentes dibujos y formas",
+          "Imprima previamente los estampados del Anexo 1.1 y recórtelos por la línea punteada o, si le es más fácil, compre papel de regalo con diferentes patrones y recórtelos, haciendo mitades de cada tipo",
+          "Asegúrese de que el estampado sigue un patrón y, si puede, consiga alguno con patrones geométricos",
+          "Muestre dos estampados diferentes del Anexo 1.1",
+          "Pregunte a sus estudiantes si las dos mitades son iguales",
+          "Sus estudiantes deberán decir que no, que no son iguales",
+          "Indague por algunas características del patrón que son diferentes",
+          "Por ejemplo, puede decir, acá vemos un planeta, pero acá no hay planetas, en los dos modelos hay estrellas, pero en uno hay corazones y en el otro no."
+        ],
+        "material_por_grupo": [
+          "Material docente: Guía 4Transición Reúna a sus estudiantes en un círculo en el piso para contarles lo que van a trabajar en las próximas semanas",
+          "Pregúnteles si les gusta hacer actividades de arte, como colorear, pintar o hacer manualidades",
+          "Escuche sus comentarios y dígales que en las próximas sesiones van a practicar actividades de arte, pero lo van a hacer con el objetivo de lograr nuevos aprendizajes, como seguir instrucciones o encontrar elementos que se parecen y se repiten en un diseño o en un dibujo",
+          "Indique que la primera actividad que practicarán será encontrar diseños iguales y, para eso, usarán estampados con diferentes dibujos y formas",
+          "Imprima previamente los estampados del Anexo 1.1 y recórtelos por la línea punteada o, si le es más fácil, compre papel de regalo con diferentes patrones y recórtelos, haciendo mitades de cada tipo",
+          "Asegúrese de que el estampado sigue un patrón y, si puede, consiga alguno con patrones geométricos",
+          "Muestre dos estampados diferentes del Anexo 1.1",
+          "Pregunte a sus estudiantes si las dos mitades son iguales",
+          "Sus estudiantes deberán decir que no, que no son iguales",
+          "Indague por algunas características del patrón que son diferentes",
+          "Por ejemplo, puede decir, acá vemos un planeta, pero acá no hay planetas, en los dos modelos hay estrellas, pero en uno hay corazones y en el otro no."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 0.1",
+        "Anexo 0.2",
+        "Anexo 1.1",
+        "Anexo 1.2"
+      ]
+    }
+  ]
+}

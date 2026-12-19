@@ -1,0 +1,127 @@
+{
+  "guia_id": "6.3",
+  "archivo_pdf": "articles-411779_recurso_1.pdf",
+  "isbn": "978-628-7934-71-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "grado_numerico": 6,
+  "guia": "Guía 3",
+  "guia_numerico": 3,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Invernaderos",
+  "identificacion_de-los_aprendizajes": [
+    "APAD",
+    "LPD",
+    "PD",
+    "CF"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Variables en micro:bit",
+      "nivel": "N0",
+      "subtema_canonico": "variables_operaciones"
+    },
+    {
+      "tema": "micro:bit sensores",
+      "nivel": "N0",
+      "subtema_canonico": "sensores_actuadores"
+    },
+    {
+      "tema": "Operaciones entre variables",
+      "nivel": "N0",
+      "subtema_canonico": "variables_operaciones"
+    },
+    {
+      "tema": "Uso de pines",
+      "nivel": "N0",
+      "subtema_canonico": "entradas_salidas_pines"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "6.2",
+        "grado": "Grado 6°",
+        "titulo": "¿Cómo se propagan los virus?"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "6.4",
+        "grado": "Grado 6°",
+        "titulo": "Congélate"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": [
+          {
+            "guia_id": "7.3",
+            "grado": "Grado 7°",
+            "titulo_guia": "Simulaciones azarosas",
+            "tema_origen": "Variables en micro:bit",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables aleatorias",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "8.2",
+            "grado": "Grado 8°",
+            "titulo_guia": "Llegar más rápido: arreglos y grafos",
+            "tema_origen": "Variables en micro:bit",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "10.2",
+            "grado": "Grado 10°",
+            "titulo_guia": "Listas en Python",
+            "tema_origen": "Variables en micro:bit",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "7.2",
+            "grado": "Grado 7°",
+            "titulo_guia": "Arreglos que ayudan",
+            "tema_origen": "micro:bit sensores",
+            "nivel_origen": "N0",
+            "tema_destino": "Uso de sensores",
+            "nivel_destino": "N1",
+            "subtema_canonico": "sensores_actuadores",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "7.2",
+            "grado": "Grado 7°",
+            "titulo_guia": "Arreglos que ayudan",
+            "tema_origen": "Uso de pines",
+            "nivel_origen": "N0",
+            "tema_destino": "micro:bit entrada/salidas",
+            "nivel_destino": "N1",
+            "subtema_canonico": "entradas_salidas_pines",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ]
+      }
+    }
+  ]
+}

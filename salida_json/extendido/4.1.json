@@ -1,0 +1,62 @@
+{
+  "codigo": "4.1",
+  "titulo": "Figuras y mosaicos",
+  "saberes_previos_requeridos": [
+    "Conceptos básicos de secuencias y patrones matemáticos y numéricos",
+    "Uso previo de la interfaz de Scratch y bloques de programación básicos aprendidos en grados anteriores",
+    "Identificación de figuras geométricas y noción de algoritmos como secuencias de pasos"
+  ],
+  "resumen_de_la_guia": "Esta guía refuerza el concepto de repetición estructurando secuencias repetidas y modificando su extensión mediante representaciones geométricas como mosaicos y animaciones sencillas, extendiendo luego estos conceptos a un lenguaje de bloques en Scratch y Code.org.",
+  "aprendizajes": [
+    "Extraer lo esencial de un problema o tarea eliminando complejidad innecesaria",
+    "Identificar y describir secuencias repetidas y condiciones sencillas en algoritmos",
+    "Comparar diferentes procesos y extraer sus características comunes",
+    "Reconocer y utilizar bucles o ciclos para describir secuencias repetidas de instrucciones",
+    "Modificar un código para incorporar bucles sencillos",
+    "Utilizar el bloque por siempre para ejecutar una secuencia de instrucciones indefinidamente en Scratch"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Indagación de saberes previos sobre secuencias numéricas, juego de reconocimiento de patrones y construcción de una torre de vasos de papel para documentar el algoritmo y analizar su patrón de repetición."
+    },
+    {
+      "numero": "Sesion 2",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Uso de la plataforma Code Studio en Code.org con el tutorial de bucles de Scrat para practicar instrucciones repetidas, resolver niveles de dificultad creciente y aplicar habilidades de depuración."
+    },
+    {
+      "numero": "Sesion 3",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Trabajo en Scratch recordando la interfaz y las partes del entorno, explorando el bloque repetir para programar composiciones musicales utilizando notas musicales y cifrado americano."
+    },
+    {
+      "numero": "Sesion 4",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Introducción al bucle infinito por siempre en Scratch mediante ejemplos como el péndulo de Newton y el ciclo del agua, creando animaciones con múltiples fondos y objetos en movimiento."
+    },
+    {
+      "numero": "Sesion 5",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Creación de un mosaico de baldosas en Scratch utilizando bloques de clonación y desplazamiento en los ejes X y Y mediante bucles anidados para formar filas y columnas."
+    },
+    {
+      "numero": "Sesion 6",
+      "modalidad": "Conectada",
+      "enfoque": "Evaluación y programación",
+      "desarrollo": "Sesión evaluativa de cierre donde los estudiantes trabajan en parejas para programar dos instrumentos musicales en Scratch que interpreten canciones diferentes con bucles, acompañados de animación de fondo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Música (identificación de notas y cifrado americano), Artes (creación de mosaicos y paisajes temáticos) y Matemáticas (figuras geométricas y ejes cartesianos).",
+    "Glosario clave: Reconocimiento de patrones, Bucle, Depuración, Bucle infinito, Bloques de control.",
+    "Materiales requeridos: Vasos de papel o plástico, dispositivos con acceso a Internet o la aplicación de Scratch descargada, y acceso a Code.org.",
+    "Autoría: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, ACOFI, y equipo de autores docentes de Colombia Programa bajo licencia Creative Commons Atribución-NoComercial 4.0 Internacional."
+  ]
+}

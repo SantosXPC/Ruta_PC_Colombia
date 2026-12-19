@@ -1,0 +1,166 @@
+{
+  "codigo_progresion": "6.1",
+  "archivo_pdf": "articles-411776_recurso_1.pdf",
+  "isbn": "978-628-7934-69-6",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Certeza en la incertidumbre",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física",
+    "Modelación y simulación"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "6.1",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración",
+      "Computación física"
+    ],
+    "tema_en_poster": "6.1 Certeza en la incertidumbre",
+    "descripcion_breve_poster": "N1 MakeCode-micro:bit; N1 Condicionales; N0 Variables aleatorias; N0 Bucles.",
+    "items_literales_poster": [
+      "N1 MakeCode-micro:bit",
+      "N1 Condicionales",
+      "N0 Variables aleatorias",
+      "N0 Bucles"
+    ],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Computación física",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a trabajar con eventos aleatorios, con el fin de caracterizarlos estadísticamente",
+    "En el diseño del programa se trabaja con el diagrama de flujo como herramienta para desarrollar los algoritmos",
+    "El trabajo propuesto incluye el uso de bucles y condicionales, la generación de números aleatorios y el uso de variables en simulación sobre MakeCode",
+    "Si hay acceso a una micro:bit, se pueden verificar los programas sobre el dispositivo",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Describir el proceso de diseño y desarrollo de un programa que incluye condicionales y bucles, y analizarlo identificando posibles oportunidades de mejora, si las hay. Usar diagramas para representar algoritmos que incluyen condicionales y bucles. Se abordan dos formas de plasmar un algoritmo, con palabras y con un diagrama de flujo, en la simulación de un evento de nacimiento de bebés en un hospital.",
+  "secuencia_de_la_guia": [
+    "Se programa en bloques el algoritmo diseñado en la sesión anterior y se realizan pruebas con cientos y miles de números aleatorios generados. Algoritmos, patrones, abstracción y descomposición Lógica, programación y depuración Prácticas de datos Modelación y simulación Computación física",
+    "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se programa en bloques el algoritmo diseñado y se hacen pruebas simulando eventos a lo largo de días, semanas y meses.",
+    "Se trabaja sobre un simulador en línea que permite examinar el azar presente en el lanzamiento de un balón y su caracterización.",
+    "Matemáticas Esta guía se conecta con matemáticas, tanto en conocimientos previos, como en la profundización de comprensiones en pensamiento aleatorio.",
+    "En esta guía se trabaja con MakeCode. Si nunca has trabajado con este editor de programas en bloque se sugiere realizar primero la 3 5 11 Si se requiere EstudiantesGrado 6º Guía 1"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Empieza por leer el reto que estarás en capacidad de resolver al final de esta guía, en la sesión 5, que se presenta en el Anexo 1.2. A menudo, se requiere manejar información en un algoritmo, por ejemplo, para realizar cálculos, buscar u ordenar información. Piensa en este contexto: Imagina que dos personas están lanzando un dado, el cual puede mostrar un número entre 1 y 6 en cada lanzamiento. Queremos determinar si, después de varios lanzamientos, ambas personas obtendrán una suma similar o muy diferente y cómo se afecta esta respuesta según la cantidad de lanzamientos. En esta y las próximas sesiones estarás respondiendo a este tipo de inquietudes usando la computación. Para comprender de forma más clara el funcionamiento de un computador, puedes pensar que el cerebro de un computador es su procesador. Una de las grandes ventajas de un procesador es su capacidad para realizar un número muy alto de operaciones por segundo. Gracias al procesador, un computador puede simular eventos complejos de la naturaleza. Por ejemplo, las predicciones del tiempo atmosférico requieren computadores muy poderosos que procesan datos meteorológicos de muchos lugares, incluidas fotos satelitales, para predecir el estado del tiempo atmosférico en las próximas horas, días o semanas. Estos computadores suelen realizar unos 5.000.000.000.000.000 de operaciones por segundo (eso es ¡cinco mil billones!). Anexo Anexo 1.2 Estudiantes Sesión 1 Aunque la micro:bit es un computador con un procesador mucho menos poderoso, puede realizar 16.000.000 de operaciones en un segundo. Otro ejemplo del uso del computador es simular el efecto de los terremotos en diferentes tipos de estructuras, como en los edificios. Estas simulaciones tienen tres características: Manipulan una gran cantidad de datos numéricos. Utilizan datos de característica aleatoria, es decir, datos que no son predecibles. No capturan toda la realidad del fenómeno, solo aquellos que son de interés para comprender el fenómeno, por ejemplo, los terremotos. Esto debido a que todos los fenómenos reales no se pueden predecir con total certeza. Esto es lo que se conoce como incertidumbre. En esta sesión trabajarás en torno a pequeñas simulaciones que manejan datos numéricos con valores, algunas veces, aleatorios. Cuando se hacen estas pequeñas simulaciones, cada ejecución se denomina una realización de la simulación. Para continuar con esta actividad, debes recordar que un algoritmo es una descripción de un conjunto de acciones para realizar una tarea y se puede presentar en al menos dos formas: En palabras (como se presenta en la página siguiente). En un diagrama, ver Figura 1 . Estudiantes Sesión 1 Figura 1. Diagrama de flujo Revisa el siguiente algoritmo descrito en palabras en el que se dan las instrucciones que debes realizar: Algoritmo en palabras propuesto para 7 lanzamientos del dado: Paso 0: asignar a la variable Suma el valor cero. Paso 1: lanzar el dado. Paso 2: guardar el valor del dado en la variable Valor_dado. Paso 3: acumular en Suma el Valor_dado; es decir, en la celda Suma colocar el resultado de sumar lo que estaba antes en Suma y el Valor_dado. Paso 4: si aún no se han hecho 7 lanzamientos, ir de nuevo al paso 1. Paso 5: reportar el resultado que está en la variable Suma. Estudiantes Sesión 1 ¿Se completaron 7 lanzamientos? Suma 0 Valor_dado Aleatorio de 1 a 6 Suma Suma + Valor_dado Inicio Fin Procesador: dispositivo electrónico que entiende un conjunto particular de instrucciones y las ejecuta automáticamente a alta velocidad. Datos aleatorios: valores que no se pueden predecir exactamente, como el resultado del lanzamiento de un dado. Incertidumbre: falta de certeza sobre lo que va a suceder en un fenómeno o evento. Glosario",
+  "lo_que_debemos_saber_modificado": "Empieza por leer el reto que estarás en capacidad de resolver al final de esta guía, en la sesión 5, que se presenta en el Anexo 1.2. A menudo, se requiere manejar información en un algoritmo, por ejemplo, para realizar cálculos, buscar u ordenar información. Piensa en este contexto: Imagina que dos personas están lanzando un dado, el cual puede mostrar un número entre 1 y 6 en cada lanzamiento. Queremos determinar si, después de varios lanzamientos, ambas personas obtendrán una suma similar o muy diferente y cómo se afecta esta respuesta según la cantidad de lanzamientos. En esta y las próximas sesiones estarás respondiendo a este tipo de inquietudes usando la computación. Para comprender de forma más clara el funcionamiento de un computador, puedes pensar que el cerebro de un computador es su procesador. Una de las grandes ventajas de un procesador es su capacidad para realizar un número muy alto de operaciones por segundo. Gracias al procesador, un computador puede simular eventos complejos de la naturaleza. Por ejemplo, las predicciones del tiempo atmosférico requieren computadores muy poderosos que procesan datos meteorológicos de muchos lugares, incluidas fotos satelitales, para predecir el estado del tiempo atmosférico en las próximas horas, días o semanas. Estos computadores suelen realizar unos 5.000.000.000.000.000 de operaciones por segundo (eso es ¡cinco mil billones!). Anexo Anexo 1.2 Estudiantes Sesión 1 Aunque la micro:bit es un computador con un procesador mucho menos poderoso, puede realizar 16.000.000 de operaciones en un segundo. Otro ejemplo del uso del computador es simular el efecto de los terremotos en diferentes tipos de estructuras, como en los edificios. Estas simulaciones tienen tres características: Manipulan una gran cantidad de datos numéricos. Utilizan datos de característica aleatoria, es decir, datos que no son predecibles. No capturan toda la realidad del fenómeno, solo aquellos que son de interés para comprender el fenómeno, por ejemplo, los terremotos. Esto debido a que todos los fenómenos reales no se pueden predecir con total certeza. Esto es lo que se conoce como incertidumbre. En esta sesión trabajarás en torno a pequeñas simulaciones que manejan datos numéricos con valores, algunas veces, aleatorios. Cuando se hacen estas pequeñas simulaciones, cada ejecución se denomina una realización de la simulación. Para continuar con esta actividad, debes recordar que un algoritmo es una descripción de un conjunto de acciones para realizar una tarea y se puede presentar en al menos dos formas: En palabras (como se presenta en la página siguiente). En un diagrama, ver Figura 1 . Estudiantes Sesión 1 Figura 1. Diagrama de flujo Revisa el siguiente algoritmo descrito en palabras en el que se dan las instrucciones que debes realizar: Algoritmo en palabras propuesto para 7 lanzamientos del dado: Paso 0: asignar a la variable Suma el valor cero. Paso 1: lanzar el dado. Paso 2: guardar el valor del dado en la variable Valor_dado. Paso 3: acumular en Suma el Valor_dado; es decir, en la celda Suma colocar el resultado de sumar lo que estaba antes en Suma y el Valor_dado. Paso 4: si aún no se han hecho 7 lanzamientos, ir de nuevo al paso 1. Paso 5: reportar el resultado que está en la variable Suma. Estudiantes Sesión 1 ¿Se completaron 7 lanzamientos? Suma 0 Valor_dado Aleatorio de 1 a 6 Suma Suma + Valor_dado Inicio Fin Procesador: dispositivo electrónico que entiende un conjunto particular de instrucciones y las ejecuta automáticamente a alta velocidad. Datos aleatorios: valores que no se pueden predecir exactamente, como el resultado del lanzamiento de un dado. Incertidumbre: falta de certeza sobre lo que va a suceder en un fenómeno o evento. Glosario",
+  "si_se_requiere": "EstudiantesGrado 6º Guía 1",
+  "si_se_requiere_modificado": "EstudiantesGrado 6º Guía 1",
+  "recomendacion": "para ajustes de la versión final de las guías. Guía 1Grado 6º Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a trabajar con eventos aleatorios, con el fin de caracterizarlos estadísticamente. En el diseño del programa se trabaja con el diagrama de flujo como herramienta para desarrollar los algoritmos. El trabajo propuesto incluye el uso de bucles y condicionales, la generación de números aleatorios y el uso de variables en simulación sobre MakeCode. Si hay acceso a una micro:bit, se pueden verificar los programas sobre el dispositivo. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Describir el proceso de diseño y desarrollo de un programa que incluye condicionales y bucles, y analizarlo identificando posibles oportunidades de mejora, si las hay. Usar diagramas para representar algoritmos que incluyen condicionales y bucles. Se abordan dos formas de plasmar un algoritmo, con palabras y con un diagrama de flujo, en la simulación de un evento de nacimiento de bebés en un hospital.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Guía 1Grado 6º Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a trabajar con eventos aleatorios, con el fin de caracterizarlos estadísticamente. En el diseño del programa se trabaja con el diagrama de flujo como herramienta para desarrollar los algoritmos. El trabajo propuesto incluye el uso de bucles y condicionales, la generación de números aleatorios y el uso de variables en simulación sobre MakeCode. Si hay acceso a una micro:bit, se pueden verificar los programas sobre el dispositivo. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Describir el proceso de diseño y desarrollo de un programa que incluye condicionales y bucles, y analizarlo identificando posibles oportunidades de mejora, si las hay. Usar diagramas para representar algoritmos que incluyen condicionales y bucles. Se abordan dos formas de plasmar un algoritmo, con palabras y con un diagrama de flujo, en la simulación de un evento de nacimiento de bebés en un hospital.",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "Se programa en bloques el algoritmo diseñado en la sesión anterior y se realizan pruebas con cientos y miles de números aleatorios generados. Algoritmos, patrones, abstracción y descomposición Lógica, programación y depuración Prácticas de datos Modelación y simulación Computación física",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se programa en bloques el algoritmo diseñado y se hacen pruebas simulando eventos a lo largo de días, semanas y meses. Se trabaja sobre un simulador en línea que permite examinar el azar presente en el lanzamiento de un balón y su caracterización. Matemáticas Esta guía se conecta con matemáticas, tanto en conocimientos previos, como en la profundización de comprensiones en pensamiento aleatorio. En esta guía se trabaja con MakeCode. Si nunca has trabajado con este editor de programas en bloque se sugiere realizar primero la guía 1 de grado 5°. 3 5 11",
+      "aprendizajes_esperados": [
+        "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se programa en bloques el algoritmo diseñado y se hacen pruebas simulando eventos a lo largo de días, semanas y meses.",
+        "Se trabaja sobre un simulador en línea que permite examinar el azar presente en el lanzamiento de un balón y su caracterización.",
+        "Matemáticas Esta guía se conecta con matemáticas, tanto en conocimientos previos, como en la profundización de comprensiones en pensamiento aleatorio.",
+        "En esta guía se trabaja con MakeCode. Si nunca has trabajado con este editor de programas en bloque se sugiere realizar primero la 3 5 11 Si se requiere EstudiantesGrado 6º Guía 1"
+      ],
+      "momentos_clase": {
+        "inicio": "Empieza por leer el reto que estarás en capacidad de resolver al final de esta guía, en la sesión 5, que se presenta en el Anexo 1.2. A menudo, se requiere manejar información en un algoritmo, por ejemplo, para realizar cálculos, buscar u ordenar información. Piensa en este contexto: Imagina que dos personas están lanzando un dado, el cual puede mostrar un número entre 1 y 6 en cada lanzamiento. Queremos determinar si, después de varios lanzamien",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "15% 70% 15% Esta sección corresponde al 15% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.2"
+      ]
+    }
+  ]
+}

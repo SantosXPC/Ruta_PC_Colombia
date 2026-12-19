@@ -1,0 +1,62 @@
+{
+  "codigo": "10.2",
+  "titulo": "Listas en Python",
+  "saberes_previos_requeridos": [
+    "Consultar las guías 4 y 5 de grado 9° para aprendizajes iniciales sobre Python.",
+    "Uso de variables y operaciones básicas.",
+    "Concepto de indentación y estructuras condicionales (if)."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, asociadas al uso de listas de una dimensión. La clase aprenderá métodos comunes para insertar, hallar y eliminar elementos de una lista, así como su iteración y validación de elementos.",
+  "aprendizajes": [
+    "Aplicar la descomposición, abstracción y pensamiento algorítmico para resolver retos y tareas.",
+    "Declarar y asignar variables de diferentes tipos y usarlas de manera apropiada.",
+    "Crear casos de prueba para validar la ejecución de tus programas.",
+    "Interpretar los mensajes de error y usarlos para identificar y corregir los errores de lógica y sintaxis en tus programas.",
+    "Automatizar tareas simples relacionadas a otras áreas de conocimiento.",
+    "Reconocer las listas como un tipo de variable que contiene varios elementos.",
+    "Extraer los valores e índices de los elementos de una lista.",
+    "Utilizar elementos de una lista en una función.",
+    "Evaluar la existencia de elementos dentro de una lista en Python.",
+    "Crear soluciones interactivas que simulen procesos de autenticación en aplicaciones reales.",
+    "Iterar sobre listas y realizar comparaciones entre sus elementos."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Introducción corta a Python y repaso de variables y operaciones básicas. Trabajo en parejas desarrollando actividades de emparejamiento de funciones y análisis de códigos para depuración y resolución de un reto inicial (calculadora de pesos o conversor)."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Concepto de listas e índices",
+      "desarrollo": "Trabajo con listas mediante actividades desconectadas basadas en la vida cotidiana. Se aborda el concepto de índice y valor, completando listas en el tablero y creando nombres de historias utilizando dados."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Listas unidimensionales y funciones básicas",
+      "desarrollo": "Uso de listas unidimensionales en Python y funciones básicas para añadir, eliminar, insertar y acceder a elementos mediante índices positivos y negativos, así como el uso de len() y resolución de un sistema de actividades extracurriculares."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Validación de elementos y autenticación",
+      "desarrollo": "Uso de la función 'in' para validar la existencia de elementos en una lista y desarrollo de una solución interactiva que simule procesos de autenticación de usuarios con listas y estructuras condicionales."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Iteración sobre listas y resolución de retos aplicados",
+      "desarrollo": "Práctica de la iteración sobre listas para recorrer elementos y realizar comparaciones, aplicado a la automatización de un inventario en una tienda de mascotas y retos opcionales de análisis de datos o meteorología."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con Matemáticas: operaciones básicas en el manejo de listas, uso de índices y relaciones entre conjuntos de datos como tablas o listas.",
+    "Conexión con Ciencias Naturales: diseño de sistemas para clasificar datos, iterar sobre listas o validar elementos para organizar información y análisis de datos científicos.",
+    "Glosario incluido: Indentación, Sintaxis, Lista, Estructura de datos e Iterar.",
+    "Materiales requeridos: Dispositivos con acceso a Internet o Anaconda instalado, y diversos anexos con guías de programación y ejercicios impresos.",
+    "Obra bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional, impulsada por el Ministerio TIC, British Council y Colombia Programa."
+  ]
+}

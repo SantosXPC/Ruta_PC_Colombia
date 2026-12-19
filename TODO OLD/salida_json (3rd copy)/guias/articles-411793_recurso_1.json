@@ -1,0 +1,164 @@
+{
+  "guia_id": "8.2",
+  "archivo_pdf": "articles-411793_recurso_1.pdf",
+  "isbn": "978-628-7935-00-6",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 8°",
+  "grado_numerico": 8,
+  "guia": "Guía 2",
+  "guia_numerico": 2,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Llegar más rápido",
+  "identificacion_de-los_aprendizajes": [
+    "LPD",
+    "PD",
+    "CF"
+  ],
+  "ejes_tematicos": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Noción de binario",
+      "nivel": "N0",
+      "subtema_canonico": "binario"
+    },
+    {
+      "tema": "Arreglos, grafos",
+      "nivel": "N1",
+      "subtema_canonico": "arreglos_listas"
+    },
+    {
+      "tema": "Variables",
+      "nivel": "N1",
+      "subtema_canonico": "variables_operaciones"
+    },
+    {
+      "tema": "Funciones",
+      "nivel": "N1",
+      "subtema_canonico": "funciones"
+    },
+    {
+      "tema": "Estadística básica",
+      "nivel": "N0",
+      "subtema_canonico": "datos_estadistica"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "8.1",
+        "grado": "Grado 8°",
+        "titulo": "Helicóptero marciano"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "8.3",
+        "grado": "Grado 8°",
+        "titulo": "Interactuando con el medio"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "7.2",
+            "grado": "Grado 7°",
+            "titulo_guia": "Arreglos que ayudan",
+            "tema_origen": "Arreglos",
+            "nivel_origen": "N0",
+            "tema_destino": "Arreglos, grafos",
+            "nivel_destino": "N1",
+            "subtema_canonico": "arreglos_listas",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "6.1",
+            "grado": "Grado 6°",
+            "titulo_guia": "Certeza en la incertidumbre",
+            "tema_origen": "Variables aleatorias",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "6.3",
+            "grado": "Grado 6°",
+            "titulo_guia": "Invernaderos",
+            "tema_origen": "Variables en micro:bit",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "6.3",
+            "grado": "Grado 6°",
+            "titulo_guia": "Invernaderos",
+            "tema_origen": "Operaciones entre variables",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "6.2",
+            "grado": "Grado 6°",
+            "titulo_guia": "¿Cómo se propagan los virus?",
+            "tema_origen": "Funciones",
+            "nivel_origen": "N0",
+            "tema_destino": "Funciones",
+            "nivel_destino": "N1",
+            "subtema_canonico": "funciones",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ],
+        "siguientes": [
+          {
+            "guia_id": "9.5",
+            "grado": "Grado 9°",
+            "titulo_guia": "Juegos en Python",
+            "tema_origen": "Variables",
+            "nivel_origen": "N1",
+            "tema_destino": "Variables",
+            "nivel_destino": "N2",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N1 -> N2"
+          },
+          {
+            "guia_id": "9.2",
+            "grado": "Grado 9°",
+            "titulo_guia": "Datos en todas partes",
+            "tema_origen": "Estadística básica",
+            "nivel_origen": "N0",
+            "tema_destino": "Datos",
+            "nivel_destino": "N1",
+            "subtema_canonico": "datos_estadistica",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "9.3",
+            "grado": "Grado 9°",
+            "titulo_guia": "Modelando y simulando la naturaleza",
+            "tema_origen": "Estadística básica",
+            "nivel_origen": "N0",
+            "tema_destino": "Información en línea",
+            "nivel_destino": "N1",
+            "subtema_canonico": "datos_estadistica",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ]
+      }
+    }
+  ]
+}

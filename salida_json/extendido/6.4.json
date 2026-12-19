@@ -1,0 +1,62 @@
+{
+  "codigo": "6.4",
+  "titulo": "Congélate",
+  "saberes_previos_requeridos": [
+    "Uso del lenguaje de programación en bloques Scratch introducido en la Guía 1 de grado 4°",
+    "Trabajo previo con simulación de un virus cuyo código puede ser de utilidad, visto en la Guía 2 de grado 6°",
+    "Creación de objetos, clonación de objetos, fijar posiciones iniciales y movimientos aleatorios",
+    "Rebote en los bordes, cambio de color al tocar a otro personaje y uso de funciones"
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo enfocadas en aprender sobre variables booleanas, proposiciones lógicas, lógica booleana y el uso de condicionales en un programa. Se alterna entre actividades desconectadas y conectadas utilizando herramientas como MakeCode y Scratch para resolver el reto de programar una versión del tradicional juego de la lleva congelada.",
+  "aprendizajes": [
+    "Usar condicionales y bucles para controlar la ejecución de instrucciones",
+    "Utilizar condicionales para evaluar variables",
+    "Valorar proposiciones lógicas con al menos un conector",
+    "Utilizar funciones con parámetros",
+    "Seguir algoritmos que incluyan condicionales compuestos",
+    "Resolver expresiones lógicas con condicionales compuestos que usen los operadores Y, O, NO",
+    "Cambiar el disfraz de los objetos en Scratch en función de su posición en el escenario",
+    "Usar funciones cuando se requiere utilizar el mismo código más de una vez",
+    "Programar objetos que tienen el mismo comportamiento como clones",
+    "Utilizar los disfraces de los objetos como estados y asociar acciones a cada estado",
+    "Implementar funciones para la programación de condicionales e interacciones considerando estado, posición y tiempo"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Desarrollo de una actividad desconectada para aprender a utilizar proposiciones sencillas de lógica booleana mediante un juego de cartas y diagramas de flujo."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Uso de un juego de mesa para practicar la utilización de proposiciones lógicas y condicionales compuestos con los operadores Y, O, NO, seguido de la implementación de códigos en MakeCode."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Repaso del uso de Scratch para cambiar el comportamiento de los personajes que se mueven aleatoriamente cuando pasan por ciertas zonas del escenario (simulando mimetismo animal)."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Inicio de la resolución del reto de la guía programando una versión sencilla del juego de la lleva congelada utilizando estados y funciones con parámetros."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Resolución del reto planteado para la guía usando los conocimientos adquiridos en las sesiones anteriores para completar la simulación de la lleva congelada en Scratch."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (lógica matemática), Lenguaje y Ciencias Sociales (verificación de afirmaciones lógicas, filosofía y argumentación)",
+    "Glosario incluido con conceptos como condicional compuesto, operadores lógicos (Y, O, NO), valor booleano, inicializar variables, tabla de verdad, parámetro, clonar y plano cartesiano",
+    "Materiales requeridos: baraja de cartas de póker, dados, fichas de parqués, copias de anexos de diagramas de flujo y tarjetas, y dispositivos con acceso a Scratch y MakeCode",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional, desarrollada por el Ministerio TIC, British Council, ACOFI y la British Computer Society (BCS)"
+  ]
+}

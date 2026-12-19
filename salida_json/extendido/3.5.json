@@ -1,0 +1,62 @@
+{
+  "codigo": "3.5",
+  "titulo": "¡Estamos seguros!",
+  "saberes_previos_requeridos": [
+    "Comprender el concepto básico de compartir información.",
+    "Reconocer dispositivos tecnológicos cotidianos (celulares, computadores, tabletas).",
+    "Familiaridad básica con conceptos de seguridad en el entorno físico (como candados y llaves)."
+  ],
+  "resumen_de_la_guia": "En esta guía de 6 sesiones, los estudiantes de tercer grado comprenden la importancia de la seguridad en línea, la comparación entre candados físicos y digitales, el concepto de privacidad y su relevancia en el mundo digital, la importancia de las contraseñas seguras y la práctica en su creación, la huella o rastro digital, y las maneras de proteger la privacidad frente a riesgos virtuales como el phishing y el robo de identidad.",
+  "aprendizajes": [
+    "Definir y explicar el concepto de privacidad, identificando su relevancia en el contexto de la vida digital.",
+    "Identificar maneras de proteger la privacidad en Internet, incluyendo el uso de contraseñas seguras y la comprensión de la importancia de mantener la información personal segura.",
+    "Reconocer ejemplos de información privada y diferenciar qué información se puede compartir en línea.",
+    "Explicar que la información compartida en línea deja una huella digital o rastro.",
+    "Identificar riesgos asociados con la falta de privacidad y protección contra el robo de identidad."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada / Conectada",
+      "enfoque": "Seguridad en el mundo digital y ética de la información",
+      "desarrollo": "Se introduce el concepto de candados físicos y digitales, estableciendo que sirven para proteger cosas valiosas e información. Se realiza una actividad en grupos utilizando escenarios hipotéticos (Anexo 1.1) para discutir qué sucedería si se robara una contraseña. Finalmente, los estudiantes dibujan candados y completan el Anexo 1.2."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Privacidad y contraseñas seguras",
+      "desarrollo": "Se reflexiona sobre qué es la privacidad y qué datos se consideran privados. Se juega a 'aprobado y no aprobado' para identificar información que se puede compartir y la que no. Se introducen los conceptos de contraseña segura y se utiliza el Anexo 2.1 para crear contraseñas para personajes históricos o famosos y evaluarlas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada / Conectada (video)",
+      "enfoque": "Huella digital e identidad digital",
+      "desarrollo": "Se explica el concepto de huella o rastro digital a partir de un video y ejemplos prácticos. Los estudiantes participan como detectives siguiendo pistas en el aula (Anexo 3.1) para identificar qué información compartieron dos personajes (Brazos y Corazón) y reflexionan sobre la permanencia de la información en línea (Anexos 3.2, 3.3 y 3.4)."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada / Conectada",
+      "enfoque": "Privacidad en la era digital y resolución de riesgos",
+      "desarrollo": "Se profundiza en el derecho a controlar la información personal. Se realiza un juego de roles con los 'Escenarios de privacidad' (Anexo 4.1) donde los equipos evalúan situaciones de riesgo y deciden cómo actuar. Se concluye con una sopa de letras interactiva o impresa sobre privacidad (Anexo 4.2)."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Protección contra phishing y robo de identidad",
+      "desarrollo": "Se analiza una situación hipotética sobre correos sospechosos que ofrecen premios en videojuegos (phishing). Los estudiantes actúan como detectives evaluando una lista de chequeo (Anexo 5.1) para determinar qué acciones son seguras frente a intentos de fraude y robo de datos personales."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación y recapitulación",
+      "desarrollo": "Se repasan los conceptos aprendidos utilizando el gráfico de anclaje de la guía. Los estudiantes resuelven de forma individual una evaluación de cierre (Anexo 6.1) simulando ser detectives de la privacidad ante casos de publicaciones públicas de ubicación y contraseñas débiles."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ciencias Sociales (reflexión sobre convivencia digital, relaciones sociales y construcción de comunidades).",
+    "Glosario incluido: Contraseña, Huella o rastro digital, Privacidad.",
+    "Materiales requeridos: Cartulina, cinta adhesiva, marcadores, dispositivos tecnológicos opcionales para sopas de letras o videos, y los anexos imprimibles correspondientes a cada sesión.",
+    "Autoría institucional: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, British Computer Society (BCS) y ACOFI bajo Colombia Programa.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional (CC BY-NC 4.0)."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "codigo": "9.6",
+  "titulo": "Evaluación y proyectos",
+  "saberes_previos_requeridos": [
+    "Revisar la guía 6 de grado 5, sesiones 2 a 4, donde se explica lo que implica estructurar un problema y organizar su solución en el marco de un proyecto."
+  ],
+  "resumen_de_la_guia": "En esta guía se incluye un enlace a un video que presenta la entrevista a una persona destacada en el campo de la computación (la Dra. Ronda Zelezny-Green). Asimismo, se presenta un instrumento de evaluación (prueba de papel y lápiz y de desempeño) que permite medir la apropiación de los aprendizajes logrados con las guías de este grado. Además, se sugieren dos proyectos para que los estudiantes seleccionen uno y lo desarrollen en grupo o los usen como inspiración.",
+  "aprendizajes": [
+    "Reflexionar sobre la importancia de la participación de los diferentes grupos humanos en la computación.",
+    "Resolver pruebas propuestas sobre los aprendizajes de las guías.",
+    "Desarrollar proyectos prácticos aplicando la programación en Python y análisis de datos."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Equidad en el acceso y la participación en el mundo digital",
+      "desarrollo": "Trabajo sobre los intereses de las personas en las profesiones, realización de encuesta en el salón sobre matemáticas y computación, elaboración de diagrama de barras, observación y discusión del video de entrevista a la Dra. Ronda Zelezny-Green sobre inclusión social y participación de las mujeres."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada / Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Aplicación de una prueba de papel y lápiz individual (Anexo 2.1) para medir el nivel de aprendizaje alcanzado en las cinco guías trabajadas y una prueba de desempeño basada en un reto en Python (Anexo 2.2)."
+    },
+    {
+      "numero": "Sesiones 3",
+      "modalidad": "Conectada y Grupal",
+      "enfoque": "Lógica, programación y depuración / Proyectos",
+      "desarrollo": "Desarrollo de proyectos propuestos (Proyecto 1: Buscando evidencia sobre el impuesto rosa usando análisis de datos y gráficos; Proyecto 2: A prueba de hackers mediante un generador de contraseñas seguras en Python)."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Materiales requeridos: Anexos 1.1, 2.1, 2.2, 3.1 y 3.2.",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "Publicación desarrollada en el marco del programa Colombia Programa del Ministerio TIC y British Council con la asesoría de la British Computer Society (BCS) y ACOFI."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "codigo": "10.6",
+  "titulo": "Evaluación y proyectos",
+  "saberes_previos_requeridos": [
+    "Revisar la guía 6 de grado 5°, sesiones 2 a 4, donde se explica lo que implica estructurar un problema y organizar su solución en el marco de un proyecto."
+  ],
+  "resumen_de_la_guia": "En esta guía se incluye un enlace a un video con el docente Agustín Moreno Cañadas, experto en criptografía y seguridad de la información. Se propone una evaluación de conocimientos (prueba de papel y lápiz) y se sugieren proyectos finales para aplicar los aprendizajes logrados durante el grado 10°.",
+  "aprendizajes": [
+    "Aplicar los conocimientos de programación en Python y de análisis de datos para la resolución de problemas.",
+    "Reflexionar sobre la participación de las mujeres en áreas de ciencias de la computación.",
+    "Desarrollar proyectos asociados a los aprendizajes propuestos en las guías del grado."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Conectada / Desconectada",
+      "enfoque": "Equidad en el acceso y la participación en el mundo digital",
+      "desarrollo": "Ver una entrevista realizada al docente Agustín Moreno Cañadas, examinar hitos históricos en relación con el pensamiento computacional y analizar la participación de hombres y mujeres en la computación."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración / Prácticas de datos",
+      "desarrollo": "Presentar una prueba de papel y lápiz (Anexo 2.1) para verificar los conocimientos logrados con las guías pedagógicas del grado, seguida de la resolución y aclaración de dudas guiada por el docente."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Conectada / Desconectada",
+      "enfoque": "Lógica, programación y depuración / Prácticas de datos",
+      "desarrollo": "Desarrollar proyectos prácticos (como crear una aplicación en Python para preguntas de práctica o un escape room educativo basado en análisis de datos) propuestos en los Anexos 3.1 y 3.2, o proponer uno similar."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Glosario incluido: Criptografía.",
+    "Materiales requeridos: Anexos 1.1, 1.2, 1.3, 2.1, 3.1 y 3.2.",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "Instituciones de apoyo: Ministerio de TIC, Ministerio de Educación, British Council, British Computer Society (BCS) y ACOFI."
+  ]
+}

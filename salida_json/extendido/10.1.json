@@ -1,0 +1,53 @@
+{
+  "codigo": "10.1",
+  "titulo": "Certezas en la incertidumbre",
+  "saberes_previos_requeridos": [
+    "Comprensión de funciones matemáticas y variables",
+    "Conceptos básicos de biología sobre reproducción celular y bacterias",
+    "Manejo básico de hojas de cálculo como Excel"
+  ],
+  "resumen_de_la_guia": "La guía explora los fenómenos de naturaleza exponencial (crecimiento y decrecimiento) utilizando herramientas tecnológicas como hojas de cálculo y simuladores computacionales. Se analizan contextos biológicos, ecológicos y arqueológicos, permitiendo a los estudiantes modelar, visualizar y realizar predicciones basadas en datos reales y simulados.",
+  "aprendizajes": [
+    "Validar modelos matemáticos contra datos recolectados.",
+    "Visualizar comportamientos exponenciales y logarítmicos.",
+    "Usar simuladores para explorar fenómenos exponenciales.",
+    "Realizar predicciones y comparar contra datos."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación / Prácticas de datos",
+      "desarrollo": "Aborda el crecimiento de una población de células mediante división (fisión binaria) utilizando una hoja de cálculo en Excel para modelar el crecimiento exponencial y estimar funciones de tendencia."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación / Prácticas de datos",
+      "desarrollo": "Explora el crecimiento de agentes patógenos (bacterias E. coli y S. aureus) usando hojas de cálculo, comparando gráficas de tendencia lineal y escalas logarítmicas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación / Prácticas de datos",
+      "desarrollo": "Estudia fenómenos de decrecimiento exponencial utilizando aplicativos en línea y análisis de gráficas ante la aplicación de antibióticos."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación / Prácticas de datos",
+      "desarrollo": "Utiliza un simulador computacional (PhET de la Universidad de Colorado) para analizar la introducción de especies no nativas en un ecosistema y observar factores limitantes."
+    },
+    {
+      "numero": "Sesion 5",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación / Prácticas de datos",
+      "desarrollo": "Emplea un simulador interactivo para comprender el decaimiento radiactivo del carbono-14 aplicado a la datación arqueológica de objetos y fósiles."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ciencias Naturales (biología, fisión binaria, selección natural, física y química de isótopos radiactivos) y Matemáticas (resolución de problemas con funciones exponenciales).",
+    "Materiales requeridos: Dispositivos con acceso a hojas de cálculo (Excel) y conexión a internet para simuladores PhET.",
+    "Publicado por el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council y ACOFI bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

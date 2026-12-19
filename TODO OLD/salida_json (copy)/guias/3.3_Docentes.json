@@ -1,0 +1,110 @@
+{
+  "codigo_progresion": "3.3",
+  "isbn": "978-628-7934-38-2",
+  "licencia": "",
+  "grado": "Grado 3°",
+  "guia": "Guía 3",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Por las ramas",
+  "identificacion_de_los_aprendizajes": [],
+  "progresion_aprendizajes": {
+    "codigo": "3.3",
+    "ejes_tematicos": [
+      "Prácticas de datos"
+    ],
+    "tema_en_poster": "3.3 Por las ramas",
+    "descripcion_breve_poster": "Hacer clasiﬁcaciones; Organizar según criterios.",
+    "items_literales_poster": [
+      "Hacer clasiﬁcaciones",
+      "Organizar según criterios"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía de 6 sesiones, sus estudiantes describen objetos utilizando sus características",
+    "Sus estudiantes aprenden a hacer preguntas de sí y no para clasificar objetos, y crean sus bases de datos de ramificación",
+    "Con las actividades de esta guía se espera que sus estudiantes puedan:"
+  ],
+  "resumen_de_la_guia": "Sus estudiantes aprenden a utilizar preguntas de sí/no para encontrar un objeto en un grupo, validando si cumplen o no con una condición. También aprenden a sugerir formas de separar objetos en dos grupos, a escribir sus propias preguntas de sí/no para separar objetos en dos grupos y a crear una pregunta de sí/no relacionada con un atributo.",
+  "secuencia_de_la_guia": [
+    "Sus estudiantes continúan desarrollando su comprensión para ordenar objetos/imágenes en una estructura de base de datos ramificada o árbol. Aprenden a usar una herramienta de base de datos en línea para organizar objetos en una base de datos ramificada y crean sus propias preguntas con respuestas de sí o no. En esta sesión sus estudiantes utilizan el término “atributo” para describir objetos. En esta sesión sus estudiantes planifican de forma independiente una base de datos ramificada que identificará diferentes tipos de dinosaurios. Sus estudiantes organizan las preguntas y los objetos en una estructura de árbol, antes de probar la estructura. En esta sesión se invita a sus estudiantes a realizar una"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 40% de avance de la sesión ¿Cuándo desayunas? ¿Cómo llegas a la escuela cada mañana? ¿Está lloviendo? ¿Cuál es tu comida favorita? ¿Es un loro un pájaro? ¿Las paredes del aula son rosadas? ¿Qué hay de diferente en cada respuesta? ¿Cuál es tu comida favorita? ¿Está lloviendo? Déles tiempo para debatir la pregunta. Explique a sus estudiantes que algunas preguntas requieren diferentes tipos de respuestas. Ahora, escriba la siguiente pregunta en el tablero: Luego de permitir algunas respuestas, explique que algunas preguntas necesitan respuestas más largas. Esto significa que se puede dar una opinión o añadir más detalles a la respuesta. Otras preguntas son objetivas y solo necesitan una respuesta de sí o no, como la siguiente pregunta: Luego, pregunte: Sesión 1Grado 3º Guía 3 Docentes 11 Finalmente, explique a sus estudiantes que durante esta clase aprenderán a utilizar preguntas de sí/no para encontrar un objeto en un grupo, así como sugerir formas de separar objetos en dos grupos, escribir sus propias preguntas de sí/no para separar objetos en dos grupos y crear una pregunta de sí/no relacionada con un atributo. Vuelva a las preguntas iniciales y pida a sus estudiantes que clasifiquen cuáles se pueden responder con sí o con no. Solicite a sus estudiantes que den algunos ejemplos de preguntas que se respondan con sí o no. En caso de que formulen preguntas compuestas como ¿hoy es lunes o martes? o ¿está lloviendo o está nublado?, debe explicarles que responder “sí” no nos da mucha información. Pídales que reformulen sus preguntas dividiéndolas en dos: ¿es lunes?, ¿es martes?, ¿está lloviendo?, ¿está nublado? Muestre a sus estudiantes una colección de objetos como la de",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 40% de avance de la sesión ¿Cuándo desayunas? ¿Cómo llegas a la escuela cada mañana? ¿Está lloviendo? ¿Cuál es tu comida favorita? ¿Es un loro un pájaro? ¿Las paredes del aula son rosadas? ¿Qué hay de diferente en cada respuesta? ¿Cuál es tu comida favorita? ¿Está lloviendo? Déles tiempo para debatir la pregunta. Explique a los estudiantes que algunas preguntas requieren diferentes tipos de respuestas. Ahora, escriba la siguiente pregunta en el tablero: Luego de permitir algunas respuestas, explique que algunas preguntas necesitan respuestas más largas. Esto significa que se puede dar una opinión o añadir más detalles a la respuesta. Otras preguntas son objetivas y solo necesitan una respuesta de sí o no, como la siguiente pregunta: Luego, pregunte: Sesión 1Grado 3º Guía 3 Docentes 11 Finalmente, explique a los estudiantes que durante esta clase aprenderán a utilizar preguntas de sí/no para encontrar un objeto en un grupo, así como sugerir formas de separar objetos en dos grupos, escribir sus propias preguntas de sí/no para separar objetos en dos grupos y crear una pregunta de sí/no relacionada con un atributo. Vuelva a las preguntas iniciales y pida a los estudiantes que clasifiquen cuáles se pueden responder con sí o con no. Solicite a los estudiantes que den algunos ejemplos de preguntas que se respondan con sí o no. En caso de que formulen preguntas compuestas como ¿hoy es lunes o martes? o ¿está lloviendo o está nublado?, debe explicarles que responder “sí” no nos da mucha información. Pídales que reformulen sus preguntas dividiéndolas en dos: ¿es lunes?, ¿es martes?, ¿está lloviendo?, ¿está nublado? Muestre a los estudiantes una colección de objetos como la de",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. 5 Grado 3º Guía 3 Docentes Aprendizajes de la guía En esta guía de 6 sesiones, sus estudiantes describen objetos utilizando sus características. Sus estudiantes aprenden a hacer preguntas de sí y no para clasificar objetos, y crean sus bases de datos de ramificación. Con las actividades de esta guía se espera que sus estudiantes puedan: Resumen de la guía Sus estudiantes aprenden a utilizar preguntas de sí/no para encontrar un objeto en un grupo, validando si cumplen o no con una condición. También aprenden a sugerir formas de separar objetos en dos grupos, a escribir sus propias preguntas de sí/no para separar objetos en dos grupos y a crear una pregunta de sí/no relacionada con un atributo.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. 5 Grado 3º Guía 3 Docentes Aprendizajes de la guía En esta guía de 6 sesiones, los estudiantes describen objetos utilizando sus características. los estudiantes aprenden a hacer preguntas de sí y no para clasificar objetos, y crean sus bases de datos de ramificación. Con las actividades de esta guía se espera que los estudiantes puedan: Resumen de la guía los estudiantes aprenden a utilizar preguntas de sí/no para encontrar un objeto en un grupo, validando si cumplen o no con una condición. También aprenden a sugerir formas de separar objetos en dos grupos, a escribir sus propias preguntas de sí/no para separar objetos en dos grupos y a crear una pregunta de sí/no relacionada con un atributo.",
+  "nota": "para quien enseña: la actividad es completamente libre y sus estudiantes deberán escoger los seis objetos o dibujos que deseen. Este es únicamente un ejemplo de cómo se debe ver el producto final, con un solo objeto al final de cada rama. ¿Es amarillo? ¿Tiene cuernos? ¿Tiene alas? ¿Tiene brazos? ¿Tiene dos ojos? SÍ SÍ SÍ NO NO NO NOSÍ NOSÍ Anexos Grado 3 - Guía 3 AlosaurioAnquilosaurio DilofosaurioDimetrodonDimetrodonEurhinosaurus Ceratosaurusv Gallimimus Apatosaurio EstegosaurioTyrannosaurus Espinosaurio Pterodactyl Pteranodon Plesiosaurio TriceratopsVelociraptor Anexos Grado 3 - Guía 3 AlosaurioAnquilosaurio DilofosaurioDimetrodonDimetrodonEurhinosaurus Ceratosaurusv Gallimimus Apatosaurio EstegosaurioTyrannosaurus Espinosaurio Pterodactyl Pteranodon Plesiosaurio TriceratopsVelociraptor Anexos Grado 3 - Guía 3 AlosaurioAnquilosaurio DilofosaurioDimetrodonDimetrodonEurhinosaurus Ceratosaurusv Gallimimus Apatosaurio EstegosaurioTyrannosaurus Espinosaurio Pterodactyl Pteranodon Plesiosaurio TriceratopsVelociraptor Anexos Grado 3 - Guía 3 AlosaurioAnquilosaurio DilofosaurioDimetrodonDimetrodonEurhinosaurus Ceratosaurusv Gallimimus Apatosaurio EstegosaurioTyrannosaurus Espinosaurio Pterodactyl Pteranodon Plesiosaurio TriceratopsVelociraptor Anexos Grado 3 - Guía 3 AlosaurioAnquilosaurio DilofosaurioDimetrodonDimetrodonEurhinosaurus Ceratosaurusv Gallimimus Apatosaurio EstegosaurioTyrannosaurus Espinosaurio Pterodactyl Pteranodon Plesiosaurio TriceratopsVelociraptor Anexos Grado 3 - Guía 3 AlosaurioAnquilosaurio DilofosaurioDimetrodonDimetrodonEurhinosaurus Ceratosaurusv Gallimimus Apatosaurio EstegosaurioTyrannosaurus Espinosaurio Pterodactyl Pteranodon Plesiosaurio TriceratopsVelociraptor AnexosGrado 3º Guía 3 Docentes 59 Apoya:",
+  "evaluacion": "Se proponen cuatro herramientas para apoyarle en la evaluación de sus estudiantes: Al comienzo de este documento se mencionan los aprendizajes que enmarcan el trabajo en esta guía, bajo el título de “Aprendizajes de la guía”. Cada sesión comienza con la indicación de los aprendizajes esperados. Estos aprendizajes se encuentran en la sección “Aprendizajes esperados”.",
+  "preparacion_de_materiales_y_actividades": "8 Grado 3º Guía 3 Docentes Alrededor de las sesiones se podrá identificar una vinculación con otras áreas. A continuación, se presentan algunos puntos de relación con otras áreas: Conexión con otras áreas Ciencias Naturales Se pueden hacer conexiones con las Ciencias Naturales, ya que el conocimiento adquirido les ayudará a realizar y comprender clasificaciones en esta área. Matemáticas La habilidad de clasificar objetos y datos se relaciona directamente con conceptos matemáticos como conjuntos, categorías y patrones. Sus estudiantes pueden aplicar la lógica matemática al crear bases de datos para organizar información. Esta guía es un recurso que busca facilitar la labor de quienes enseñan pensamiento computacional. No pretenden ser una propuesta curricular completa. Para su uso requieren la adaptación y mediación pedagógica de quien enseña, teniendo en cuenta el contexto y las particularidades de sus estudiantes, así como el currículo institucional definido. La guía pedagógica y el currículo Grado 3º Guía 3 Docentes 9 Reconocer que se pueden usar preguntas de sí y no para clasificar y organizar datos. Recopilar datos con preguntas y respuestas de sí/no. Agrupar de dos maneras objetos separados por un atributo. Anexo 1.1. Anexo 1.2. Aprendizajes esperados Duración sugerida 40% 40% 20% 1Sesión Material para la sesión Guía 3Grado 3º Material por grupo: Material por estudiante: Con las actividades de esta sesión se espera que sus estudiantes progresen en: Antes de dar a conocer los aprendizajes esperados de esta sesión, escriba en el tablero las siguientes preguntas: Organice a sus estudiantes en parejas y pídales que, por turnos, se hagan las preguntas y las respondan. Anímelos a pensar detenidamente en las respuestas de cada pregunta y anote las respuestas de sus estudiantes. Lo que sabemos, lo que debemos saber Esta sección corresponde al 40% de avance de la sesión ¿Cuándo desayunas? ¿Cómo llegas a la escuela cada mañana? ¿Está lloviendo? ¿Cuál es tu comida favorita? ¿Es un loro un pájaro? ¿Las paredes del aula son rosadas? ¿Qué hay de diferente en cada respuesta? ¿Cuál es tu comida favorita? ¿Está lloviendo? Déles tiempo para debatir la pregunta. Explique a sus estudiantes que algunas preguntas requieren diferentes tipos de respuestas. Ahora, escriba la siguiente pregunta en el tablero: Luego de permitir algunas respuestas, explique que algunas preguntas necesitan respuestas más largas. Esto significa que se puede dar una opinión o añadir más detalles a la respuesta. Otras preguntas son objetivas y solo necesitan una respuesta de sí o no, como la siguiente pregunta: Luego, pregunte:",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [
+    "Invite a sus estudiantes a observar la Figura 1. Pida a sus estudiantes utilizar la base de datos de ramificación, individualmente o en parejas, para identificar una oruga, una mariquita y un caracol. Puede ayudarlos a encontrar la ruta para"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "resumen": "Sus estudiantes continúan desarrollando su comprensión para ordenar objetos/imágenes en una estructura de base de datos ramificada o árbol. Aprenden a usar una herramienta de base de datos en línea para organizar objetos en una base de datos ramificada y crean sus propias preguntas con respuestas de sí o no. En esta sesión sus estudiantes utilizan el término “atributo” para describir objetos. En esta sesión sus estudiantes planifican de forma independiente una base de datos ramificada que identificará diferentes tipos de dinosaurios. Sus estudiantes organizan las preguntas y los objetos en una estructura de árbol, antes de probar la estructura. En esta sesión se invita a sus estudiantes a realizar una",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en:"
+        ],
+        "material_por_grupo": [],
+        "material_por_estudiante": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Antes de dar a conocer los aprendizajes esperados de esta sesión, escriba en el tablero las siguientes preguntas: Organice a sus estudiantes en parejas y pídales que, por turnos, se hagan las preguntas y las respondan",
+          "Anímelos a pensar detenidamente en las respuestas de cada pregunta y anote las respuestas de sus estudiantes."
+        ]
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 3.1",
+        "Anexo 3.2",
+        "Anexo 3.3",
+        "Anexo 4.1",
+        "Anexo 4.2"
+      ]
+    }
+  ]
+}

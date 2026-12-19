@@ -1,0 +1,66 @@
+{
+  "codigo": "8.5",
+  "titulo": "Asistente virtual",
+  "saberes_previos_requeridos": [
+    "Aprendizajes iniciales sobre el uso de Scratch abordados en la Guía 2 de grado 6°"
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones orientadas a aprender a crear un asistente virtual en Scratch. Se comienza implementando con programación tradicional para ver sus limitaciones. Luego se procede a entrenar y validar un modelo de Inteligencia Artificial de reconocimiento de texto por medio de aprendizaje automático supervisado. Finalmente, el modelo de IA se implementa en Scratch incluyendo umbrales de acción.",
+  "aprendizajes": [
+    "Explicar las diferencias entre la programación tradicional y la de la IA",
+    "Explicar un proceso de desarrollo de una aplicación de IA",
+    "Reconocer la computación como un campo que se ha beneficiado de la diversidad y la colaboración",
+    "Explicar usos de la IA en la vida cotidiana",
+    "Identificar los límites de la programación tradicional en cuanto a la comprensión del lenguaje natural",
+    "Refinar la toma de decisiones de un programa mediante la integración de condicionales con operadores booleanos",
+    "Crear y utilizar listas en Scratch",
+    "Plantear soluciones con programación tradicional que incrementen un poco la comprensión del lenguaje natural por parte de un código",
+    "Identificar patrones en números y en texto",
+    "Entrenar una IA mediante aprendizaje automático supervisado para que reconozca texto",
+    "Comparar las diferencias entre el aprendizaje automático y la programación tradicional",
+    "Explicar la relación entre los componentes de una IA de aprendizaje automático y la creación de un modelo",
+    "Explicar en qué consisten las etapas de entrenamiento y validación de un modelo de IA",
+    "Explicar cómo el desarrollo de la IA se beneficia de la participación de personas con perspectivas diferentes",
+    "Explicar la confianza de un modelo de IA",
+    "Justificar la utilización de umbrales de acción en un modelo de IA",
+    "Entrenar un modelo de IA y desarrollar un asistente virtual de Scratch que incorpore el modelo entrenado"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración / Inteligencia artificial",
+      "desarrollo": "Presentación de los asistentes virtuales y programación de un asistente virtual en Scratch usando programación tradicional."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración / Inteligencia artificial",
+      "desarrollo": "Mejora del asistente virtual permitiéndole reconocer variaciones de las instrucciones mediante listas y programación tradicional."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Inteligencia artificial / Prácticas de datos",
+      "desarrollo": "Identificación de patrones como introducción al aprendizaje automático y entrenamiento de un modelo por medio de aprendizaje automático supervisado de reconocimiento de texto."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Inteligencia artificial / Equidad en el acceso y la participación",
+      "desarrollo": "Abordaje de los componentes de una IA con aprendizaje automático y etapas de desarrollo. Entrenamiento y validación de modelos con IA colaborativa."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Inteligencia artificial / Lógica y programación",
+      "desarrollo": "Presentación de la confianza del modelo y umbrales de acción para agregarlos al modelo de IA e implementarlo finalmente en un asistente virtual en Scratch."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ética y Valores (valorar la diversidad, impacto de acciones) y Ciencias Sociales (cambios socioculturales motivados por la tecnología).",
+    "Glosario incluido con conceptos clave como asistente virtual, operador booleano, aprendizaje automático, patrón, aprendizaje automático supervisado, modelo, validación, IA colaborativa, confianza del modelo y umbral de acción.",
+    "Materiales requeridos por grupo: Dispositivos con acceso a Internet y a Scratch, además de archivos base y anexos descargables.",
+    "Autoría: Alex González Jurado, Arlet Orozco Marbello, Harry Luque Camargo, Isabella Estrada Reyes, Lucio Chávez Mariño, Margarita Gómez Sarmiento, Mariana Arboleda Flórez, Mauricio Duque Escobar, Paola González Valcárcel, Rafael Amador Rodríguez, Rocío Cardona Gómez, Saray Piñerez Zambrano, Yimzay Molina Ramo.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

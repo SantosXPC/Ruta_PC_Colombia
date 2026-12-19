@@ -1,0 +1,152 @@
+{
+  "guia_id": "9.0",
+  "archivo_pdf": "articles-411798_recurso_1.pdf",
+  "isbn": "978-628-7935-08-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 9°",
+  "grado_numerico": 9,
+  "guia": "Guía 0",
+  "guia_numerico": 0,
+  "tipo_guia": "introductoria",
+  "perfil": "Docente",
+  "titulo": "Guía introductoria a la colección de grado 9°",
+  "configuracion_curso": {
+    "clases_estimadas_anio": 30,
+    "duracion_sesion_horas": {
+      "min": 1,
+      "max": 2
+    },
+    "enfoque_pedagogico": "Instrucción explícita",
+    "estructura_sesion_estandar": [
+      {
+        "momento": "Inicio",
+        "etiqueta": "Lo que sabemos, lo que debemos saber",
+        "porcentaje_tiempo": 40
+      },
+      {
+        "momento": "Desarrollo",
+        "etiqueta": "Manos a la obra (desconectada / conectada / para ir más lejos)",
+        "porcentaje_tiempo": 40
+      },
+      {
+        "momento": "Cierre",
+        "etiqueta": "Antes de irnos",
+        "porcentaje_tiempo": 20
+      }
+    ],
+    "modalidades_uso": [
+      {
+        "id": 1,
+        "descripcion": "Como apoyo a la planeación de las sesiones de enseñanza y aprendizaje en pensamiento computacional. Sus estudiantes reciben únicamente los anexos de trabajo de la sesión."
+      },
+      {
+        "id": 2,
+        "descripcion": "Sus estudiantes reciben, además de los anexos, copia de las instrucciones de la sesión, para facilitarles seguir la enseñanza que usted está orientando."
+      },
+      {
+        "id": 3,
+        "descripcion": "Al igual que en la modalidad anterior, en esta tercera modalidad sus estudiantes reciben tanto la descripción de la sesión como los anexos. El trabajo se da de una forma más independiente, en la cual su rol docente se orienta más a los grupos de estudiantes que requieren un apoyo adicional, en el marco de una estrategia de diferenciación e inclusión. Esta modalidad presenta dos ventajas: quienes p"
+      }
+    ]
+  },
+  "guias_vinculadas": [
+    {
+      "guia_id": "9.5",
+      "titulo_guia_0": "A B C D",
+      "sesiones": null,
+      "resumen": "1 2 3 4 A A A A B B B B C C C C D D D D 8",
+      "ajustes_inclusion": [],
+      "clave_respuesta_anexo_e": []
+    },
+    {
+      "guia_id": "9.9",
+      "titulo_guia_0": "6 A B C D",
+      "sesiones": null,
+      "resumen": "7 A B C D A B C D A B C D Guía 0 DocentesGrado 9º 41 Anexo guía 2. Gráficos para interpretar – Para ser distribuido por la o el docente A continuación, se presentan algunos gráficos de fuentes reales y confiables. Recorte cada gráfico y entregue dos por grupo. Los temas son variados, procure que cada grupo analice dos tipos de gráficos diferentes y de temas diferentes. Total Nacional Distribución de la población por sexo 2018 Fuente: DANE, Dirección de Censos y Demografía. 2018 Hombres Mujeres 4",
+      "ajustes_inclusion": [],
+      "clave_respuesta_anexo_e": []
+    },
+    {
+      "guia_id": "9.8",
+      "titulo_guia_0": "10 14120 2 4 6",
+      "sesiones": null,
+      "resumen": "Grado 9º Guía 0 Docentes 48 Apoya:",
+      "ajustes_inclusion": [],
+      "clave_respuesta_anexo_e": []
+    }
+  ],
+  "apoyos_aula": {
+    "roles_equipo_sugeridos": {
+      "opcion_1": [
+        {
+          "rol": "Coordinador(a)",
+          "funcion": "Asegurar que cada integrante trabaje y termine en el tiempo asignado"
+        },
+        {
+          "rol": "Administrador(a) de recursos",
+          "funcion": "Encargarse del material utilizado"
+        },
+        {
+          "rol": "Secretario(a)",
+          "funcion": "Tomar notas (opcional en parejas)"
+        }
+      ],
+      "opcion_2_programacion_pares": [
+        {
+          "rol": "Navegante",
+          "funcion": "Indicar en voz alta el orden de instrucciones/bloques sin interactuar con el dispositivo"
+        },
+        {
+          "rol": "Piloto(a)",
+          "funcion": "Programar según la secuencia indicada y depurar en equipo"
+        }
+      ]
+    },
+    "estrategia_diferenciacion": {
+      "metodo": "RTI",
+      "descripcion": "Lección base sintonizada con el 70%–90% del grupo seguida de acompañamiento cercano a subgrupos con dificultades."
+    },
+    "cierre_brechas_genero": [
+      "Contextualizar la computación en la vida cotidiana",
+      "Promover autoeficacia y andamiar el aprendizaje",
+      "Gestionar grupos y promover el aprendizaje entre pares",
+      "Participación equitativa (ej. palitos al azar) y cooperación sobre competencia",
+      "Equilibrar uso de recursos tecnológicos y romper estereotipos STEM"
+    ],
+    "adaptaciones_inclusion_generales": []
+  },
+  "anexo_b_aprendizajes_esperados": [],
+  "evaluacion_y_anexos": {
+    "anexos_disponibles": [
+      {
+        "codigo": "Anexo A",
+        "nombre": "Matriz con criterios de evaluación",
+        "tipo": "rubrica_evaluacion"
+      },
+      {
+        "codigo": "Anexo B",
+        "nombre": "Aprendizajes propuestos para el grado",
+        "tipo": "matriz_aprendizajes"
+      },
+      {
+        "codigo": "Anexo C",
+        "nombre": "Progresión de aprendizajes entre grados",
+        "tipo": "progresion_entre_grados"
+      },
+      {
+        "codigo": "Anexo D",
+        "nombre": "Tecnologías computacionales utilizadas",
+        "tipo": "herramientas_digitales"
+      },
+      {
+        "codigo": "Anexo E",
+        "nombre": "Respuestas al cuestionario evaluativo",
+        "tipo": "general"
+      }
+    ]
+  },
+  "ejes_tematicos_grado": [
+    "CF",
+    "IA"
+  ]
+}

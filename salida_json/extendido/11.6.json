@@ -1,0 +1,40 @@
+{
+  "codigo": "11.6",
+  "titulo": "Evaluación y proyectos",
+  "saberes_previos_requeridos": [
+    "Hacer un repaso sobre lo que implica estructurar un problema y organizar su solución en el marco de un proyecto (se sugiere utilizar la guía 6 de grado 5°, sesiones 2 a 4)."
+  ],
+  "resumen_de_la_guia": "Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido en las guías de grado 11°. Además, se conocerá, a través de una entrevista, a una persona que trabaja en computación, se realizará una prueba de papel y lápiz, y se propondrá el desarrollo de proyectos prácticos.",
+  "aprendizajes": [
+    "Utilizar los aprendizajes logrados hasta ahora para resolver un proyecto.",
+    "Una reflexión sobre la participación de las mujeres en áreas de ciencias de la computación.",
+    "Conocer el rol de algunas personas en la historia y en la actualidad en el desarrollo del pensamiento computacional.",
+    "Presentar una prueba de papel y lápiz para verificar los conocimientos logrados.",
+    "Desarrollar alguno de los proyectos propuestos relacionados con los aprendizajes abordados en el grado."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada / Desconectada",
+      "enfoque": "Historia de la computación y referentes femeninos en STEM",
+      "desarrollo": "Organizarse en grupos para examinar hitos históricos de la computación mediante los Anexos 1.1 y 1.2, respondiendo preguntas de consenso. Visualización de la entrevista a Bella Sandoval (Anexo 1.3), trabajo individual de comprensión, discusión grupal y puesta en común sobre impacto y reflexión del contenido."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Individual / Colaborativa",
+      "enfoque": "Evaluación de conocimientos",
+      "desarrollo": "Realización individual de una prueba de conocimientos básicos en papel y lápiz (Anexo 2.1) para medir el nivel de aprendizaje alcanzado en las guías trabajadas. Posteriormente, trabajo colaborativo con compañeros para resolver la prueba y consolidar aprendizajes."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Grupal",
+      "enfoque": "Desarrollo de proyectos",
+      "desarrollo": "Desarrollo en grupo de uno de los proyectos sugeridos (Proyecto 1: Sube o baja, o Proyecto 2: En búsqueda de la inteligencia artificial) o uno propuesto por el docente, extendido por varias sesiones, culminando con la socialización de resultados."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Materiales requeridos: Anexos 1.1 a 3.2, dispositivo con acceso a internet, hoja en blanco y lápiz.",
+    "Autoría: Ministerio de Tecnologías de la Información y las Comunicaciones, British Council Colombia, Asociación Colombiana de Facultades de Ingeniería (ACOFI) y British Computer Society (BCS).",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

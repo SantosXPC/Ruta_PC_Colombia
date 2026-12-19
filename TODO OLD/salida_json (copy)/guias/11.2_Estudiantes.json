@@ -1,0 +1,125 @@
+{
+  "codigo_progresion": "11.2",
+  "isbn": "978-628-7935-38-9",
+  "licencia": "",
+  "grado": "Grado 11°",
+  "guia": "Guía 2",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Los datos del mundo",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "11.2",
+    "ejes_tematicos": [
+      "Prácticas de datos",
+      "Equidad en el acceso y la participación en el mundo digital"
+    ],
+    "tema_en_poster": "11.2 Los datos del mundo",
+    "descripcion_breve_poster": "N2 - Hojas de; Identiﬁcar.",
+    "items_literales_poster": [
+      "N2 - Hojas de",
+      "Identiﬁcar"
+    ],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Equidad en el acceso y la participación en el mundo digital",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, en uno de sus contextos más populares: el manejo de datos y la creación de visualizaciones",
+    "La clase utilizará datos reales sobre pobreza y educación en Latinoamérica y los utilizará para crear gráficos y analizar tendencias",
+    "Este proceso permitirá mejorar las habilidades de programación en Python y permitirá obtener una comprensión más profunda de cómo los datos pueden informar nuestra comprensión de importantes desafíos sociales, así como contribuir a la toma de decisiones basada en evidencia",
+    "Con las actividades de esta guía se espera que puedas avanzar en: Grado 11º Guía 2"
+  ],
+  "resumen_de_la_guia": "Se presenta Python para el manejo de datos. Se introducen los comandos para leer archivos y se explica la diferencia entre diferentes tipos de archivos y formas de visualizar datos.",
+  "secuencia_de_la_guia": [
+    "La clase aprende a filtrar dataframes y obtener subconjuntos de sus datos a través de condiciones. La clase reconoce dos librerías populares para la visualización de datos en Python y crea diagramas de barras personalizados. Integración y presentación de un informe. Se sintetizan los análisis previos en un informe sobre la relación entre pobreza y educación, estructurando conclusiones basadas en evidencia y simulando la presentación de los resultados."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "¿Qué recuerdas acerca de su uso? ¿Puedes mencionar algunas funciones y características? ¿Qué tienen en común las diferentes representaciones? ¿En qué se diferencian? ¿Qué ventajas y desventajas tiene cada tipo de representación? Esta sección corresponde al 15% de avance de la sesión Sesión 1 EstudiantesGrado 11º Guía 2 11 Figura 1. Archivo CSV Figura 2. Datos en un formato de tabla Figura 3. Archivo CSV Figura 4. Datos en un formato de tabla Rango de edad,Sí sabe,No sabe,No informa,No informa.1 De 0 a 9 años*,40.6,10.31,1.43, De 10 a 19 años*,97.3,1.37 1.33, De 20 a 29 años*,96.57 1.71,1.72, De 30 a 39 años*,95.96,2.69,1.35, Nombre,Indicador,Año,Valor Ingresos Altos,″Realizó un pago digital″,2000, Ingresos Altos,\"Realizó un pago digital, mujer\",2000, Ingresos Altos,\"Realizó un pago digital, hombre\",2000, Ingresos Altos,% mujeres empleadas,2000,88.4271771152308 Ingresos Altos,% hombres empleados,2000,83.8033567952988 Ingresos Altos,% de empleados total,2000,85.8145356958302 Ingresos bajos y medios,″Realizó un pago digital″,2000, Sesión 1 Grado 11º Guía 2 Estudiantes 12 Como puedes notar, las Figuras 1 y 2 representan el mismo conjunto de datos. Asimismo, las Figuras 3 y 4 son dos representaciones distintas de otro conjunto de datos. En este caso, las Figuras 1 y 3 muestran los datos en su formato separado por comas (o CSV, por las siglas en inglés de “comma separated values”). Este formato es muy usado para guardar grandes archivos de datos porque ocupa poco espacio en memoria. En cambio, las Figuras 2 y 4 representan los datos en un formato de tabla. Las tablas, por su parte, permiten visualizar los datos de una forma clara y ordenada. En esta sesión usarás un paquete de Python muy popular llamado pandas, el cual es esencial para leer, procesar y analizar grandes volúmenes de datos. El paquete pandas permite leer archivos y guardarlos en un nuevo tipo de estructura de datos llamada dataframe. Un dataframe se representa como una tabla que organiza la información en filas y columnas, similar a una hoja de cálculo de Excel. Cada columna puede contener un tipo específico de dato, como números, texto o fechas, y cada fila representa un registro. Con un dataframe, puedes realizar operaciones como filtrar, ordenar, sumar, promediar y agrupar datos de forma eficiente. La Figura 5 muestra la estructura básica de un dataframe. Sesión 1 EstudiantesGrado 11º Guía 2 13 Archivo CSV: archivo de texto donde los datos están separados por comas, ideal para almacenar tablas de datos. Dataframe: estructura de datos en forma de tabla con filas y columnas, utilizada para organizar y analizar información. Paquete: conjunto de herramientas predefinidas en Python que facilitan tareas específicas. Pandas: paquete de Python para manejar, procesar y analizar datos de manera eficiente. Glosario En la siguiente actividad leerás tu primer archivo CSV en Python. Figura 5. Dataframe Nombre Edad Grado Correo 0 María 18 Economía maria@gmail.com 1 Luis 22 Medicina luis@yahoo.com 2 Carmen 20 Arquitectura carmen@gmail.com 3 Antonio 21 Economía antonio@gmail.com Columnas Filas Nombres Columnas Sesión 1 Grado 11º Guía 2 Estudiantes 14 En esta actividad, aprenderás algunos comandos básicos para leer e interactuar con datos en Python. Trabajarás en parejas, utilizando un editor de Python como Anaconda, Google Colab o Python-Online, dependiendo de lo que tu docente te indique. Si tienes dudas sobre cómo acceder a alguno de estos editores, consulta el",
+  "lo_que_debemos_saber_modificado": "¿Qué recuerdas acerca de su uso? ¿Puedes mencionar algunas funciones y características? ¿Qué tienen en común las diferentes representaciones? ¿En qué se diferencian? ¿Qué ventajas y desventajas tiene cada tipo de representación? Esta sección corresponde al 15% de avance de la sesión Sesión 1 EstudiantesGrado 11º Guía 2 11 Figura 1. Archivo CSV Figura 2. Datos en un formato de tabla Figura 3. Archivo CSV Figura 4. Datos en un formato de tabla Rango de edad,Sí sabe,No sabe,No informa,No informa.1 De 0 a 9 años*,40.6,10.31,1.43, De 10 a 19 años*,97.3,1.37 1.33, De 20 a 29 años*,96.57 1.71,1.72, De 30 a 39 años*,95.96,2.69,1.35, Nombre,Indicador,Año,Valor Ingresos Altos,″Realizó un pago digital″,2000, Ingresos Altos,\"Realizó un pago digital, mujer\",2000, Ingresos Altos,\"Realizó un pago digital, hombre\",2000, Ingresos Altos,% mujeres empleadas,2000,88.4271771152308 Ingresos Altos,% hombres empleados,2000,83.8033567952988 Ingresos Altos,% de empleados total,2000,85.8145356958302 Ingresos bajos y medios,″Realizó un pago digital″,2000, Sesión 1 Grado 11º Guía 2 Estudiantes 12 Como puedes notar, las Figuras 1 y 2 representan el mismo conjunto de datos. Asimismo, las Figuras 3 y 4 son dos representaciones distintas de otro conjunto de datos. En este caso, las Figuras 1 y 3 muestran los datos en su formato separado por comas (o CSV, por las siglas en inglés de “comma separated values”). Este formato es muy usado para guardar grandes archivos de datos porque ocupa poco espacio en memoria. En cambio, las Figuras 2 y 4 representan los datos en un formato de tabla. Las tablas, por su parte, permiten visualizar los datos de una forma clara y ordenada. En esta sesión usarás un paquete de Python muy popular llamado pandas, el cual es esencial para leer, procesar y analizar grandes volúmenes de datos. El paquete pandas permite leer archivos y guardarlos en un nuevo tipo de estructura de datos llamada dataframe. Un dataframe se representa como una tabla que organiza la información en filas y columnas, similar a una hoja de cálculo de Excel. Cada columna puede contener un tipo específico de dato, como números, texto o fechas, y cada fila representa un registro. Con un dataframe, puedes realizar operaciones como filtrar, ordenar, sumar, promediar y agrupar datos de forma eficiente. La Figura 5 muestra la estructura básica de un dataframe. Sesión 1 EstudiantesGrado 11º Guía 2 13 Archivo CSV: archivo de texto donde los datos están separados por comas, ideal para almacenar tablas de datos. Dataframe: estructura de datos en forma de tabla con filas y columnas, utilizada para organizar y analizar información. Paquete: conjunto de herramientas predefinidas en Python que facilitan tareas específicas. Pandas: paquete de Python para manejar, procesar y analizar datos de manera eficiente. Glosario En la siguiente actividad leerás tu primer archivo CSV en Python. Figura 5. Dataframe Nombre Edad Grado Correo 0 María 18 Economía maria@gmail.com 1 Luis 22 Medicina luis@yahoo.com 2 Carmen 20 Arquitectura carmen@gmail.com 3 Antonio 21 Economía antonio@gmail.com Columnas Filas Nombres Columnas Sesión 1 Grado 11º Guía 2 Estudiantes 14 En esta actividad, aprenderás algunos comandos básicos para leer e interactuar con datos en Python. Trabajarás en parejas, utilizando un editor de Python como Anaconda, Google Colab o Python-Online, dependiendo de lo que tu docente te indique. Si tienes dudas sobre cómo acceder a alguno de estos editores, consulta el",
+  "si_se_requiere": "Guías 2 y 5 de grado 10° para aprendizajes necesarios sobre Python. Guía 2 de grado 9° para aprendizajes esenciales sobre el análisis de datos. Se recomienda utilizar cuadernos interactivos como Google Colab o Jupyter Notebook para el desarrollo de las sesiones. Implementar técnicas de manipulación y visualización de datos para concluir acerca de un problema. EstudiantesGrado 11º Guía 2 7 La guía cuenta con relaciones con las matemáticas y la estadística. Además, se proponen ejemplos de las ciencias sociales para fomentar el pensamiento crítico frente a temas de interés. A continuación, se brindan explicaciones sobre la relación con estas áreas. Conexión con otras áreas Matemáticas La guía enseña a manipular y visualizar datos, utilizando modelos matemáticos para analizar las relaciones funcionales entre variables. Esto favorece el aprendizaje de cómo aplicar propiedades y modelos funcionales para establecer dichas relaciones entre variables. Ciencias Sociales La guía utiliza datos sobre pobreza y educación, que son temas de gran relevancia social. Esto se relaciona con el análisis de cuestiones sociales, donde las y los estudiantes pueden argumentar sobre los efectos de la pobreza en la educación. Lenguaje La creación de informes y la presentación de resultados requieren que las y los estudiantes desarrollen habilidades críticas y argumentativas. Esto se relaciona con la capacidad de comparar diversos tipos de texto y establecer relaciones entre temáticas y contextos. DOC EstudiantesGrado 11º Guía 2 8 Motivar para atraer Se presentan algunas dinámicas en la asignación de los grupos para cada sesión de trabajo. Se proponen actividades para el seguimiento del trabajo de los grupos, con el fin de evitar que algunas(os) integrantes monopolicen las actividades. En las actividades se proponen espacios para la creatividad y para elegir temas según sus propios intereses. En las sesiones, se presta atención a la importancia de usar y visualizar datos para identificar problemas de la humanidad. En esta guía se encuentran varias oportunidades relacionadas con el cierre de brechas al motivar a las personas hacia el pensamiento computacional: EstudiantesGrado 11º Guía 2 9 Anexos 1.1 y 1.2, según el editor de Python que utilicen en clase. Dispositivo con acceso a Internet o con Anaconda instalado. Aprendizajes esperados Duración sugerida 15% 70% 15% 1Sesión Grado 11º Guía 2 Leer, depurar y escribir código utilizando el paquete Pandas de Python para Transferir datos de un archivo CSV a un dataframe de Pandas. Reconocer varias estructuras de datos y archivos, incluyendo hojas de cálculo, archivos CSV Y Dataframes. Material para la sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por grupo: Inicia la sesión participando en una lluvia de ideas sobre Python. Como ya sabes, Python es un lenguaje de programación versátil y muy popular en diferentes áreas. En esta guía aprenderás acerca de su uso en el análisis de datos. Python es uno de los lenguajes más utilizados en el mundo del análisis de datos por su simplicidad y su amplio ecosistema de herramientas. A lo largo de esta guía, descubrirás cómo leer archivos y trabajar con datos de manera estructurada. En grados anteriores, ya has utilizado Python para automatizar tareas sencillas, programar juegos interactivos y manipular variables como cadenas de texto y listas de una y dos dimensiones. En esta sesión aprenderás a utilizar un nuevo tipo de variable, pero antes observa las siguientes imágenes y responde: Lo que sabemos, lo que debemos saber ¿Qué recuerdas acerca de su uso? ¿Puedes mencionar algunas funciones y características? ¿Qué tienen en común las diferentes representaciones? ¿En qué se diferencian? ¿Qué ventajas y desventajas tiene cada tipo de representación? Esta sección corresponde al 15% de avance de la sesión",
+  "si_se_requiere_modificado": "Guías 2 y 5 de grado 10° para aprendizajes necesarios sobre Python. Guía 2 de grado 9° para aprendizajes esenciales sobre el análisis de datos. Se recomienda utilizar cuadernos interactivos como Google Colab o Jupyter Notebook para el desarrollo de las sesiones. Implementar técnicas de manipulación y visualización de datos para concluir acerca de un problema. EstudiantesGrado 11º Guía 2 7 La guía cuenta con relaciones con las matemáticas y la estadística. Además, se proponen ejemplos de las ciencias sociales para fomentar el pensamiento crítico frente a temas de interés. A continuación, se brindan explicaciones sobre la relación con estas áreas. Conexión con otras áreas Matemáticas La guía enseña a manipular y visualizar datos, utilizando modelos matemáticos para analizar las relaciones funcionales entre variables. Esto favorece el aprendizaje de cómo aplicar propiedades y modelos funcionales para establecer dichas relaciones entre variables. Ciencias Sociales La guía utiliza datos sobre pobreza y educación, que son temas de gran relevancia social. Esto se relaciona con el análisis de cuestiones sociales, donde las y los estudiantes pueden argumentar sobre los efectos de la pobreza en la educación. Lenguaje La creación de informes y la presentación de resultados requieren que las y los estudiantes desarrollen habilidades críticas y argumentativas. Esto se relaciona con la capacidad de comparar diversos tipos de texto y establecer relaciones entre temáticas y contextos. DOC EstudiantesGrado 11º Guía 2 8 Motivar para atraer Se presentan algunas dinámicas en la asignación de los grupos para cada sesión de trabajo. Se proponen actividades para el seguimiento del trabajo de los grupos, con el fin de evitar que algunas(os) integrantes monopolicen las actividades. En las actividades se proponen espacios para la creatividad y para elegir temas según sus propios intereses. En las sesiones, se presta atención a la importancia de usar y visualizar datos para identificar problemas de la humanidad. En esta guía se encuentran varias oportunidades relacionadas con el cierre de brechas al motivar a las personas hacia el pensamiento computacional: EstudiantesGrado 11º Guía 2 9 Anexos 1.1 y 1.2, según el editor de Python que utilicen en clase. Dispositivo con acceso a Internet o con Anaconda instalado. Aprendizajes esperados Duración sugerida 15% 70% 15% 1Sesión Grado 11º Guía 2 Leer, depurar y escribir código utilizando el paquete Pandas de Python para Transferir datos de un archivo CSV a un dataframe de Pandas. Reconocer varias estructuras de datos y archivos, incluyendo hojas de cálculo, archivos CSV Y Dataframes. Material para la sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por grupo: Inicia la sesión participando en una lluvia de ideas sobre Python. Como ya sabes, Python es un lenguaje de programación versátil y muy popular en diferentes áreas. En esta guía aprenderás acerca de su uso en el análisis de datos. Python es uno de los lenguajes más utilizados en el mundo del análisis de datos por su simplicidad y su amplio ecosistema de herramientas. A lo largo de esta guía, descubrirás cómo leer archivos y trabajar con datos de manera estructurada. En grados anteriores, ya has utilizado Python para automatizar tareas sencillas, programar juegos interactivos y manipular variables como cadenas de texto y listas de una y dos dimensiones. En esta sesión aprenderás a utilizar un nuevo tipo de variable, pero antes observa las siguientes imágenes y responde: Lo que sabemos, lo que debemos saber ¿Qué recuerdas acerca de su uso? ¿Puedes mencionar algunas funciones y características? ¿Qué tienen en común las diferentes representaciones? ¿En qué se diferencian? ¿Qué ventajas y desventajas tiene cada tipo de representación? Esta sección corresponde al 15% de avance de la sesión",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, en uno de sus contextos más populares: el manejo de datos y la creación de visualizaciones. La clase utilizará datos reales sobre pobreza y educación en Latinoamérica y los utilizará para crear gráficos y analizar tendencias. Este proceso permitirá mejorar las habilidades de programación en Python y permitirá obtener una comprensión más profunda de cómo los datos pueden informar nuestra comprensión de importantes desafíos sociales, así como contribuir a la toma de decisiones basada en evidencia. Con las actividades de esta guía se espera que puedas avanzar en: Grado 11º Guía 2 Resumen de la guía Se presenta Python para el manejo de datos. Se introducen los comandos para leer archivos y se explica la diferencia entre diferentes tipos de archivos y formas de visualizar datos.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a continuar desarrollando habilidades de programación en Python, en uno de sus contextos más populares: el manejo de datos y la creación de visualizaciones. La clase utilizará datos reales sobre pobreza y educación en Latinoamérica y los utilizará para crear gráficos y analizar tendencias. Este proceso permitirá mejorar las habilidades de programación en Python y permitirá obtener una comprensión más profunda de cómo los datos pueden informar nuestra comprensión de importantes desafíos sociales, así como contribuir a la toma de decisiones basada en evidencia. Con las actividades de esta guía se espera que puedas avanzar en: Grado 11º Guía 2 Resumen de la guía Se presenta Python para el manejo de datos. Se introducen los comandos para leer archivos y se explica la diferencia entre diferentes tipos de archivos y formas de visualizar datos.",
+  "nota": "de los pasos que sigue el grupo. Dos personas ejecutan la estrategia y hacen los cálculos necesarios. ¿Por qué crees que se utilizan lenguajes de programación como Python para el manejo de datos? ¿Por qué no hacer los cálculos a mano? Anexo Anexo 2.1",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "resumen": "La clase aprende a filtrar dataframes y obtener subconjuntos de sus datos a través de condiciones. La clase reconoce dos librerías populares para la visualización de datos en Python y crea diagramas de barras personalizados. Integración y presentación de un informe. Se sintetizan los análisis previos en un informe sobre la relación entre pobreza y educación, estructurando conclusiones basadas en evidencia y simulando la presentación de los resultados.",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Inicia la sesión participando en una lluvia de ideas sobre Python",
+          "Como ya sabes, Python es un lenguaje de programación versátil y muy popular en diferentes áreas",
+          "En esta guía aprenderás acerca de su uso en el análisis de datos",
+          "Python es uno de los lenguajes más utilizados en el mundo del análisis de datos por su simplicidad y su amplio ecosistema de herramientas",
+          "A lo largo de esta guía, descubrirás cómo leer archivos y trabajar con datos de manera estructurada",
+          "En grados anteriores, ya has utilizado Python para automatizar tareas sencillas, programar juegos interactivos y manipular variables como cadenas de texto y listas de una y dos dimensiones",
+          "En esta sesión aprenderás a utilizar un nuevo tipo de variable, pero antes observa las siguientes imágenes y responde:"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

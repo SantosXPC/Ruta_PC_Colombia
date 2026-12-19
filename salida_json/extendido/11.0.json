@@ -1,0 +1,34 @@
+{
+  "codigo": "11.0",
+  "titulo": "Guía introductoria a la colección de grado 11°",
+  "saberes_previos_requeridos": [
+    "Contar con los saberes previos necesarios para abordar los nuevos aprendizajes del grado 11",
+    "Verificar que los estudiantes comprendan los conceptos fundamentales de los grados anteriores segun la matriz de progresion de aprendizajes (Anexo C)",
+    "Asegurar que los estudiantes cuenten con claridad sobre que es lo que se va a aprender para poder focalizar su atencion"
+  ],
+  "resumen_de_la_guia": "Esta guía inicial o guía cero pretende fomentar buenas prácticas de enseñanza para maximizar el logro de los aprendizajes previstos en grado 11, cerrando brechas y aumentando la inclusión. Proporciona orientaciones metodológicas y pedagógicas para los docentes, incluyendo estrategias de adecuación, mediación, evaluación formativa, gestión de aula, aprendizaje por proyectos y retos, y el uso de la estrategia PRIMM e instrucción explícita. Adicionalmente, incluye anexos detallados con criterios de evaluación, matriz de aprendizajes, progresión entre grados, tecnologías utilizadas y claves de respuestas.",
+  "aprendizajes": [
+    "Equidad en el acceso y la participación en el mundo digital",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Seguridad en el mundo digital",
+    "Modelado y simulación",
+    "Computación física",
+    "Inteligencia artificial"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "0",
+      "modalidad": "Desconectada y Conectada",
+      "enfoque": "Introductorio y metodológico para docentes",
+      "desarrollo": "Guía de orientaciones pedagógicas generales para el docente sobre el uso de la colección de grado 11, estructuración de sesiones, estrategias de diferenciación, inclusión y evaluación formativa."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council Colombia y ACOFI",
+    "Asesoría de la British Computer Society (BCS)",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional",
+    "ISBN: 978-628-7935-39-6",
+    "Incluye Anexos A (matriz de evaluación), B (aprendizajes del grado), C (progresión entre grados), D (tecnologías computacionales) y E (claves de respuesta y tutoriales de herramientas como Tinkercad)."
+  ]
+}

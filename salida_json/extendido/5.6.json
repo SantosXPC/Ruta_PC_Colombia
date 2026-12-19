@@ -1,0 +1,55 @@
+{
+  "codigo": "5.6",
+  "titulo": "Evaluación y proyectos",
+  "saberes_previos_requeridos": [
+    "Uso de bloques de programación en MakeCode",
+    "Manejo de entradas y salidas en la micro:bit",
+    "Uso de bucles y condicionales",
+    "Conceptos básicos de diseño de proyectos y algoritmos"
+  ],
+  "resumen_de_la_guia": "Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido a lo largo del grado, proponiendo un instrumento de evaluación (prueba de papel y lápiz) y el desarrollo de proyectos tecnológicos guiados por los pasos del Pensamiento de Diseño (Design Thinking) utilizando la tarjeta micro:bit.",
+  "aprendizajes": [
+    "Estructurar una situación problema.",
+    "Describir los pasos y las decisiones tomadas durante el diseño y desarrollo de un programa con condicionales y bucles.",
+    "Diseñar, escribir y depurar programas que cumplan objetivos específicos, incluido el control de sistemas físicos.",
+    "Utilizar las entradas y salidas de un microprocesador como la micro:bit para interactuar con el entorno."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación de conocimientos",
+      "desarrollo": "Aplicación de una prueba de papel y lápiz individual (Anexo 1.1) para verificar los conocimientos logrados en las guías previas, seguida de una retroalimentación guiada por el docente."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Pensamiento de diseño y estructuración",
+      "desarrollo": "Introducción a los pasos de Pensamiento de Diseño (Empatiza, Estructura, Idea) utilizando como ejemplo la creación de una mascota virtual (Tamagotchi) con micro:bit, completando el Anexo 2.1."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Prototipado y programación en MakeCode",
+      "desarrollo": "Trabajo con el simulador de MakeCode para programar las funciones básicas de la mascota virtual, utilizando condicionales, sensores y bloques de pausa."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Prototipo físico y diseño de disfraces",
+      "desarrollo": "Creación de un disfraz físico para la tarjeta micro:bit utilizando las plantillas de los Anexos 4.1 y 4.2, y realización de una muestra de proyectos en el aula."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada / Desconectada",
+      "enfoque": "Aplicación de lo aprendido en proyectos nuevos",
+      "desarrollo": "Selección de una nueva problemática (Anexos 5.1, 5.2 o 5.3) para aplicar todo el ciclo de Pensamiento de Diseño, estructurando, programando y creando un prototipo funcional en equipos."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Materiales requeridos: Dispositivo con acceso a MakeCode, tarjeta micro:bit (opcional), papel, lápiz, tijeras y materiales para manualidades.",
+    "Glosario incluido: Especificaciones, Restricciones, Prototipo.",
+    "Autoria: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, ACOFI y BCS.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

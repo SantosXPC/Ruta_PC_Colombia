@@ -1,0 +1,61 @@
+{
+  "codigo": "2.3",
+  "titulo": "Una fiesta de cumpleaños",
+  "saberes_previos_requeridos": [
+    "No se especifican prerrequisitos formales estrictos, pero se parte del reconocimiento de situaciones cotidianas como votaciones para introducir conceptos de datos y estrategias de conteo."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes aprenden sobre diferentes formas de organizar información y datos (marcas de conteo, pictogramas y gráficas de barras) y cómo se construyen. Comprenderán que los datos se pueden organizar y contar para hacer comparaciones y responder a preguntas, utilizando una narrativa orientadora sobre la organización de una fiesta de cumpleaños escolar.",
+  "aprendizajes": [
+    "Reconocer que se pueden crear representaciones gráficas de los objetos y sus cantidades utilizando tablas de conteo y pictogramas.",
+    "Construir tablas de marcas de conteo a partir de un conjunto de datos.",
+    "Responder a preguntas que incluyen comparaciones a partir de tablas de marcas de conteo y pictogramas.",
+    "Usar vocabulario apropiado para referirse a un pictograma y a gráficos de barras.",
+    "Construir un pictograma y una gráfica de barras a partir de un conjunto de datos.",
+    "Explicar la importancia de los gráficos en la vida cotidiana y su utilidad para la toma de decisiones."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Presentación de la narrativa orientadora sobre la planificación de una fiesta de cumpleaños. Introducción de la tabla de marcas de conteo y la estrategia de conteo agrupando de a 5 con líneas diagonales mediante una votación en clase."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Recuerdo de la sesión anterior. Introducción de los pictogramas utilizando como situación los meses de cumpleaños de los estudiantes y el anexo de emociones. Práctica de construcción y lectura de pictogramas en filas y columnas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Actividad práctica en parejas recorriendo el salón para buscar información en diferentes gráficas y tablas pegadas en las paredes, respondiendo preguntas analíticas e introduciendo conceptos de leyendas con escala."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Degustación de alimentos por parte de los estudiantes registrando sus preferencias mediante un diagrama de bloques con notas adhesivas, transformándolo posteriormente en una gráfica de barras."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Construcción manual de gráficas de barras a partir de tablas de datos de medios de transporte. Actividad complementaria para ir más lejos utilizando herramientas computacionales (J2Data y Hojas de cálculo)."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Evaluación individual de cierre de la guía mediante el desarrollo de una hoja de trabajo para comprobar los aprendizajes sobre marcas de conteo, pictogramas y gráficas de barras."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas y Ciencias Naturales.",
+    "Glosario incluido: Pictograma.",
+    "Materiales requeridos por sesión: Anexos impresos, notas adhesivas de colores, cuentas de colores o semillas, tarjetas alusivas.",
+    "Autoría institucional: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, British Computer Society (BCS) y ACOFI.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

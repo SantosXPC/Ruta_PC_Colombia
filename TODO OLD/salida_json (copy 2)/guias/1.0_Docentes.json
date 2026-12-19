@@ -1,0 +1,45 @@
+{
+  "codigo_progresion": "1.0",
+  "archivo_pdf": "articles-411810_recurso_1.pdf",
+  "isbn": "978-628-7934-08-5",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 1°",
+  "guia": "Guía 0",
+  "tipo_guia": "introductoria",
+  "perfil": "Docentes",
+  "tema_progresion": "Guía introductoria a la colección de Grado 1°",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Seguridad en el mundo digital"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "1.0",
+    "ejes_tematicos": [
+      "Algoritmos, patrones, abstracción y descomposición"
+    ],
+    "tema_en_poster": "Guía 0 - Grado 1°",
+    "descripcion_breve_poster": "",
+    "items_literales_poster": [],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [],
+  "resumen_de_la_guia": "Guía 0Grado 1º Estimada(o) docente, Para ayudar a desarrollar aprendizajes en torno al pensamiento computacional se ha diseñado un conjunto de materiales educativos que van desde el grado de transición al grado 11. En este marco, y para cada uno de los grados, un equipo de colombianas y colombianos especialistas en pensamiento computacional y su enseñanza, con asesoría internacional, particularmente del Reino Unido, diseñó un conjunto de guías pedagógicas que buscan facilitar el desarrollo de actividades de aprendizaje en pensamiento computacional en el aula. Estas actividades propuestas en las guías se sustentan en referentes, tanto de buenas prácticas de aula, como en investigación relevante. Estas guías son un recurso que busca facilitar la labor de quienes enseñan pensamiento computacional. No pretenden ser una propuesta curricular. Para su uso requieren la adaptación y mediación ped",
+  "secuencia_de_la_guia": [],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": ": en este momento se propone un repaso de los aprendizajes previos que son necesarios para abordar los aprendizajes en la respectiva guía. Igualmente, se presentan conceptos, definiciones e información que serán necesarios para comenzar a trabajar en la actividad de aprendizaje. Sobre el pensamiento computacional y las otras áreas Estructura de cada sesión de trabajo propuesta en la guía Sesión 1 a 5Sesión 1 a 5 Desarrollo de la actividad central de la sesión -",
+  "lo_que_debemos_saber_modificado": ": en este momento se propone un repaso de los aprendizajes previos que son necesarios para abordar los aprendizajes en la respectiva guía. Igualmente, se presentan conceptos, definiciones e información que serán necesarios para comenzar a trabajar en la actividad de aprendizaje. Sobre el pensamiento computacional y las otras áreas Estructura de cada sesión de trabajo propuesta en la guía Sesión 1 a 5Sesión 1 a 5 Desarrollo de la actividad central de la sesión -",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Guía 0 DocentesGrado 1° Introducción Guía 0Grado 1º Estimada(o) docente, Para ayudar a desarrollar aprendizajes en torno al pensamiento computacional se ha diseñado un conjunto de materiales educativos que van desde el grado de transición al grado 11. En este marco, y para cada uno de los grados, un equipo de colombianas y colombianos especialistas en pensamiento computacional y su enseñanza, con asesoría internacional, particularmente del Reino Unido, diseñó un conjunto de guías pedagógicas que buscan facilitar el desarrollo de actividades de aprendizaje en pensamiento computacional en el aula. Estas actividades propuestas en las guías se sustentan en referentes, tanto de buenas prácticas de aula, como en investigación relevante. Estas guías son un recurso que busca facilitar la labor de quienes enseñan pensamiento computacional. No pretenden ser una propuesta curricular. Para su uso requieren la adaptación y mediación pedagógica de quien enseña, teniendo en cuenta el contexto y las particularidades de sus estudiantes. Las guías para cada grado están diseñadas para cubrir alrededor de 30 clases, distribuidas a lo largo del año lectivo, asumiendo una hora reloj de instrucción semanal. Sin embargo, es importante aclarar que este tiempo podrá variar según las condiciones y los recursos de cada institución, así como las características de sus estudiantes*. * Tras analizar el tiempo invertido por 2.100 docentes pares expertos de los 420 Nodos de Pensamiento Computacional de Colombia Programa, se identificó que una sesión de las guías puede tomar entre una y dos horas de trabajo efectivo de clase. Esta guía inicial, conocida como “guía cero”, pretende fomentar buenas prácticas de enseñanza que aumenten la probabilidad de que todas y todos sus estudiantes logren los aprendizajes previstos y, en consecuencia, contribuyan a cerrar diferentes tipos de brechas y a aumentar la capacidad de inclusión. Además, en esta guía “cero” se incluyen algunos anexos, entre los que se cuentan una matriz con criterios de",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Guía 0 DocentesGrado 1° Introducción Guía 0Grado 1º Estimada(o) docente, Para ayudar a desarrollar aprendizajes en torno al pensamiento computacional se ha diseñado un conjunto de materiales educativos que van desde el grado de transición al grado 11. En este marco, y para cada uno de los grados, un equipo de colombianas y colombianos especialistas en pensamiento computacional y su enseñanza, con asesoría internacional, particularmente del Reino Unido, diseñó un conjunto de guías pedagógicas que buscan facilitar el desarrollo de actividades de aprendizaje en pensamiento computacional en el aula. Estas actividades propuestas en las guías se sustentan en referentes, tanto de buenas prácticas de aula, como en investigación relevante. Estas guías son un recurso que busca facilitar la labor de quienes enseñan pensamiento computacional. No pretenden ser una propuesta curricular. Para su uso requieren la adaptación y mediación pedagógica de quien enseña, teniendo en cuenta el contexto y las particularidades de los estudiantes. Las guías para cada grado están diseñadas para cubrir alrededor de 30 clases, distribuidas a lo largo del año lectivo, asumiendo una hora reloj de instrucción semanal. Sin embargo, es importante aclarar que este tiempo podrá variar según las condiciones y los recursos de cada institución, así como las características de los estudiantes*. * Tras analizar el tiempo invertido por 2.100 docentes pares expertos de los 420 Nodos de Pensamiento Computacional de Colombia Programa, se identificó que una sesión de las guías puede tomar entre una y dos horas de trabajo efectivo de clase. Esta guía inicial, conocida como “guía cero”, pretende fomentar buenas prácticas de enseñanza que aumenten la probabilidad de que todas y todos los estudiantes logren los aprendizajes previstos y, en consecuencia, contribuyan a cerrar diferentes tipos de brechas y a aumentar la capacidad de inclusión. Además, en esta guía “cero” se incluyen algunos anexos, entre los que se cuentan una matriz con criterios de",
+  "nota": "",
+  "evaluacion": "(Anexo A), una matriz de aprendizajes para el grado (Anexo B), y una visión del progreso en los grados anteriores y el grado posterior de las actividades y los aprendizajes (Anexo C). En el apartado “Sobre los aprendizajes” encontrará una descripción detallada de los anexos y también sugerencias para su uso. Por todo lo anterior, es importante tomarse un tiempo para leer con cuidado esta guía, con el propósito de comprender mejor la propuesta y la progresión que se indica. Recomendamos, igualmente, regresar a esta guía con frecuencia a medida que progresa con las guías del grado, con el fin de encontrar y articular nuevas comprensiones. Desarrollar estas guías con sus estudiantes, junto con los apoyos propuestos, es una oportunidad para continuar con el desarrollo profesional en la enseñanza del pensamiento computacional. Guía 0 DocentesGrado 1°",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": []
+}

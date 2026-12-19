@@ -1,0 +1,640 @@
+{
+  "id": "ruta_1_logica_programacion",
+  "titulo": "Ruta 1 — Lógica, programación y depuración",
+  "imagen": "ruta_1_logica_programacion.png",
+  "total_guias": 38,
+  "nodos": [
+    {
+      "id": "T.1",
+      "grado": "Transición",
+      "nivel": "Preescolar",
+      "titulo": "Nuestro cuerpo",
+      "etiqueta_grafo": "Instrucciones Organización",
+      "lineas_etiqueta": [
+        "Instrucciones",
+        "Organización"
+      ]
+    },
+    {
+      "id": "T.2",
+      "grado": "Transición",
+      "nivel": "Preescolar",
+      "titulo": "Los animales que nos gustan",
+      "etiqueta_grafo": "Patrones y cantidades",
+      "lineas_etiqueta": [
+        "Patrones",
+        "y cantidades"
+      ]
+    },
+    {
+      "id": "T.3",
+      "grado": "Transición",
+      "nivel": "Preescolar",
+      "titulo": "Un mundo de dinosaurios",
+      "etiqueta_grafo": "Instrucciones, similitudes y soluciones",
+      "lineas_etiqueta": [
+        "Instrucciones,",
+        "similitudes",
+        "y soluciones"
+      ]
+    },
+    {
+      "id": "T.4",
+      "grado": "Transición",
+      "nivel": "Preescolar",
+      "titulo": "Artistas de formas y colores",
+      "etiqueta_grafo": "Instrucciones, patrones y secuencias",
+      "lineas_etiqueta": [
+        "Instrucciones,",
+        "patrones y",
+        "secuencias"
+      ]
+    },
+    {
+      "id": "T.5",
+      "grado": "Transición",
+      "nivel": "Preescolar",
+      "titulo": "Come galletas",
+      "etiqueta_grafo": "Instrucciones, movimiento en un plano",
+      "lineas_etiqueta": [
+        "Instrucciones,",
+        "mo1vimiento",
+        "en un plano"
+      ]
+    },
+    {
+      "id": "1.1",
+      "grado": "Grado 1°",
+      "nivel": "Primaria",
+      "titulo": "¡Vamos a la escuela!",
+      "etiqueta_grafo": "Instrucciones, rutinas con tarjetas",
+      "lineas_etiqueta": [
+        "Instrucciones,",
+        "rutinas con",
+        "tarjetas"
+      ]
+    },
+    {
+      "id": "1.2",
+      "grado": "Grado 1°",
+      "nivel": "Primaria",
+      "titulo": "Patrones y pulseras",
+      "etiqueta_grafo": "Patrones, reglas y secuencias",
+      "lineas_etiqueta": [
+        "Patrones,",
+        "reglas y",
+        "secuencias"
+      ]
+    },
+    {
+      "id": "2.1",
+      "grado": "Grado 2°",
+      "nivel": "Primaria",
+      "titulo": "Vamos a bailar",
+      "etiqueta_grafo": "Descomposición, repetición y depuración",
+      "lineas_etiqueta": [
+        "Descomposición,",
+        "repetición y",
+        "depuración"
+      ]
+    },
+    {
+      "id": "2.2",
+      "grado": "Grado 2°",
+      "nivel": "Primaria",
+      "titulo": "Las misiones: nuevos lenguajes",
+      "etiqueta_grafo": "Programación en bloques (N0) ScratchJr (N0)",
+      "lineas_etiqueta": [
+        "Programación en bloques (N0)",
+        "ScratchJr (N0)"
+      ]
+    },
+    {
+      "id": "2.4",
+      "grado": "Grado 2°",
+      "nivel": "Primaria",
+      "titulo": "Animando historias",
+      "etiqueta_grafo": "Programación en bloques (N1), ScratchJr (N1): depuración (N0)",
+      "lineas_etiqueta": [
+        "Programación en bloques (N1),",
+        "ScratchJr (N1):",
+        "depuración (N0)"
+      ]
+    },
+    {
+      "id": "3.1",
+      "grado": "Grado 3°",
+      "nivel": "Primaria",
+      "titulo": "Un lenguaje para hablar con los computadores",
+      "etiqueta_grafo": "Programación en bloques (N1) Scratch (N0)",
+      "lineas_etiqueta": [
+        "Programación en bloques (N1)",
+        "Scratch (N0)"
+      ]
+    },
+    {
+      "id": "3.2",
+      "grado": "Grado 3°",
+      "nivel": "Primaria",
+      "titulo": "El lado creativo",
+      "etiqueta_grafo": "Programación en bloques (N1) Scratch (N1); uso de editor (N1)",
+      "lineas_etiqueta": [
+        "Programación en bloques (N1)",
+        "Scratch (N1);",
+        "uso de editor (N1)"
+      ]
+    },
+    {
+      "id": "3.4",
+      "grado": "Grado 3°",
+      "nivel": "Primaria",
+      "titulo": "¡Te cuento!",
+      "etiqueta_grafo": "Programación en bloques (N1) Scratch (N1); escenarios y animaciones (N1)",
+      "lineas_etiqueta": [
+        "Programación en bloques (N1)",
+        "Scratch (N1);",
+        "escenarios y animaciones (N1)"
+      ]
+    },
+    {
+      "id": "4.1",
+      "grado": "Grado 4°",
+      "nivel": "Primaria",
+      "titulo": "Figuras y mosaicos",
+      "etiqueta_grafo": "Scratch (N1): secuencias y patrones",
+      "lineas_etiqueta": [
+        "Scratch (N1):",
+        "secuencias y patrones"
+      ]
+    },
+    {
+      "id": "4.3",
+      "grado": "Grado 4°",
+      "nivel": "Primaria",
+      "titulo": "Muchos problemas, una solución",
+      "etiqueta_grafo": "Scratch (N1): algoritmos (N0), variables y operaciones (N1)",
+      "lineas_etiqueta": [
+        "Scratch (N1):",
+        "algoritmos (N0),",
+        "variables y operaciones (N1)"
+      ]
+    },
+    {
+      "id": "4.4",
+      "grado": "Grado 4°",
+      "nivel": "Primaria",
+      "titulo": "A que te cojo ratón",
+      "etiqueta_grafo": "Bucles (N0): Scratch (N2): bucles y condicionales",
+      "lineas_etiqueta": [
+        "Bucles (N0):",
+        "Scratch (N2):",
+        "bucles y condicionales"
+      ]
+    },
+    {
+      "id": "5.1",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Luces, códigos y mensajes visuales: introducción a MakeCode",
+      "etiqueta_grafo": "Computación física: MakeCode - micro:bit (N0)",
+      "lineas_etiqueta": [
+        "Computación física:",
+        "MakeCode - micro:bit (N0)"
+      ]
+    },
+    {
+      "id": "5.2",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Salvando a las tortugas: bucles",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales y conexión (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales y conexión (N0)"
+      ]
+    },
+    {
+      "id": "5.3",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Saliendo de un laberinto con ayuda de un algoritmo: condicionales",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales (N1)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales (N1)"
+      ]
+    },
+    {
+      "id": "6.1",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Certezas en la incertidumbre",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales (N1), variables aleatorias (N0) y bucles (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales (N1),",
+        "variables aleatorias (N0) y bucles (N0)"
+      ]
+    },
+    {
+      "id": "6.2",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "¿Cómo se propagan los virus?",
+      "etiqueta_grafo": "Scratch (N1): funciones (N0)",
+      "lineas_etiqueta": [
+        "Scratch (N1):",
+        "funciones (N0)"
+      ]
+    },
+    {
+      "id": "6.3",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Invernaderos",
+      "etiqueta_grafo": "MakeCode - micro:bit: variables (N0), sensores (N0), operaciones (N0) y pines (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit:",
+        "variables (N0), sensores (N0),",
+        "operaciones (N0) y pines (N0)"
+      ]
+    },
+    {
+      "id": "6.4",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Congélate",
+      "etiqueta_grafo": "Condicionales (N1) y lógica booleana (N1)",
+      "lineas_etiqueta": [
+        "Condicionales (N1)",
+        "y lógica booleana (N1)"
+      ]
+    },
+    {
+      "id": "7.1",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Domina las condiciones",
+      "etiqueta_grafo": "Scratch (N1): condicionales (N2)",
+      "lineas_etiqueta": [
+        "Scratch (N1):",
+        "condicionales (N2)"
+      ]
+    },
+    {
+      "id": "7.2",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Arreglos que ayudan",
+      "etiqueta_grafo": "micro:bit: I/O (N1), sensores (N1), arreglos (N0), variables/operaciones (N2), y depuración (N0)",
+      "lineas_etiqueta": [
+        "micro:bit: I",
+        "O (N1), sensores (N1),",
+        "arreglos (N0), variables",
+        "operaciones (N2),",
+        "y depuración (N0)"
+      ]
+    },
+    {
+      "id": "7.3",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Simulaciones azarosas",
+      "etiqueta_grafo": "MakeCode (N1): bucles (N1), variables aleatorias (N1), funciones (N1) y radio (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1):",
+        "bucles (N1), variables aleatorias (N1), funciones (N1)",
+        "y radio (N0)"
+      ]
+    },
+    {
+      "id": "8.1",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Helicóptero marciano: arreglos y funciones",
+      "etiqueta_grafo": "MakeCode (N1): funciones (N1), arreglos (N1), condicionales (N1) y estadística básica (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1): funciones (N1),",
+        "arreglos (N1), condicionales (N1) y",
+        "estadística básica (N0)"
+      ]
+    },
+    {
+      "id": "8.2",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Llegar más rápido: arreglos y grafos",
+      "etiqueta_grafo": "Binario (N0), arreglos (N1), variables (N1), funciones (N1) y estadística básica (N0)",
+      "lineas_etiqueta": [
+        "Binario (N0), arreglos (N1),",
+        "variables (N1), funciones (N1) y",
+        "estadística básica (N0)"
+      ]
+    },
+    {
+      "id": "8.3",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Interactuando con el medio: pines y sensores",
+      "etiqueta_grafo": "MakeCode (N1) - micro:bit: I/O análogo y digital (N2), arreglos (N1) y condicionales (N1)",
+      "lineas_etiqueta": [
+        "MakeCode (N1) - micro:bit: I",
+        "O análogo y digital (N2),",
+        "arreglos (N1) y",
+        "condicionales (N1)"
+      ]
+    },
+    {
+      "id": "8.5",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Asistente virtual",
+      "etiqueta_grafo": "Inteligencia artificial: arreglos, listas (N1), booleanos (N1), algoritmos y utilidad de la IA",
+      "lineas_etiqueta": [
+        "Inteligencia artificial: arreglos, listas (N1),",
+        "booleanos (N1),",
+        "algoritmos y utilidad de la IA"
+      ]
+    },
+    {
+      "id": "9.1",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Programación en la naturaleza",
+      "etiqueta_grafo": "MakeCode (N2): radio (N1), condicionales, lógica (N1) computación física (N1) y funciones (N1)",
+      "lineas_etiqueta": [
+        "MakeCode (N2): radio (N1),",
+        "condicionales, lógica (N1)",
+        "computación física (N1) y funciones (N1)"
+      ]
+    },
+    {
+      "id": "9.4",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Encuentro con Python",
+      "etiqueta_grafo": "Python (N0): condicionales (N0), bucles (N0) y variables (N0)",
+      "lineas_etiqueta": [
+        "Python (N0):",
+        "condicionales (N0), bucles (N0)",
+        "y variables (N0)"
+      ]
+    },
+    {
+      "id": "9.5",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Juegos en Python",
+      "etiqueta_grafo": "Python (N1): algorítmica y programación (N2) y variables (N2)",
+      "lineas_etiqueta": [
+        "Python (N1):",
+        "algorítmica y programación (N2)",
+        "y variables (N2)"
+      ]
+    },
+    {
+      "id": "10.2",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Listas en Python",
+      "etiqueta_grafo": "Python (N1): variables (N1) y arreglos (N1)",
+      "lineas_etiqueta": [
+        "Python (N1):",
+        "variables (N1)",
+        "y arreglos (N1)"
+      ]
+    },
+    {
+      "id": "10.4",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Recolecta de datos",
+      "etiqueta_grafo": "Prácticas de datos: Phyphox (N0)",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Phyphox (N0)"
+      ]
+    },
+    {
+      "id": "10.5",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Funciones en Python",
+      "etiqueta_grafo": "Python (N1): funciones (N0)",
+      "lineas_etiqueta": [
+        "Python (N1):",
+        "funciones (N0)"
+      ]
+    },
+    {
+      "id": "11.3",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Parqueaderos",
+      "etiqueta_grafo": "Python (N1): Tinkercad (N0)",
+      "lineas_etiqueta": [
+        "Python (N1):",
+        "Tinkercad (N0)"
+      ]
+    },
+    {
+      "id": "11.4",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Pasar rápido",
+      "etiqueta_grafo": "MakeCode (N2): pines (N2), sensores y actuadores (N2) y realimentación (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N2):",
+        "pines (N2), sensores y actuadores (N2)",
+        "y realimentación (N0)"
+      ]
+    }
+  ],
+  "aristas": [
+    {
+      "from": "T.1",
+      "to": "T.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "T.2",
+      "to": "T.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "T.3",
+      "to": "T.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "T.4",
+      "to": "T.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "T.5",
+      "to": "1.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "1.1",
+      "to": "1.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "1.2",
+      "to": "2.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "2.1",
+      "to": "2.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "2.2",
+      "to": "2.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "2.4",
+      "to": "3.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "3.1",
+      "to": "3.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "3.2",
+      "to": "3.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "3.4",
+      "to": "4.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "4.1",
+      "to": "4.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "4.3",
+      "to": "4.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "4.4",
+      "to": "5.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.1",
+      "to": "5.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.2",
+      "to": "5.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.3",
+      "to": "6.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.1",
+      "to": "6.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.2",
+      "to": "6.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.3",
+      "to": "6.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.4",
+      "to": "7.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.1",
+      "to": "7.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.2",
+      "to": "7.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.3",
+      "to": "8.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.1",
+      "to": "8.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.2",
+      "to": "8.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.3",
+      "to": "8.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.5",
+      "to": "9.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.1",
+      "to": "9.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.4",
+      "to": "9.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.5",
+      "to": "10.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.2",
+      "to": "10.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.4",
+      "to": "10.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.5",
+      "to": "11.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "11.3",
+      "to": "11.4",
+      "relacion": "Progresión temática"
+    }
+  ]
+}

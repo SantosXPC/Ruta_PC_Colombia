@@ -1,0 +1,149 @@
+{
+  "codigo_progresion": "1.4",
+  "isbn": "978-628-7934-12-2",
+  "licencia": "",
+  "grado": "Grado 1°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Clasiﬁquemos y contemos",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "1.4",
+    "ejes_tematicos": [
+      "Prácticas de datos"
+    ],
+    "tema_en_poster": "1.4 Clasiﬁquemos y contemos",
+    "descripcion_breve_poster": "Clasiﬁcar objetos según; Clasiﬁcar en tablas de una y.",
+    "items_literales_poster": [
+      "Clasiﬁcar objetos según",
+      "Clasiﬁcar en tablas de una y"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía, sus estudiantes identifican patrones en objetos e información",
+    "Así mismo, construyen diferentes tipos de clasificaciones y comparan las cantidades entre los conjuntos que resultan de la clasificación que han realizado",
+    "Con las actividades de esta guía se espera progresar en los siguientes aprendizajes:"
+  ],
+  "resumen_de_la_guia": "A partir de un conjunto de tarjetas que muestran diferentes objetos, sus estudiantes buscan formas de clasificarlas teniendo en cuenta una característica. Sesión 2 Sesión 3 Sesión 4 A partir de un conjunto de tarjetas que muestran diferentes objetos, sus estudiantes continúan buscando formas de clasificarlas, teniendo en cuenta otras características. A partir de un conjunto de tarjetas de animales, se buscan formas de clasificarlas según alguna característica o atributo.",
+  "secuencia_de_la_guia": [
+    "En esta sesión utilizan tablas de doble entrada para realizar la clasificación de diferentes imágenes.",
+    "En esta sesión se propone una breve evaluación de lo aprendido durante esta guía.",
+    "DocentesGrado 1º Guía 4 Matemáticas La utilización de tablas de una y dos entradas para clasificaciones fomenta la organización de información y el uso de representaciones gráficas para resolver problemas matemáticos.",
+    "Ciencias Naturales La clasificación de tarjetas de animales que se propone en esta guía ayudará a sus estudiantes cuando tengan que hacer clasificaciones en el área de ciencias naturales.",
+    "Lenguaje Al describir las características de los objetos y animales, sus estudiantes están ampliando su vocabulario y mejorando sus habilidades de comunicación, lo que es fundamental en el aprendizaje del lenguaje.",
+    "A continuación, se listan algunos puntos de conexión con otras áreas: Conexión con otras áreas Describir objetos según atributos o características."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Recomendación Deberá recortar las tarjetas de los Anexos 1.2, 1.3 y 1.4, las cuales se usarán en las 3 primeras lecciones. Una copia por cada grupo de 2 a 3 estudiantes. Esta sección corresponde al 40% de avance de la sesión Grado 1º Guía 4 Docentes 10 Sesión 1 Recomendación Palabras nuevas, como “atributo” o incluso “característica”, deben ser enseñadas explícitamente: Anotándolas en el tablero o una cartelera. Leyéndolas. Pidiendo a sus estudiantes que las lean. Dando ejemplos de uso. Pidiendo a sus estudiantes ejemplos de uso. Repasándolas en futuros días. Tamaño Color Material Madera Café Grande DocentesGrado 1º Guía 4 11 Sesión 1 Por ejemplo, en este caso son varias las características o atributos que son comunes: Sirven para transportarnos. Tienen 4 llantas. Caben máximo 5 personas. Tienen ventanas. Tienen puertas, aunque no todos tienen el mismo número de puertas. Anexo",
+  "lo_que_debemos_saber_modificado": "Recomendación Deberá recortar las tarjetas de los Anexos 1.2, 1.3 y 1.4, las cuales se usarán en las 3 primeras lecciones. Una copia por cada grupo de 2 a 3 estudiantes. Esta sección corresponde al 40% de avance de la sesión Grado 1º Guía 4 Docentes 10 Sesión 1 Recomendación Palabras nuevas, como “atributo” o incluso “característica”, deben ser enseñadas explícitamente: Anotándolas en el tablero o una cartelera. Leyéndolas. Pidiendo a los estudiantes que las lean. Dando ejemplos de uso. Pidiendo a los estudiantes ejemplos de uso. Repasándolas en futuros días. Tamaño Color Material Madera Café Grande DocentesGrado 1º Guía 4 11 Sesión 1 Por ejemplo, en este caso son varias las características o atributos que son comunes: Sirven para transportarnos. Tienen 4 llantas. Caben máximo 5 personas. Tienen ventanas. Tienen puertas, aunque no todos tienen el mismo número de puertas. Anexo",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Mayo a octubre 2024 1.755 docentes en 38 mesas de trabajo de las 5 regiones del país, validan la versión inicial de las guías y proponen ajustes para hacerlas más adaptables e inclusivas. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Agosto 2024 a mayo 2025 Diagramación e impresión de las guías para entrega a los nodos de pensamiento computacional. Marzo a septiembre 2025 2.100 docentes de los 420 nodos prueban las guías en sus aulas. Se recopilan sugerencias de ajustes a partir de este ejercicio. DocentesGrado 1º Guía 4 5 Aprendizajes de la guía En esta guía, sus estudiantes identifican patrones en objetos e información. Así mismo, construyen diferentes tipos de clasificaciones y comparan las cantidades entre los conjuntos que resultan de la clasificación que han realizado. Con las actividades de esta guía se espera progresar en los siguientes aprendizajes: Resumen de la guía A partir de un conjunto de tarjetas que muestran diferentes objetos, sus estudiantes buscan formas de clasificarlas teniendo en cuenta una característica. Sesión 2 Sesión 3 Sesión 4 A partir de un conjunto de tarjetas que muestran diferentes objetos, sus estudiantes continúan buscando formas de clasificarlas, teniendo en cuenta otras características. A partir de un conjunto de tarjetas de animales, se buscan formas de clasificarlas según alguna característica o atributo.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Mayo a octubre 2024 1.755 docentes en 38 mesas de trabajo de las 5 regiones del país, validan la versión inicial de las guías y proponen ajustes para hacerlas más adaptables e inclusivas. Mayo a diciembre 2024 Se incorporan a las guías los ajustes provenientes de las mesas de validación. Agosto 2024 a mayo 2025 Diagramación e impresión de las guías para entrega a los nodos de pensamiento computacional. Marzo a septiembre 2025 2.100 docentes de los 420 nodos prueban las guías en sus aulas. Se recopilan sugerencias de ajustes a partir de este ejercicio. DocentesGrado 1º Guía 4 5 Aprendizajes de la guía En esta guía, los estudiantes identifican patrones en objetos e información. Así mismo, construyen diferentes tipos de clasificaciones y comparan las cantidades entre los conjuntos que resultan de la clasificación que han realizado. Con las actividades de esta guía se espera progresar en los siguientes aprendizajes: Resumen de la guía A partir de un conjunto de tarjetas que muestran diferentes objetos, los estudiantes buscan formas de clasificarlas teniendo en cuenta una característica. Sesión 2 Sesión 3 Sesión 4 A partir de un conjunto de tarjetas que muestran diferentes objetos, los estudiantes continúan buscando formas de clasificarlas, teniendo en cuenta otras características. A partir de un conjunto de tarjetas de animales, se buscan formas de clasificarlas según alguna característica o atributo.",
+  "nota": "de cuáles estudiantes lograron hacer correctamente la actividad y quiénes tuvieron dificultades. Piense en hacer una sesión adicional si encuentra que existieron muchos problemas para resolver la tarea. La siguiente lista de cotejo puede ser usada como guía en la",
+  "evaluacion": "Para cada sesión se presentan el o los aprendizajes que serán trabajados con el fin de aplicar estrategias de evaluación formativa. La última sesión consiste en una prueba de desempeño que puede ser administrada en clase con el fin de evaluar si estos aprendizajes han sido consolidados. Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente con el fin de que la distribución y recolección tome el menor tiempo posible. Muchos materiales pueden ser reemplazados con opciones similares. En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula. Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión.",
+  "preparacion_de_materiales_y_actividades": "La presente guía aborda el tema de la clasificación y organización según atributos, un concepto fundamental en matemáticas para el manejo de categorías, datos y pensamiento aleatorio. Asimismo, esta práctica es común en las ciencias naturales, donde se clasifican componentes de la naturaleza en categorías específicas dentro de una taxonomía determinada. La articulación curricular de estas actividades con áreas como las matemáticas y con el sistema de evaluación es, según la ley, una responsabilidad de la institución educativa. Conexión con otras áreas Sesión 5 Sesión 6 En esta sesión utilizan tablas de doble entrada para realizar la clasificación de diferentes imágenes. En esta sesión se propone una breve evaluación de lo aprendido durante esta guía. DocentesGrado 1º Guía 4 7 Matemáticas La utilización de tablas de una y dos entradas para clasificaciones fomenta la organización de información y el uso de representaciones gráficas para resolver problemas matemáticos. Ciencias Naturales La clasificación de tarjetas de animales que se propone en esta guía ayudará a sus estudiantes cuando tengan que hacer clasificaciones en el área de ciencias naturales. Lenguaje Al describir las características de los objetos y animales, sus estudiantes están ampliando su vocabulario y mejorando sus habilidades de comunicación, lo que es fundamental en el aprendizaje del lenguaje. A continuación, se listan algunos puntos de conexión con otras áreas: Conexión con otras áreas Anexo 3.1 Grado 1º DocentesGuía 4 8 Describir objetos según atributos o características. Aprendizajes esperados Duración sugerida 40% 40% 20% Una copia del Anexo 1.1 Tarjetas de los Anexos 1.2, 1.3 y 1.4 recortadas Grado 1º Guía 4 1Sesión Con las actividades de esta sesión se espera que sus estudiantes progresen en: Material docente: Material por grupo: Material para la sesión",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [
+    "Recomendación Según el nivel de sus estudiantes puede empezar con menos",
+    "Anexo 1.5 Grado 1º Guía 4 Docentes 20 Sesión 2",
+    "Tienen plumas Tienen pelos Están con los humanos No están con los humanos Vuelan No vuelan Son peligrosos No son peligrosos",
+    "Organice a sus estudiantes en grupos de 2 a 3 personas. Pida que recojan el material de los Anexos 1.2, 3.1 y 4.1. Cuando sus estudiantes hayan logrado completar una buena parte del ejercicio, pídales que dejen el trabajo sobre la mesa y hagan",
+    "Anexo 6.1 Anexo 6.1 Anexo 6.1 Verificación de aprendizajes"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 5",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "resumen": "En esta sesión utilizan tablas de doble entrada para realizar la clasificación de diferentes imágenes. En esta sesión se propone una breve",
+      "aprendizajes_esperados": [
+        "En esta sesión utilizan tablas de doble entrada para realizar la clasificación de diferentes imágenes.",
+        "En esta sesión se propone una breve evaluación de lo aprendido durante esta guía.",
+        "DocentesGrado 1º Guía 4 Matemáticas La utilización de tablas de una y dos entradas para clasificaciones fomenta la organización de información y el uso de representaciones gráficas para resolver problemas matemáticos.",
+        "Ciencias Naturales La clasificación de tarjetas de animales que se propone en esta guía ayudará a sus estudiantes cuando tengan que hacer clasificaciones en el área de ciencias naturales.",
+        "Lenguaje Al describir las características de los objetos y animales, sus estudiantes están ampliando su vocabulario y mejorando sus habilidades de comunicación, lo que es fundamental en el aprendizaje del lenguaje.",
+        "A continuación, se listan algunos puntos de conexión con otras áreas: Conexión con otras áreas Describir objetos según atributos o características."
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Material para la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 3.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.3"
+      ]
+    },
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.2",
+        "Anexo 3.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 3.1",
+        "Anexo 4.1"
+      ]
+    }
+  ]
+}

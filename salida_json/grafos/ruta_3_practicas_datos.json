@@ -1,0 +1,338 @@
+{
+  "id": "ruta_3_practicas_datos",
+  "titulo": "Ruta 3 — Prácticas de datos y visualización",
+  "imagen": "ruta_3_practicas_datos.png",
+  "total_guias": 20,
+  "nodos": [
+    {
+      "id": "T.2",
+      "grado": "Transición",
+      "nivel": "Preescolar",
+      "titulo": "Los animales que nos gustan",
+      "etiqueta_grafo": "Patrones y cantidades",
+      "lineas_etiqueta": [
+        "Patrones",
+        "y cantidades"
+      ]
+    },
+    {
+      "id": "1.4",
+      "grado": "Grado 1°",
+      "nivel": "Primaria",
+      "titulo": "Clasifiquemos y contemos",
+      "etiqueta_grafo": "Clasificación y tablas",
+      "lineas_etiqueta": [
+        "Clasificación y",
+        "tablas"
+      ]
+    },
+    {
+      "id": "2.3",
+      "grado": "Grado 2°",
+      "nivel": "Primaria",
+      "titulo": "Una fiesta de cumpleaños",
+      "etiqueta_grafo": "Tablas, pictogramas y gráficos",
+      "lineas_etiqueta": [
+        "Tablas,",
+        "pictogramas y",
+        "gráficos"
+      ]
+    },
+    {
+      "id": "3.3",
+      "grado": "Grado 3°",
+      "nivel": "Primaria",
+      "titulo": "¡Por las ramas!",
+      "etiqueta_grafo": "Clasificación binaria y por criterios",
+      "lineas_etiqueta": [
+        "Clasificación binaria",
+        "y por criterios"
+      ]
+    },
+    {
+      "id": "4.2",
+      "grado": "Grado 4°",
+      "nivel": "Primaria",
+      "titulo": "¡Qué ruido!",
+      "etiqueta_grafo": "I/O (N0), sensores (N0) y registro de datos (N0)",
+      "lineas_etiqueta": [
+        "I/O (N0),",
+        "sensores (N0) y",
+        "registro de datos (N0)"
+      ]
+    },
+    {
+      "id": "5.2",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Salvando a las tortugas: bucles",
+      "etiqueta_grafo": "MakeCode - micro:bit (N1): condicionales y conexión (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit (N1):",
+        "condicionales y conexión (N0)"
+      ]
+    },
+    {
+      "id": "6.3",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Invernaderos",
+      "etiqueta_grafo": "MakeCode - micro:bit: variables (N0), sensores (N0), operaciones (N0) y pines (N0)",
+      "lineas_etiqueta": [
+        "MakeCode - micro:bit:",
+        "variables (N0), sensores (N0),",
+        "operaciones (N0) y pines (N0)"
+      ]
+    },
+    {
+      "id": "7.2",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Arreglos que ayudan",
+      "etiqueta_grafo": "micro:bit: I/O (N1), sensores (N1), arreglos (N0), variables/operaciones (N2), y depuración (N0)",
+      "lineas_etiqueta": [
+        "micro:bit: I/O (N1), sensores (N1),",
+        "arreglos (N0), variables/operaciones (N2),",
+        "y depuración (N0)"
+      ]
+    },
+    {
+      "id": "7.3",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Simulaciones azarosas",
+      "etiqueta_grafo": "MakeCode (N1): bucles (N1), variables aleatorias (N1), funciones (N1) y radio (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1):",
+        "bucles (N1), variables aleatorias (N1), funciones (N1)",
+        "y radio (N0)"
+      ]
+    },
+    {
+      "id": "7.4",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "Tiempo atmosférico y clima",
+      "etiqueta_grafo": "Prácticas de datos: Excel (N0)",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Excel (N0)"
+      ]
+    },
+    {
+      "id": "8.1",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Helicóptero marciano: arreglos y funciones",
+      "etiqueta_grafo": "MakeCode (N1): funciones (N1), arreglos (N1), condicionales (N1) y estadística básica (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N1): funciones (N1),",
+        "arreglos (N1), condicionales (N1) y",
+        "estadística básica (N0)"
+      ]
+    },
+    {
+      "id": "8.2",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Llegar más rápido: arreglos y grafos",
+      "etiqueta_grafo": "Binario (N0), arreglos (N1), variables (N1), funciones (N1) y estadística básica (N0)",
+      "lineas_etiqueta": [
+        "Binario (N0), arreglos (N1),",
+        "variables (N1), funciones (N1) y",
+        "estadística básica (N0)"
+      ]
+    },
+    {
+      "id": "8.3",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Interactuando con el medio: pines y sensores",
+      "etiqueta_grafo": "MakeCode (N1) - micro:bit: I/O análogo y digital (N2), arreglos (N1) y condicionales (N1)",
+      "lineas_etiqueta": [
+        "MakeCode (N1) - micro:bit: I/O análogo y digital (N2),",
+        "arreglos (N1) y",
+        "condicionales (N1)"
+      ]
+    },
+    {
+      "id": "9.2",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Datos en todas partes",
+      "etiqueta_grafo": "Prácticas de datos: datos (N1), visualización (N2) y sesgos en los datos (N2)",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "datos (N1), visualización (N2)",
+        "y sesgos en los datos (N2)"
+      ]
+    },
+    {
+      "id": "10.1",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Certezas en la incertidumbre",
+      "etiqueta_grafo": "Prácticas de datos: Excel (N2), simulación matemática",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Excel (N2),",
+        "simulación matemática"
+      ]
+    },
+    {
+      "id": "10.3",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Desde mi perspectiva",
+      "etiqueta_grafo": "Prácticas de datos: visualización de datos, ética",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "visualización de datos,",
+        "ética"
+      ]
+    },
+    {
+      "id": "10.4",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Recolecta de datos",
+      "etiqueta_grafo": "Prácticas de datos: Phyphox (N0)",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Phyphox (N0)"
+      ]
+    },
+    {
+      "id": "11.2",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Los datos del mundo",
+      "etiqueta_grafo": "Prácticas de datos: Excel (N2) y limitaciones y sesgos de datos",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Excel (N2) y",
+        "limitaciones y sesgos de datos"
+      ]
+    },
+    {
+      "id": "11.4",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Pasar rápido",
+      "etiqueta_grafo": "MakeCode (N2): pines (N2), sensores y actuadores (N2) y realimentación (N0)",
+      "lineas_etiqueta": [
+        "MakeCode (N2):",
+        "pines (N2), sensores y actuadores (N2)",
+        "y realimentación (N0)"
+      ]
+    },
+    {
+      "id": "11.5",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Científicas(os) en las aulas",
+      "etiqueta_grafo": "Modelación y simulación: PhET (N0)",
+      "lineas_etiqueta": [
+        "Modelación y simulación:",
+        "PhET (N0)"
+      ]
+    }
+  ],
+  "aristas": [
+    {
+      "from": "T.2",
+      "to": "1.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "1.4",
+      "to": "2.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "2.3",
+      "to": "3.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "3.3",
+      "to": "4.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "4.2",
+      "to": "5.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.2",
+      "to": "6.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.3",
+      "to": "7.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.2",
+      "to": "7.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.3",
+      "to": "7.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.4",
+      "to": "8.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.1",
+      "to": "8.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.2",
+      "to": "8.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.3",
+      "to": "9.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.2",
+      "to": "10.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.1",
+      "to": "10.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.3",
+      "to": "10.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.4",
+      "to": "11.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "11.2",
+      "to": "11.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "11.4",
+      "to": "11.5",
+      "relacion": "Progresión temática"
+    }
+  ]
+}

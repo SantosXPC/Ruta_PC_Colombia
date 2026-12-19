@@ -1,0 +1,58 @@
+{
+  "codigo": "5.2",
+  "titulo": "Salvando a las tortugas: bucles",
+  "saberes_previos_requeridos": [
+    "Identificación de acciones y eventos que se repiten en la vida diaria.",
+    "Concepto básico de algoritmos y secuencias lógicas.",
+    "Reconocimiento de patrones en situaciones cotidianas o secuencias sencillas.",
+    "Nociones básicas de navegación en el entorno MakeCode y uso de bloques."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo que ayudan a recordar y profundizar en el concepto de bucles o ciclos para controlar la ejecución de algoritmos y programas sencillos. A través de actividades desconectadas y conectadas con la tarjeta micro:bit, los estudiantes mejoran sus habilidades de reconocimiento de patrones, lectura y creación de diagramas de flujo, y el uso de variables físicas como la temperatura para resolver una problemática realista de conservación de tortugas marinas.",
+  "aprendizajes": [
+    "Subdividir tareas complejas en otras más sencillas.",
+    "Identificar grupos de pasos que se repiten en un algoritmo o programa y reconocerlos como oportunidades para el uso de bucles.",
+    "Usar diagramas para representar algoritmos que incluyen bucles y condicionales.",
+    "Usar variables físicas en algoritmos.",
+    "Usar el sensor de temperatura para recuperar o transmitir datos a un microprocesador.",
+    "Crear y depurar programas que incluyan bucles de diferentes tipos (repetir, mientras, para siempre)."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se afianza el concepto de bucle a través de la simplificación de instrucciones orales y escritas en algoritmos varios, utilizando ejemplos de la vida cotidiana y un ejercicio práctico de trayectoria para llevar tortugas hacia su nido."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se presentan los diagramas de flujo como una forma de escribir y representar instrucciones. La clase practica la lectura y depuración de diagramas de flujo que incluyen bucles finitos y condicionales mediante coreografías y juegos de tarjetas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Computación física",
+      "desarrollo": "Se transfiere el concepto de bucles al editor MakeCode. Se aprende a utilizar bloques para repetir instrucciones en los programas, anidar bucles y controlar secuencias mediante botones de la micro:bit."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Prácticas de datos y computación física",
+      "desarrollo": "Se continúa usando bucles en MakeCode controlados con variables de entrada como los botones y el sensor de temperatura integrado, simulando y cargando programas en la micro:bit."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Computación física y resolución de problemas",
+      "desarrollo": "Se aplica lo aprendido a la solución de una problemática realista: programar un dispositivo para que los biólogos puedan monitorear la temperatura de incubación de los huevos de tortugas marinas y tomar decisiones basadas en rangos térmicos."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ciencias naturales (medición de variables físicas como la temperatura para futuras experiencias científicas).",
+    "Glosario incluido con conceptos clave como bucles, bucles infinitos, bucles mientras que, bucles repetir un número de veces, diagrama de flujo, reconocimiento de patrones y depuración.",
+    "Materiales requeridos: Tarjetas de anexos recortables, dispositivos con acceso a MakeCode y tarjetas micro:bit con cables USB y portapilas.",
+    "Autoría: Equipo de autores de ACOFI, Ministerio de Tecnologías de la Información y las Comunicaciones, British Council y asesoría de la British Computer Society (BCS).",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

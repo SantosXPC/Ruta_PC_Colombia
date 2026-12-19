@@ -1,0 +1,42 @@
+{
+  "codigo": "articles-403227_recurso_1",
+  "titulo": "articles-403227_recurso_1",
+  "saberes_previos_requeridos": [
+    "Comprensión de instrucciones básicas y secuenciales",
+    "Nociones espaciales y de conteo elemental",
+    "Reconocimiento de patrones visuales y características físicas"
+  ],
+  "resumen_de_la_guia": "Esta guía presenta la progresión completa de los aprendizajes en Pensamiento Computacional desde el grado Transición hasta el grado 11°, abarcando ejes temáticos como algoritmos, patrones, abstracción, programación, prácticas de datos, computación física, modelación, inteligencia artificial, seguridad digital, equidad y ética de la información.",
+  "aprendizajes": [
+    "Desarrollar el pensamiento computacional de forma progresiva desde Transición hasta 11°",
+    "Comprender y aplicar conceptos de algoritmos, programación y depuración",
+    "Analizar, recolectar y visualizar datos e información",
+    "Implementar soluciones mediante computación física y robótica educativa",
+    "Reflexionar sobre la inteligencia artificial, la seguridad digital y la ética tecnológica"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Actividades estructuradas desde la identificación de rutinas diarias y secuencias físicas en Transición hasta la programación en lenguajes avanzados como Python en grados superiores."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Uso de editores en bloques, Scratch, MakeCode con micro:bit, estructuras de control condicionales y desarrollo de software avanzado."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Mixta",
+      "enfoque": "Prácticas de datos",
+      "desarrollo": "Clasificación, construcción de tablas, gráficos estadísticos, manejo de bases de datos y hojas de cálculo en grados avanzados."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Progresión estructurada por grados desde Transición hasta 11°",
+    "Apoyado por British Council y el programa Colombia Programá",
+    "Integra múltiples dimensiones del pensamiento computacional incluyendo aspectos éticos y de equidad"
+  ]
+}

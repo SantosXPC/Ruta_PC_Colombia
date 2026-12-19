@@ -1,0 +1,116 @@
+{
+  "guia_id": "6.2",
+  "archivo_pdf": "articles-411778_recurso_1.pdf",
+  "isbn": "978-628-7934-74-0",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "grado_numerico": 6,
+  "guia": "Guía 2",
+  "guia_numerico": 2,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "¿Cómo se propagan los virus?",
+  "identificacion_de-los_aprendizajes": [
+    "APAD",
+    "LPD",
+    "MS"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Modelación y simulación"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Scratch",
+      "nivel": "N1",
+      "subtema_canonico": "scratch"
+    },
+    {
+      "tema": "Funciones",
+      "nivel": "N0",
+      "subtema_canonico": "funciones"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "6.1",
+        "grado": "Grado 6°",
+        "titulo": "Certezas en la incertidumbre"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "6.3",
+        "grado": "Grado 6°",
+        "titulo": "Invernaderos"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "3.1",
+            "grado": "Grado 3°",
+            "titulo_guia": "Un lenguaje para hablar con los computadores",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ],
+        "siguientes": [
+          {
+            "guia_id": "7.3",
+            "grado": "Grado 7°",
+            "titulo_guia": "Simulaciones azarosas",
+            "tema_origen": "Funciones",
+            "nivel_origen": "N0",
+            "tema_destino": "Funciones",
+            "nivel_destino": "N1",
+            "subtema_canonico": "funciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "8.1",
+            "grado": "Grado 8°",
+            "titulo_guia": "Helicóptero marciano: arreglos y funciones",
+            "tema_origen": "Funciones",
+            "nivel_origen": "N0",
+            "tema_destino": "Funciones",
+            "nivel_destino": "N1",
+            "subtema_canonico": "funciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "8.2",
+            "grado": "Grado 8°",
+            "titulo_guia": "Llegar más rápido: arreglos y grafos",
+            "tema_origen": "Funciones",
+            "nivel_origen": "N0",
+            "tema_destino": "Funciones",
+            "nivel_destino": "N1",
+            "subtema_canonico": "funciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "9.1",
+            "grado": "Grado 9°",
+            "titulo_guia": "Programación en la naturaleza",
+            "tema_origen": "Funciones",
+            "nivel_origen": "N0",
+            "tema_destino": "Funciones",
+            "nivel_destino": "N1",
+            "subtema_canonico": "funciones",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ]
+      }
+    }
+  ]
+}

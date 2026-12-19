@@ -1,0 +1,40 @@
+{
+  "codigo": "6.6",
+  "titulo": "Evaluación y proyectos",
+  "saberes_previos_requeridos": [
+    "Hacer un repaso sobre lo que implica estructurar un problema y organizar su solución en el marco de un proyecto, para lo cual se sugiere utilizar la Guía 6 de grado 5°, sesiones 2 a 4."
+  ],
+  "resumen_de_la_guia": "Esta guía presenta diferentes oportunidades para verificar y aplicar lo aprendido en las guías de grado 6. Además, se sugieren algunos proyectos para que, con la ayuda del docente, los estudiantes seleccionen uno y lo desarrollen en grupo o lo usen como inspiración para crear su propia idea orientada a dar solución a una necesidad del entorno.",
+  "aprendizajes": [
+    "Una reflexión sobre la participación de las mujeres en áreas de ciencias de la computación.",
+    "Plantear y desarrollar la solución de alguno de los proyectos propuestos.",
+    "Conocer las brechas de género en el interés por estudiar carreras asociadas a ciencias de la computación.",
+    "Conocer algunas de las causas de estas brechas.",
+    "Planteamiento y desarrollo de la solución de la prueba propuesta."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Equidad en el acceso y la participación en el mundo digital",
+      "desarrollo": "Se conoce una persona que trabaja en computación mediante un video (entrevista a Sandra Rojas) y se analizan datos de participación de las mujeres en áreas de la computación, discutiendo las brechas de género y sus causas."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Desconectada",
+      "enfoque": "Prácticas de datos y Computación física",
+      "desarrollo": "Se presenta una prueba de papel y lápiz (Anexo 2.1) para verificar los conocimientos logrados en las guías pedagógicas del grado de manera individual y sin dispositivos electrónicos."
+    },
+    {
+      "numero": "3-5",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Prácticas de datos y Computación física",
+      "desarrollo": "Se presentan 3 opciones de proyecto (Anexos 3.1, 3.2 y 3.3) para elegir una o diseñar una inspiración propia, aplicando la metodología de Pensamiento de Diseño (Design Thinking): empatizar, estructurar, idear, prototipar y probar, y finalizar la propuesta."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Materiales requeridos por grupo o estudiante: Anexo 1.1, Anexo 2.1, Anexos 3.1, 3.2 y 3.3.",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "Instituciones que apoyan: Ministerio de Tecnologías de la Información y las Comunicaciones, British Council, Colombia Programa, British Computer Society (BCS) y ACOFI."
+  ]
+}

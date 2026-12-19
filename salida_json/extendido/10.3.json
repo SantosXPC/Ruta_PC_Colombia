@@ -1,0 +1,57 @@
+{
+  "codigo": "10.3",
+  "titulo": "Desde mi perspectiva",
+  "saberes_previos_requeridos": [
+    "Conceptos básicos de recolección y análisis de datos.",
+    "Comprensión lectora e interpretación básica de gráficos estadísticos.",
+    "Nociones iniciales sobre derechos humanos, equidad de género y ciudadanía global."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a reflexionar sobre la manera en que los estudiantes pueden ser parte de una ciudadanía global activa y comprometida con los retos globales de la sociedad actual, el cumplimiento de la Agenda 2030 y los Objetivos de Desarrollo Sostenible (en particular el ODS 5). A través del análisis de datos, estereotipos de género y modelos matemáticos de predicción de tendencias, la guía fomenta el uso de recursos TIC para promover la igualdad de oportunidades y visibilizar referentes en áreas STEM.",
+  "aprendizajes": [
+    "Reflexionar sobre temas de interés global a partir del análisis de datos.",
+    "Recoger, procesar e interpretar datos para aplicarlos en un contexto de la vida real.",
+    "Comparar los resultados obtenidos a través de los datos con sus propias predicciones.",
+    "Implementar buenas prácticas de visualización de datos para presentar los resultados.",
+    "Analizar estereotipos en relación con las profesiones.",
+    "Identificar y promover modelos de rol, mujeres y hombres, en las áreas STEM."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Desconectada",
+      "enfoque": "Análisis de estereotipos y brechas de género en la sociedad.",
+      "desarrollo": "Se estudia cómo los estereotipos afectan la construcción de una identidad personal saludable y cómo las brechas de género han estado presentes en la historia de las sociedades. Los estudiantes analizan afirmaciones con estereotipos, debaten sus efectos y proponen alternativas para eliminarlos."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Desconectada",
+      "enfoque": "Análisis de datos locales y el ODS 5 sobre equidad de género.",
+      "desarrollo": "Se analizan datos relacionados con la equidad de género a nivel local mediante encuestas (Anexos 2.1 y 2.2), calculando proporciones y creando infografías para evaluar el cumplimiento del indicador 5.5 de las Naciones Unidas."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Conectada",
+      "enfoque": "Estrategias de análisis de datos y datos faltantes utilizando Excel.",
+      "desarrollo": "Los estudiantes interactúan con datos reales del Banco Mundial y gráficos de los ODS para comprender temas de interés global y analizar la importancia de reconocer los datos faltantes en un conjunto de información."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Conectada",
+      "enfoque": "Predicción de comportamientos futuros a partir de tendencias y modelos matemáticos.",
+      "desarrollo": "Se analizan gráficos sobre la tasa de participación en el mercado laboral por género (2019-2022) para aprender a predecir el panorama futuro y diseñar afiches o infografías sobre la equidad de género."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Conectada",
+      "enfoque": "Proyecto TIC y promoción de modelos de rol en áreas STEM.",
+      "desarrollo": "Se desarrolla un proyecto usando recursos TIC para promover la equidad de género, visibilizando a mujeres y hombres destacados en áreas STEM mediante fichas e historias inspiradoras."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ética y Valores, Ciencias Sociales y Matemáticas.",
+    "Glosario incluido con términos clave como brechas de género e infografía.",
+    "Materiales requeridos: Dispositivos con acceso a Internet, Excel, cartulina, tijeras, marcadores y colores.",
+    "Obra desarrollada en el marco de Colombia Programa, iniciativa del Ministerio TIC y el British Council, con asesoría de la British Computer Society (BCS) y la Asociación Colombiana de Facultades de Ingeniería (ACOFI).",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

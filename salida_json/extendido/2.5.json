@@ -1,0 +1,62 @@
+{
+  "codigo": "2.5",
+  "titulo": "Las pantallas y yo",
+  "saberes_previos_requeridos": [
+    "Experiencia previa con programación básica y animaciones en ScratchJr.",
+    "Reconocimiento de conceptos computacionales elementales trabajados en guías anteriores."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes reconocen el tiempo que dedican a las pantallas, cómo se sienten y qué impactos tiene esto en sus vidas. Analizan otras formas de entretenimiento y la importancia de desconectarse para prestar atención a los demás. Se incluye una actividad final con las familias para revisar hábitos en casa y promover un uso responsable y balanceado de las pantallas.",
+  "aprendizajes": [
+    "Identificar la presencia de tecnologías con pantallas en el entorno.",
+    "Reconocer que pasar demasiado tiempo usando tecnologías digitales puede afectar las emociones.",
+    "Buscar estrategias para lograr un balance entre el tiempo dedicado a los computadores y el resto de actividades cotidianas.",
+    "Reconocer que usar dispositivos genera diferentes emociones y la necesidad de hacer pausas.",
+    "Identificar posturas apropiadas para el uso de dispositivos con pantallas.",
+    "Identificar alternativas de entretenimiento que no requieran tecnología informática o pantallas.",
+    "Analizar comportamientos y formas de desconectarse de los dispositivos digitales."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Se realiza una encuesta y un pictograma para identificar los dispositivos con pantalla que se usan con más frecuencia en la vida cotidiana."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Se exploran las emociones ligadas al uso de dispositivos con pantallas utilizando emoticones y situaciones cotidianas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Se analizan las posturas corporales adoptadas al usar dispositivos y se reconocen las posturas apropiadas y saludables."
+    },
+    {
+      "numero": "Sesion 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Se exploran y vivencian alternativas de entretenimiento diferentes al uso de pantallas recreativas a través de estaciones de juego."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Se analizan casos sobre el uso de dispositivos y se proponen estrategias para reducir el tiempo en pantallas y reconocer la necesidad de alejarse de ellos."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada con participación de la familia",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición / Lógica, programación y depuración",
+      "desarrollo": "Clase abierta con las familias para compartir lo aprendido, reflexionar sobre el uso de la tecnología en el hogar y establecer acuerdos de uso responsable."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ética y valores (habilidades socioemocionales y respeto) y Educación física (hábitos de vida saludable y posturas).",
+    "Materiales requeridos: Anexos recortables (anexos de dispositivos, emoticones, tarjetas de posturas), hojas de trabajo, temporizador y materiales para estaciones (libros, juegos de mesa, colores, plastilina).",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional (CC BY-NC 4.0).",
+    "Entidades participantes: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, British Computer Society (BCS), ACOFI y Colombia Programa."
+  ]
+}

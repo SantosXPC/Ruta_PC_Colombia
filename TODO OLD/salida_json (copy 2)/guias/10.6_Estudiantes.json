@@ -1,0 +1,131 @@
+{
+  "codigo_progresion": "10.6",
+  "archivo_pdf": "articles-411813_recurso_1.pdf",
+  "isbn": "978-628-7935-33-4",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 10°",
+  "guia": "Guía 6",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Evaluación y proyectos",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "10.6",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración",
+      "Computación física"
+    ],
+    "tema_en_poster": "10.6 Evaluación y proyectos",
+    "descripcion_breve_poster": "",
+    "items_literales_poster": [],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Lógica, programación y depuración",
+        "nivel_habilidad": ""
+      },
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Computación física",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Revisa la guía 6 de grado 5°, sesiones 2 a 4, donde se explica lo que implica estructurar un problema y organizar su solución en el marco de un proyecto",
+    "Identificación de los aprendizajes En esta guía se incluye un enlace a un video mediante el cual conocerás al docente Agustín Moreno Cañadas, quien trabaja como docente de criptografía y seguridad de la información",
+    "Asimismo, se propone un instrumento de evaluación que permite medir la apropiación de los aprendizajes logrados con las guías de este grado",
+    "Además, se sugieren un par de proyectos con el fin de que, con la ayuda de tu docente, puedas seleccionar uno y desarrollarlo junto a un grupo de compañeras y compañeros, o usarlos como inspiración para crear su propia idea de proyecto, enmarcada en dar solución a una de las necesidades que hayan identificado en su entorno",
+    "Desarrollar un proyecto es una excelente forma de aplicar de forma tangible todo lo que se ha aprendido",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Verás una entrevista realizada a una persona que trabaja en computación y examinarás algunos hitos históricos en relación con el pensamiento computacional. Se presenta una prueba de papel y lápiz para verificar los conocimientos logrados con las guías pedagógicas del grado. Se propone adelantar alguno de los dos proyectos sugeridos u otro proyecto parecido que tu docente considere apropiado. Sesión 2 Sesión 3",
+  "secuencia_de_la_guia": [
+    "Resumen de las sesiones Aplicar los conocimientos de programación en Python y de análisis de datos para la resolución de problemas.",
+    "Reflexionar sobre la participación de las mujeres en áreas de ciencias de la computación.",
+    "Equidad en el acceso y la participación en el mundo digital Si se requiere Identificar las contribuciones de diferentes hombres y mujeres a la computación.",
+    "Proponer formas en las que se pueden visibilizar experiencias significativas de personas de la comunidad asociadas a la computación.",
+    "Analizar el impacto de la participación inequitativa en el uso de la tecnología."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 40% de avance de la sesión Anexos Anexos 1.1 Anexos 1.2 En esta sesión tendrás la oportunidad de ver una entrevista que se le hizo a Agustín Moreno Cañadas, docente universitario que enseña cómo hacer uso de la criptografía para hacer que la información sea segura en Internet. Su ejemplo te ayudará a ver cómo las matemáticas y la computación se relacionan y brindan oportunidades en diferentes campos laborales. Igualmente, examinarás las contribuciones que diferentes hombres y mujeres han hecho en este campo. Para ello, organízate en un grupo de trabajo, siguiendo las indicaciones de tu docente. A continuación, examina el contenido de los Anexos 1.1 y 1.2, que muestran algunos hitos históricos importantes en el desarrollo de la computación. Respondan juntos las siguientes preguntas, buscando llegar a una respuesta de consenso. Luego, cuando su docente lo indique, compartan con toda la clase las respuestas logradas por el grupo. Sesión 1 1. ¿Cómo contribuyó Al-Juarismi a la computación? 2. ¿Qué aportes dieron las mujeres referenciadas al desarrollo de la computación? 3. ¿En qué se parecen los aportes de Grace Hooper y John Von Neumann? 4. ¿Saben de otros hombres y mujeres que hayan contribuido al desarrollo tecnológico y la computación? 5. ¿Qué creen que podrían hacer para dar a conocer a otras personas de la comunidad educativa las experiencias y contribuciones de personas de su entorno que se dedican a la computación? Enlace Anexo Anexo 1.3 Esta sección corresponde al 80% de avance de la sesiónConectadas",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 40% de avance de la sesión Anexos Anexos 1.1 Anexos 1.2 En esta sesión tendrás la oportunidad de ver una entrevista que se le hizo a Agustín Moreno Cañadas, docente universitario que enseña cómo hacer uso de la criptografía para hacer que la información sea segura en Internet. Su ejemplo te ayudará a ver cómo las matemáticas y la computación se relacionan y brindan oportunidades en diferentes campos laborales. Igualmente, examinarás las contribuciones que diferentes hombres y mujeres han hecho en este campo. Para ello, organízate en un grupo de trabajo, siguiendo las indicaciones de tu docente. A continuación, examina el contenido de los Anexos 1.1 y 1.2, que muestran algunos hitos históricos importantes en el desarrollo de la computación. Respondan juntos las siguientes preguntas, buscando llegar a una respuesta de consenso. Luego, cuando su docente lo indique, compartan con toda la clase las respuestas logradas por el grupo. Sesión 1 1. ¿Cómo contribuyó Al-Juarismi a la computación? 2. ¿Qué aportes dieron las mujeres referenciadas al desarrollo de la computación? 3. ¿En qué se parecen los aportes de Grace Hooper y John Von Neumann? 4. ¿Saben de otros hombres y mujeres que hayan contribuido al desarrollo tecnológico y la computación? 5. ¿Qué creen que podrían hacer para dar a conocer a otras personas de la comunidad educativa las experiencias y contribuciones de personas de su entorno que se dedican a la computación? Enlace Anexo Anexo 1.3 Esta sección corresponde al 80% de avance de la sesiónConectadas",
+  "si_se_requiere": "Identificar las contribuciones de diferentes hombres y mujeres a la computación. Proponer formas en las que se pueden visibilizar experiencias significativas de personas de la comunidad asociadas a la computación. Analizar el impacto de la participación inequitativa en el uso de la tecnología. Anexos 1.1, 1.2 y 1.3. 40% 40% 20% Aprendizajes esperados Duración sugerida 1Sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por estudiante: Material para la sesión",
+  "si_se_requiere_modificado": "Identificar las contribuciones de diferentes hombres y mujeres a la computación. Proponer formas en las que se pueden visibilizar experiencias significativas de personas de la comunidad asociadas a la computación. Analizar el impacto de la participación inequitativa en el uso de la tecnología. Anexos 1.1, 1.2 y 1.3. 40% 40% 20% Aprendizajes esperados Duración sugerida 1Sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por estudiante: Material para la sesión",
+  "recomendacion": "para ajustes de la versión final de las guías. Prácticas de datos Lógica, programación y depuración Aprendizajes de la guía Revisa la guía 6 de grado 5°, sesiones 2 a 4, donde se explica lo que implica estructurar un problema y organizar su solución en el marco de un proyecto. Identificación de los aprendizajes En esta guía se incluye un enlace a un video mediante el cual conocerás al docente Agustín Moreno Cañadas, quien trabaja como docente de criptografía y seguridad de la información. Asimismo, se propone un instrumento de",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Prácticas de datos Lógica, programación y depuración Aprendizajes de la guía Revisa la guía 6 de grado 5°, sesiones 2 a 4, donde se explica lo que implica estructurar un problema y organizar su solución en el marco de un proyecto. Identificación de los aprendizajes En esta guía se incluye un enlace a un video mediante el cual conocerás al docente Agustín Moreno Cañadas, quien trabaja como docente de criptografía y seguridad de la información. Asimismo, se propone un instrumento de",
+  "nota": "",
+  "evaluacion": "que permite medir la apropiación de los aprendizajes logrados con las guías de este grado. Además, se sugieren un par de proyectos con el fin de que, con la ayuda de tu docente, puedas seleccionar uno y desarrollarlo junto a un grupo de compañeras y compañeros, o usarlos como inspiración para crear su propia idea de proyecto, enmarcada en dar solución a una de las necesidades que hayan identificado en su entorno. Desarrollar un proyecto es una excelente forma de aplicar de forma tangible todo lo que se ha aprendido. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Verás una entrevista realizada a una persona que trabaja en computación y examinarás algunos hitos históricos en relación con el pensamiento computacional. Se presenta una prueba de papel y lápiz para verificar los conocimientos logrados con las guías pedagógicas del grado. Se propone adelantar alguno de los dos proyectos sugeridos u otro proyecto parecido que tu docente considere apropiado.",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Resumen de las sesiones Aplicar los conocimientos de programación en Python y de análisis de datos para la resolución de problemas.",
+        "Reflexionar sobre la participación de las mujeres en áreas de ciencias de la computación.",
+        "Equidad en el acceso y la participación en el mundo digital Si se requiere Identificar las contribuciones de diferentes hombres y mujeres a la computación.",
+        "Proponer formas en las que se pueden visibilizar experiencias significativas de personas de la comunidad asociadas a la computación.",
+        "Analizar el impacto de la participación inequitativa en el uso de la tecnología."
+      ],
+      "momentos_clase": {
+        "inicio": "Esta sección corresponde al 40% de avance de la sesión Anexos Anexos 1.1 Anexos 1.2 En esta sesión tendrás la oportunidad de ver una entrevista que se le hizo a Agustín Moreno Cañadas, docente universitario que enseña cómo hacer uso de la criptografía para hacer que la información sea segura en Internet. Su ejemplo te ayudará a ver cómo las matemáticas y la computación se relacionan y brindan oportunidades en diferentes campos laborales. Igualmen",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": [
+          "Material para la sesión"
+        ]
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

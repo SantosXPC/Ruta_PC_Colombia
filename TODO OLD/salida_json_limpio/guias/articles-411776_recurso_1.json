@@ -1,0 +1,159 @@
+{
+  "guia_id": "6.1",
+  "archivo_pdf": "articles-411776_recurso_1.pdf",
+  "isbn": "978-628-7934-69-6",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "grado_numerico": 6,
+  "guia": "Guía 1",
+  "guia_numerico": 1,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Certezas en la incertidumbre",
+  "identificacion_de-los_aprendizajes": [
+    "APAD",
+    "LPD",
+    "CF"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Computación física"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "MakeCode - micro:bit",
+      "nivel": "N1",
+      "subtema_canonico": "makecode_microbit"
+    },
+    {
+      "tema": "Condicionales",
+      "nivel": "N1",
+      "subtema_canonico": "condicionales_logica"
+    },
+    {
+      "tema": "Variables aleatorias",
+      "nivel": "N0",
+      "subtema_canonico": "variables_operaciones"
+    },
+    {
+      "tema": "Bucles",
+      "nivel": "N0",
+      "subtema_canonico": "bucles"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "5.6",
+        "grado": "Grado 5°",
+        "titulo": "Evaluación y proyectos"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "6.2",
+        "grado": "Grado 6°",
+        "titulo": "¿Cómo se propagan los virus?"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "5.1",
+            "grado": "Grado 5°",
+            "titulo_guia": "Luces, códigos y mensajes visuales: introducción a MakeCode",
+            "tema_origen": "MakeCode - micro:bit",
+            "nivel_origen": "N0",
+            "tema_destino": "MakeCode - micro:bit",
+            "nivel_destino": "N1",
+            "subtema_canonico": "makecode_microbit",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "5.2",
+            "grado": "Grado 5°",
+            "titulo_guia": "Salvando a las tortugas: bucles",
+            "tema_origen": "Condicionales",
+            "nivel_origen": "N0",
+            "tema_destino": "Condicionales",
+            "nivel_destino": "N1",
+            "subtema_canonico": "condicionales_logica",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ],
+        "siguientes": [
+          {
+            "guia_id": "9.1",
+            "grado": "Grado 9°",
+            "titulo_guia": "Programación en la naturaleza",
+            "tema_origen": "MakeCode - micro:bit",
+            "nivel_origen": "N1",
+            "tema_destino": "MakeCode",
+            "nivel_destino": "N2",
+            "subtema_canonico": "makecode_microbit",
+            "tipo_relacion": "N1 -> N2"
+          },
+          {
+            "guia_id": "7.1",
+            "grado": "Grado 7°",
+            "titulo_guia": "Domina las condiciones",
+            "tema_origen": "Condicionales",
+            "nivel_origen": "N1",
+            "tema_destino": "Condicionales",
+            "nivel_destino": "N2",
+            "subtema_canonico": "condicionales_logica",
+            "tipo_relacion": "N1 -> N2"
+          },
+          {
+            "guia_id": "7.3",
+            "grado": "Grado 7°",
+            "titulo_guia": "Simulaciones azarosas",
+            "tema_origen": "Variables aleatorias",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables aleatorias",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "8.2",
+            "grado": "Grado 8°",
+            "titulo_guia": "Llegar más rápido: arreglos y grafos",
+            "tema_origen": "Variables aleatorias",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "10.2",
+            "grado": "Grado 10°",
+            "titulo_guia": "Listas en Python",
+            "tema_origen": "Variables aleatorias",
+            "nivel_origen": "N0",
+            "tema_destino": "Variables",
+            "nivel_destino": "N1",
+            "subtema_canonico": "variables_operaciones",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "7.3",
+            "grado": "Grado 7°",
+            "titulo_guia": "Simulaciones azarosas",
+            "tema_origen": "Bucles",
+            "nivel_origen": "N0",
+            "tema_destino": "Bucles",
+            "nivel_destino": "N1",
+            "subtema_canonico": "bucles",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ]
+      }
+    }
+  ]
+}

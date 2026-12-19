@@ -1,0 +1,64 @@
+{
+  "codigo": "1.5",
+  "titulo": "Tecnología digital a mi alrededor",
+  "saberes_previos_requeridos": [
+    "Identificación de objetos y artefactos del entorno cotidiano y su uso básico."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes de primer grado se aproximan paulatinamente, partiendo de los artefactos en general para luego discriminar aquellos que tienen tecnologías digitales. Igualmente, comienzan a conocer algunas pautas para el manejo correcto y seguro de estas tecnologías digitales.",
+  "aprendizajes": [
+    "Reconocer que las tecnologías digitales hacen parte de la vida cotidiana en aspectos que no son solo recreativos.",
+    "Reconocer que muchas tecnologías digitales no tienen pantallas como un computador.",
+    "Identificar algunos usos correctos e incorrectos de algunas tecnologías digitales.",
+    "Distinguir artefactos naturales de los artificiales.",
+    "Mencionar el propósito y uso de algunos artefactos.",
+    "Identificar artefactos que requieren de electricidad para funcionar.",
+    "Identificar artefactos que tienen pantallas.",
+    "Reconocer algunos artefactos del contexto que tienen tecnología digital.",
+    "Identificar nuevos artefactos con tecnología digital de entornos más amplios.",
+    "Explicar y justificar algunas acciones apropiadas e inadecuadas al usar tecnologías digitales."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Distinguir artefactos naturales de los artificiales y su uso.",
+      "desarrollo": "Los estudiantes hacen un recorrido por el salón y la escuela identificando cosas, objetos y artefactos en su entorno, su uso y su procedencia artificial, construidos por las personas. Se realiza una puesta en común y un gráfico de anclaje."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Identificar artefactos que requieren de electricidad (pilas o conexión) y pantallas.",
+      "desarrollo": "Exploración de diferentes tipos de artefactos para identificar aquellos que requieren de electricidad para funcionar. Se trabaja con aparatos a pilas y se discuten las precauciones con la electricidad."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Reconocer artefactos del contexto que tienen tecnología digital.",
+      "desarrollo": "Los estudiantes buscan identificar entre un grupo de objetos y artefactos aquellos que usan electricidad y pantallas, denominándolos digitales. Utilizan una hoja de trabajo individual (Anexo 3.1)."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Identificar nuevos artefactos con tecnología digital en entornos más amplios.",
+      "desarrollo": "Exploración de aparatos para los cuales es difícil saber si son digitales y que posiblemente no son conocidos (como lavadoras modernas, automóviles, robots aspiradora, semáforos, ascensores)."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Seguridad en el uso de dispositivos digitales.",
+      "desarrollo": "Exploración en pequeños grupos de diferentes artefactos digitales tratando de identificar de qué se tratan, para qué sirven y algunos peligros de su mal uso o manejo incorrecto."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación formativa y de cierre.",
+      "desarrollo": "Recapitulación de todo lo aprendido y aplicación de una prueba escrita individual (Anexo 6.1) administrada en clase mediante lectura guiada por el docente."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: hábitos de salud importantes en el uso de dispositivos con pantallas y educación en tecnología.",
+    "Glosario: Artefacto como objeto o dispositivo creado por seres humanos.",
+    "Materiales requeridos: Hojas en blanco, lápices, cuadernos, aparatos pequeños a pila, recortes de revistas, anexos impresos.",
+    "Instituciones responsables: Ministerio de Tecnologías de la Información y las Comunicaciones, British Council, British Computer Society (BCS) y ACOFI bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

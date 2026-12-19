@@ -1,0 +1,62 @@
+{
+  "guia_id": "T.2",
+  "archivo_pdf": "articles-411766_recurso_1.pdf",
+  "isbn": "978-628-7934-00-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Transición",
+  "grado_numerico": 0,
+  "guia": "Guía 2",
+  "guia_numerico": 2,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Los animales que nos gustan",
+  "identificacion_de-los_aprendizajes": [
+    "APAD",
+    "PD"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Prácticas de datos"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Identificar patrones",
+      "nivel": null,
+      "subtema_canonico": "clasificacion_patrones"
+    },
+    {
+      "tema": "Comparar cantidades",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    },
+    {
+      "tema": "Utilizar tablas de una entrada",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "T.1",
+        "grado": "Transición",
+        "titulo": "Nuestro cuerpo"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "T.3",
+        "grado": "Transición",
+        "titulo": "Un mundo de dinosaurios"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

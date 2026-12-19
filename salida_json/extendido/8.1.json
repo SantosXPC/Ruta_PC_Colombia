@@ -1,0 +1,56 @@
+{
+  "codigo": "8.1",
+  "titulo": "Helicóptero marciano: arreglos y funciones",
+  "saberes_previos_requeridos": [
+    "Uso de variables y tipos de datos básicos",
+    "Estructuras de control secuenciales y condicionales",
+    "Uso básico del editor MakeCode con la tarjeta micro:bit"
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo orientadas a programar la micro:bit mediante un lenguaje de bloques, utilizando arreglos, condicionales y operaciones entre variables, con el fin de simular y validar los desplazamientos de un helicóptero usado en la exploración espacial. Se alterna entre actividades desconectadas y conectadas, usando el editor MakeCode.",
+  "aprendizajes": [
+    "Dividir programas complejos en funciones que dan solución a tareas más pequeñas y luego unirlas, usarlas o reutilizarlas.",
+    "Hacer pruebas y ajustar sus programas y algoritmos usando casos de prueba.",
+    "Controlar la ejecución de un programa o algoritmo usando condicionales, variables numéricas y booleanas y operadores de comparación.",
+    "Diseñar algoritmos para la solución de problemas incluyendo condicionales, variables, entradas, salidas y bucles.",
+    "Recolectar y manejar datos usando funciones y arreglos de datos sencillos.",
+    "Guardar datos en tablas y variables y hacer operaciones simples sobre estas."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Variables, almacenamiento de datos y tipos de variables",
+      "desarrollo": "Revisión del concepto de variable en computación, tipos de variables (texto, booleano, numérico), código ASCII y práctica en MakeCode para tomar medidas con sensores y almacenarlas en variables."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Uso de arreglos y variables booleanas",
+      "desarrollo": "Exploración de la necesidad de los arreglos para almacenar grandes cantidades de datos (como mediciones en un día), manejo de índices, creación de arreglos y uso de variables booleanas de control."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Concepto y uso de funciones",
+      "desarrollo": "Abordaje del concepto de funciones para simplificar la programación, paso de parámetros (arreglos) a funciones, documentación de código y validación mediante casos de prueba."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Diseño de un programa para controlar un helicóptero-robot",
+      "desarrollo": "Simulación y planificación de vuelos exploratorios en un tablero de coordenadas, aplicación práctica de validación de coordenadas mediante funciones y depuración."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Prueba, mejora y depuración del programa desarrollado",
+      "desarrollo": "Uso de herramientas de depuración paso a paso en MakeCode, incorporación de nuevas especificaciones al reto del helicóptero marciano y consolidación del programa completo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (coordenadas cartesianas y cálculos estadísticos), Lenguaje (comunicación visual y organizadores gráficos) y Ciencias Naturales (clima y condiciones atmosféricas).",
+    "Materiales requeridos por grupo: Dispositivo con acceso a MakeCode y tarjeta micro:bit.",
+    "Glosario clave incluido: Variable, Memoria, Bit, Arreglo, Índice, Función, Caso de prueba, Documentar el código, Depurar y Matriz.",
+    "Autoría institucional: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, British Computer Society (BCS) y ACOFI."
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "codigo_progresion": "3.4",
+  "isbn": "978-628-7934-40-5",
+  "licencia": "",
+  "grado": "Grado 3°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Te cuento",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "3.4",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "3.4 Te cuento",
+    "descripcion_breve_poster": "N1 - Programar en bloques; N1 - Usar un editor para; N1 - Scratch - Escenarios y.",
+    "items_literales_poster": [
+      "N1 - Programar en bloques",
+      "N1 - Usar un editor para",
+      "N1 - Scratch - Escenarios y"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía de 6 sesiones, sus estudiantes fortalecen sus habilidades de programación en Scratch y su pensamiento algorítmico, a través de la programación de una historia",
+    "Con las actividades de esta guía se espera que sus estudiantes puedan:"
+  ],
+  "resumen_de_la_guia": "Se revisa la estructura y los elementos de cuatro cuentos previamente seleccionados, para luego analizar uno de ellos desde el formato propuesto.",
+  "secuencia_de_la_guia": [
+    "Se programa la secuencia de todas las escenas del cuento, enlazándolas para formar y contar la historia completa. Individualmente, sus estudiantes completan una breve prueba de conocimientos. Grado 3º Guía 4 Docentes 7 Cada sesión indica los materiales requeridos. Se recomienda prepararlos previamente para que su distribución y recolección tome el menor tiempo posible. Se recomienda, igualmente, realizar las actividades propuestas antes de trabajarlas con sus estudiantes. Este es un factor clave en la planeación. Si no dispone de los materiales y elementos tecnológicos indicados, puede usar otras alternativas, teniendo cuidado de no reducir el alcance de los aprendizajes por una selección de un material alternativo que no sea apropiado. En esta guía se trabaja con Scratch, por lo que es necesario contar con computadores y acceso a Internet, o disponer de la aplicación de escritorio instalada previamente. Si es imposible tener al menos algunos computadores con este aplicativo, y no dispone de otro material que lo pueda reemplazar adecuadamente, las actividades no podrán ser realizadas.",
+    "Historias animadas Planeamos las escenas Personajes Fondos",
+    "Por ejemplo, haga pruebas cambiando los tiempos de espera.",
+    "Invite a sus estudiantes a predecir lo que va a suceder.",
+    "Observen cómo los textos se mezclan cuando los tiempos de espera son muy cortos, y cómo puede volverse aburrido si los tiempos de espera son muy extensos.",
+    "Historias animadas Planeamos las escenas Cuando los personajes hablan entre ellos se llaman Personajes Diálogos Fondos"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 40% de avance de la sesión ¿Alguna vez se han preguntado cómo se crean los videos animados? ¿Cómo es posible que los personajes de los videos animados puedan hablar? Puede reemplazar el cuento propuesto por uno local si tiene seguridad de que cumpla con las características para la actividad. Sesión 1Grado 3º Guía 4 Docentes 11 Pida a sus estudiantes que formen grupos de dos a tres personas. Entregue a cada grupo una copia del",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 40% de avance de la sesión ¿Alguna vez se han preguntado cómo se crean los videos animados? ¿Cómo es posible que los personajes de los videos animados puedan hablar? Puede reemplazar el cuento propuesto por uno local si tiene seguridad de que cumpla con las características para la actividad. Sesión 1Grado 3º Guía 4 Docentes 11 Pida a los estudiantes que formen grupos de dos a tres personas. Entregue a cada grupo una copia del",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 3º Guía 4 Docentes 5 Aprendizajes de la guía En esta guía de 6 sesiones, sus estudiantes fortalecen sus habilidades de programación en Scratch y su pensamiento algorítmico, a través de la programación de una historia. Con las actividades de esta guía se espera que sus estudiantes puedan: Resumen de la guía Se revisa la estructura y los elementos de cuatro cuentos previamente seleccionados, para luego analizar uno de ellos desde el formato propuesto.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 3º Guía 4 Docentes 5 Aprendizajes de la guía En esta guía de 6 sesiones, los estudiantes fortalecen sus habilidades de programación en Scratch y su pensamiento algorítmico, a través de la programación de una historia. Con las actividades de esta guía se espera que los estudiantes puedan: Resumen de la guía Se revisa la estructura y los elementos de cuatro cuentos previamente seleccionados, para luego analizar uno de ellos desde el formato propuesto.",
+  "nota": "para quien enseña: la solución de la",
+  "evaluacion": "Se proponen cuatro herramientas para apoyarle en la evaluación de sus estudiantes: Al comienzo de este documento se mencionan los aprendizajes que enmarcan el trabajo en esta guía, bajo el título de “Aprendizajes de la guía”. Cada sesión comienza con la indicación de los aprendizajes esperados. Estos aprendizajes se encuentran en la sección “Aprendizajes esperados”. Al final de la guía, en la última sesión, se propone una evaluación, acompañada de una matriz con criterios de evaluación, en forma de lista de cotejo, que le facilitará valorar lo logrado por sus estudiantes en el análisis del resultado de la prueba que se propone. Finalmente, en el anexo de la Guía 0, se presenta una matriz con criterios de evaluación que le permitirá seguir el avance de sus estudiantes a lo largo del año y valorar el avance y el progreso logrado. Estas herramientas buscan brindar un apoyo en la labor de evaluación que cada docente realiza en el marco del sistema de evaluación de la institución, el cual, según las normas, debe ser definido por cada institución educativa.",
+  "preparacion_de_materiales_y_actividades": "Grado 3º Guía 4 Docentes 8 A continuación, se presentan algunos puntos de relación con otras áreas: Conexión con otras áreas Lenguaje La guía se conecta con el área de Lenguaje a través de la comunicación gráfica y digital, la elaboración de guiones gráficos y la expresión oral. Matemáticas A partir de la creación de imágenes para los objetos y los fondos el uso de coordenadas y números enteros para definir el movimiento y la posición de los objetos en el escenario, se identifican temáticas propias del área de Matemáticas. Esta guía es un recurso que busca facilitar la labor de quienes enseñan pensamiento computacional. No pretende ser una propuesta curricular completa. Para su uso requiere la adaptación y mediación pedagógica de quien enseña, teniendo en cuenta el contexto y las particularidades de sus estudiantes, así como el currículo institucional definido. La guía pedagógica y el currículo Grado 3º Guía 4 Docentes 9 Descomponer un problema en partes más pequeñas. Reconocer los elementos importantes en una situación. Copia de las portadas de los cuentos Alicia en el país de las maravillas, Pinocho, El flautista de Hamelin y Caperucita Roja, o de un cuento de su preferencia. Copia del Anexo 1.1 y 1.2. Se puede reemplazar por una impresión grande para ser usada por el/la docente. Dos copias del Anexo 1.1. Aprendizajes esperados Duración sugerida 40% 40% 20% Guía 4Grado 3º Material para la",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 5",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "resumen": "Se programa la secuencia de todas las escenas del cuento, enlazándolas para formar y contar la historia completa. Individualmente, sus estudiantes completan una breve prueba de conocimientos. Grado 3º Guía 4 Docentes 7 Cada sesión indica los materiales requeridos. Se recomienda prepararlos previamente para que su distribución y recolección tome el menor tiempo posible. Se recomienda, igualmente, realizar las actividades propuestas antes de trabajarlas con sus estudiantes. Este es un factor clave en la planeación. Si no dispone de los materiales y elementos tecnológicos indicados, puede usar otras alternativas, teniendo cuidado de no reducir el alcance de los aprendizajes por una selección de un material alternativo que no sea apropiado. En esta guía se trabaja con Scratch, por lo que es necesario contar con computadores y acceso a Internet, o disponer de la aplicación de escritorio instalada previamente. Si es imposible tener al menos algunos computadores con este aplicativo, y no dispone de otro material que lo pueda reemplazar adecuadamente, las actividades no podrán ser realizadas.",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en:"
+        ],
+        "material_por_grupo": [
+          "Inicie planteando las siguientes preguntas provocadoras a sus estudiantes: Explíqueles que existen herramientas que nos ayudan a la creación de historias animadas, pero antes de iniciar la creación es importante que conozcamos cuál es la estructura de una historia y todos los elementos que se deben incluir para darles vida",
+          "A partir de lo anterior, muestre al grupo de estudiantes las portadas o ilustraciones de los siguientes cuentos: Alicia en el país de las maravillas, Pinocho, El flautista de Hamelin y Caperucita Roja",
+          "Puede usar otros cuentos que sean de conocimiento de sus estudiantes",
+          "Trabajar sobre un cuento conocido evitará distractores",
+          "A medida que se muestran las imágenes, realice preguntas generales enfocadas en sus personajes, las características de estos y los hechos que ocurren en torno a estos cuentos",
+          "Algunas preguntas de referencia pueden ser las siguientes: Alicia en el país de las maravillas: ¿qué se puede decir sobre Alicia y los personajes que encuentra en su viaje? ¿Cómo son estos personajes? ¿Qué lugares visita Alicia y qué aventuras experimenta allí? Pinocho: ¿quién es el protagonista de la historia? ¿Cuál es el deseo principal de Pinocho al inicio del cuento? ¿Quién es Geppetto y cuál es su relación con Pinocho? ¿Qué función cumple el hada madrina en la historia de Pinocho? ¿Qué papel juega el grillo parlante en la vida de Pinocho?"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1",
+        "Anexo 2.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Historias animadas Planeamos las escenas Personajes Fondos"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Explique a sus estudiantes que, según la Real Academia de la Lengua Española, el diálogo se define como una “conversación entre dos o más personas, que alternativamente manifiestan sus ideas o afectos”",
+          "Teniendo en cuenta lo expresado anteriormente, solicite definir con sus propias palabras: Pregúnteles:"
+        ],
+        "material_por_grupo": [
+          "Material docente: Con las actividades de esta sesión se espera que sus estudiantes progresen en: Explique a sus estudiantes que, según la Real Academia de la Lengua Española, el diálogo se define como una “conversación entre dos o más personas, que alternativamente manifiestan sus ideas o afectos”",
+          "Teniendo en cuenta lo expresado anteriormente, solicite definir con sus propias palabras: Pregúnteles:"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 3.1",
+        "Anexo 3.2",
+        "Anexo 3.3"
+      ]
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Por ejemplo, haga pruebas cambiando los tiempos de espera.",
+        "Invite a sus estudiantes a predecir lo que va a suceder.",
+        "Observen cómo los textos se mezclan cuando los tiempos de espera son muy cortos, y cómo puede volverse aburrido si los tiempos de espera son muy extensos.",
+        "Historias animadas Planeamos las escenas Cuando los personajes hablan entre ellos se llaman Personajes Diálogos Fondos"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Dispositivo con acceso a Scratch",
+          "Inicie la sesión preguntando a sus estudiantes qué son los algoritmos y pida algunos ejemplos",
+          "Ayude a sus estudiantes a que recuerden que los algoritmos son listas de pasos que seguimos para hacer algo",
+          "Por ejemplo, cuando nos lavamos las manos, seguimos un orden: primero abrimos la llave, luego mojamos las manos, ponemos jabón, frotamos bien, enjuagamos y secamos",
+          "Si cambiamos el orden o saltamos un paso, no nos lavamos bien",
+          "Las computadoras también necesitan seguir pasos ordenados para hacer su trabajo y esos pasos se llaman algoritmos",
+          "En el caso específico de Scratch, estos algoritmos se utilizan para crear programas que controlan el comportamiento de los objetos y otros elementos en el proyecto",
+          "Estas instrucciones, pasos o procesos que nos llevan a la solución de un problema pueden ser sencillos y cotidianos como seguir la receta de un médico, abrir la puerta, lavarse las manos, etc",
+          "Mencione que, aunque durante esta guía han trabajado con historias, hay muchos tipos de algoritmos",
+          "Dirija una dinámica corta para decir en voz alta un algoritmo para algo cotidiano (lavarse los dientes, cepillarse el pelo, tender la cama)",
+          "Usted dice la situación y sus estudiantes toman turnos para decir una por una las instrucciones o pasos del algoritmo",
+          "Invíteles a usar instrucciones precisas y detalladas."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 3.1",
+        "Anexo 3.2",
+        "Anexo 3.3",
+        "Anexo 6.1"
+      ]
+    }
+  ]
+}

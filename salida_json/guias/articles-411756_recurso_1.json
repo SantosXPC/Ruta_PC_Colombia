@@ -1,0 +1,125 @@
+{
+  "guia_id": "3.1",
+  "archivo_pdf": "articles-411756_recurso_1.pdf",
+  "isbn": "978-628-7934-34-4",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 3°",
+  "grado_numerico": 3,
+  "guia": "Guía 1",
+  "guia_numerico": 1,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Un lenguaje para hablar con los computadores",
+  "identificacion_de-los_aprendizajes": [
+    "APAD",
+    "LPD"
+  ],
+  "ejes_tematicos": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Programar en bloques",
+      "nivel": "N1",
+      "subtema_canonico": "programar_bloques"
+    },
+    {
+      "tema": "Scratch",
+      "nivel": "N0",
+      "subtema_canonico": "scratch"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "2.5",
+        "grado": "Grado 2°",
+        "titulo": "Las pantallas y yo"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "3.2",
+        "grado": "Grado 3°",
+        "titulo": "El lado creativo"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "2.2",
+            "grado": "Grado 2°",
+            "titulo_guia": "Las misiones: nuevos lenguajes",
+            "tema_origen": "Programar en bloques",
+            "nivel_origen": "N0",
+            "tema_destino": "Programar en bloques",
+            "nivel_destino": "N1",
+            "subtema_canonico": "programar_bloques",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ],
+        "siguientes": [
+          {
+            "guia_id": "3.2",
+            "grado": "Grado 3°",
+            "titulo_guia": "El lado creativo",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "3.4",
+            "grado": "Grado 3°",
+            "titulo_guia": "¡Te cuento!",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch - Escenarios y animaciones",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "4.1",
+            "grado": "Grado 4°",
+            "titulo_guia": "Figuras y mosaicos",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "6.2",
+            "grado": "Grado 6°",
+            "titulo_guia": "¿Cómo se propagan los virus?",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          },
+          {
+            "guia_id": "7.1",
+            "grado": "Grado 7°",
+            "titulo_guia": "Domina las condiciones",
+            "tema_origen": "Scratch",
+            "nivel_origen": "N0",
+            "tema_destino": "Scratch",
+            "nivel_destino": "N1",
+            "subtema_canonico": "scratch",
+            "tipo_relacion": "N0 -> N1"
+          }
+        ]
+      }
+    }
+  ]
+}

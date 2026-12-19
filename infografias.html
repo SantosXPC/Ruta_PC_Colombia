@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería de Infografías y Recursos — Pensamiento Computacional (Colombia)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/build/pdf.min.mjs" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Visor curricular interactivo</p>
+        <h1>Galería de Infografías Curriculares</h1>
+        <p class="subtitle">
+          Visualizaciones de apoyo para analizar la progresión, dependencias e itinerarios de aula desde Transición hasta Grado 11°.
+          <br />Basado en Colombia Programa (MinTIC &amp; MEN · CC BY-NC 4.0).
+        </p>
+      </div>
+      <div class="header-actions">
+        <div class="view-tabs" role="tablist" aria-label="Navegación principal">
+          <a href="index.html" class="tab-btn tab-link">Volver al visor</a>
+          <a href="infografias.html" class="tab-btn tab-link is-active" aria-current="page">Infografías</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2> </h2>
+    <section id="galeria" class="infografia-grid" aria-label="Lista de recursos gráficos"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Fuente: Guías oficiales y Guías Introductorias de Colombia Programa · MinTIC &amp; MEN (CC BY-NC 4.0).</span>
+      <span class="footer-credit">
+        Imágenes generadas con Gemini y Gemini Notebook
+      </span>
+      <span class="footer-version">v2026.12.18-0106</span>
+    </div>
+  </footer>
+
+  <!-- Modal / Lightbox para imágenes y PDFs -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-content">
+      <div class="lightbox-header">
+        <h3 id="lightbox-title">Recurso</h3>
+        <button id="lightbox-close" class="lightbox-close" type="button">Cerrar ✕</button>
+      </div>
+      <div id="lightbox-body" class="lightbox-img-wrap"></div>
+    </div>
+  </div>
+
+  <script type="module">
+    import * as pdfjsLib from "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/build/pdf.min.mjs";
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.6.82/build/pdf.worker.min.mjs";
+
+    const MAPAS_DAG = [
+      {
+        id: "tema-1",
+        nombre: "Lógica y Prog.",
+        titulo: "3. Mapa de Dependencias (DAG) · Ruta 1: Lógica, Programación y Depuración",
+        archivo: "infografias/Gemini_Generated_Image (3).jpeg"
+      },
+      {
+        id: "tema-2",
+        nombre: "Comp. Física",
+        titulo: "3. Mapa de Dependencias (DAG) · Ruta 2: Computación Física y Robótica",
+        archivo: "infografias/Gemini_Generated_Image (7).jpeg"
+      },
+      {
+        id: "tema-3",
+        nombre: "Datos",
+        titulo: "3. Mapa de Dependencias (DAG) · Ruta 3: Prácticas de Datos y Visualización",
+        archivo: "infografias/Gemini_Generated_Image (4).jpeg"
+      },
+      {
+        id: "tema-4",
+        nombre: "IA y Ética",
+        titulo: "3. Mapa de Dependencias (DAG) · Ruta 4: IA, Ética y Seguridad Digital",
+        archivo: "infografias/Gemini_Generated_Image (5).jpeg"
+      },
+      {
+        id: "tema-5",
+        nombre: "Simulación",
+        titulo: "3. Mapa de Dependencias (DAG) · Ruta 5: Modelación y Simulación",
+        archivo: "infografias/Gemini_Generated_Image (6).jpeg"
+      }
+    ];
+
+    const INFOGRAFIAS = [
+      {
+        tipo: "infografia",
+        titulo: "1. Matriz de Cobertura Curricular (Heatmap)",
+        descripcion: "Distribución real de las 67 guías por grado escolar (Transición a 11°) y eje transversal en escala azul.",
+        archivo: "infografias/Gemini_Generated_Image_3e18cacc8e1ead74.jpeg"
+      },
+      {
+        tipo: "infografia",
+        titulo: "2. Carriles Temáticos (Swimlanes)",
+        descripcion: "Rutas de progresión por eje temático a lo largo de los ciclos escolares.",
+        archivo: "infografias/Gemini_Generated_Image_e396ef02b120c361.jpeg"
+      },
+      {
+        tipo: "dag-grupo",
+        titulo: "3. Mapa de Dependencias (Grafo DAG)",
+        descripcion: "Prerrequisitos, continuidades y conexiones agrupadas por las 5 rutas centrales.",
+        items: MAPAS_DAG
+      },
+      {
+        tipo: "infografia",
+        titulo: "4. Línea de Tiempo por Ciclos",
+        descripcion: "Evolución pedagógica, herramientas y saberes clave por ciclo educativo.",
+        archivo: "infografias/Gemini_Generated_Image_d3a1166d85b5d891.jpeg"
+      },
+      {
+        tipo: "infografia",
+        titulo: "5. Ruta Docente / Itinerario de Aula",
+        descripcion: "Paso a paso de planeación, implementación en aula, evaluación y sistematización.",
+        archivo: "infografias/Gemini_Generated_Image_6658846c75313e14.jpeg"
+      }
+    ];
+
+    const DOCUMENTOS_PDF = [
+      {
+        badge: "Presentación",
+        titulo: "Ruta del Pensamiento Computacional en Colombia",
+        archivo: "infografias/Ruta_del_Pensamiento_Computacional_en_Colombia.pdf"
+      },
+      {
+        badge: "Cómic",
+        titulo: "Así avanza el pensamiento computacional en Colombia",
+        archivo: "infografias/Así_avanza_el_pensamiento_computacional_en_Colombia.pdf"
+      }
+    ];
+
+    const galeria = document.getElementById("galeria");
+    const lightbox = document.getElementById("lightbox");
+    const lightboxBody = document.getElementById("lightbox-body");
+    const lightboxTitle = document.getElementById("lightbox-title");
+    const lightboxClose = document.getElementById("lightbox-close");
+
+    function urlArchivo(ruta) {
+      return encodeURI(ruta);
+    }
+
+    function abrirLightboxImagen(item) {
+      lightboxTitle.textContent = item.titulo;
+      lightboxBody.innerHTML = `<img src="${urlArchivo(item.archivo)}" alt="${item.titulo}" />`;
+      lightbox.classList.add("is-open");
+    }
+
+    function abrirLightboxPdf(doc) {
+      lightboxTitle.textContent = doc.titulo;
+      lightboxBody.innerHTML = `
+        <iframe
+          src="${urlArchivo(doc.archivo)}"
+          title="${doc.titulo}"
+          style="width: 100%; height: 74vh; border: 0; border-radius: 6px; background: #fff;"
+        ></iframe>
+      `;
+      lightbox.classList.add("is-open");
+    }
+
+    function cerrarLightbox() {
+      lightbox.classList.remove("is-open");
+      lightboxBody.innerHTML = "";
+    }
+
+    async function renderPortadaPdf(canvas, url) {
+      try {
+        const pdf = await pdfjsLib.getDocument(urlArchivo(url)).promise;
+        const page = await pdf.getPage(1);
+        const baseViewport = page.getViewport({ scale: 1 });
+        const scale = Math.min(360 / baseViewport.width, 1.2);
+        const viewport = page.getViewport({ scale });
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+      } catch {
+        const ctx = canvas.getContext("2d");
+        canvas.width = 320;
+        canvas.height = 200;
+        ctx.fillStyle = "#e2e8f0";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+      }
+    }
+
+    function crearTarjetaInfografia(item) {
+      const card = document.createElement("article");
+      card.className = "infografia-card";
+      const srcImg = urlArchivo(item.archivo);
+      card.innerHTML = `
+        <button type="button" class="infografia-thumb" aria-label="Ampliar ${item.titulo}">
+          <img src="${srcImg}" alt="${item.titulo}" loading="eager" />
+        </button>
+        <div class="infografia-body">
+          <h3>${item.titulo}</h3>
+          <p>${item.descripcion}</p>
+          <div class="infografia-actions">
+            <button type="button" class="btn-primary-sm btn-ampliar">Ver en grande</button>
+            <a class="btn-secondary-sm" href="${srcImg}" target="_blank" rel="noopener">Abrir archivo</a>
+          </div>
+        </div>
+      `;
+      const img = card.querySelector("img");
+      img.addEventListener("error", () => {
+        const thumb = card.querySelector(".infografia-thumb");
+        if (thumb && !thumb.querySelector(".img-fallback")) {
+          const aviso = document.createElement("div");
+          aviso.className = "img-fallback";
+          aviso.textContent = `No se encontró: ${item.archivo}`;
+          thumb.appendChild(aviso);
+        }
+      });
+      card.querySelector(".infografia-thumb").addEventListener("click", () => abrirLightboxImagen(item));
+      card.querySelector(".btn-ampliar").addEventListener("click", () => abrirLightboxImagen(item));
+      return card;
+    }
+
+    function crearTarjetaDagGrupo(grupo) {
+      const card = document.createElement("article");
+      card.className = "infografia-card";
+      let activoIdx = 0;
+
+      const tabsHtml = grupo.items
+        .map(
+          (dag, i) => `
+          <button type="button" class="dag-tab-btn ${i === 0 ? "is-active" : ""}" data-dag-idx="${i}">
+            ${dag.nombre}
+          </button>`
+        )
+        .join("");
+
+      const inicial = grupo.items[0];
+      card.innerHTML = `
+        <button type="button" class="infografia-thumb" aria-label="Ampliar ${inicial.titulo}">
+          <img src="${urlArchivo(inicial.archivo)}" alt="${inicial.titulo}" loading="eager" />
+        </button>
+        <div class="infografia-body">
+          <h3>${grupo.titulo}</h3>
+          <p>${grupo.descripcion}</p>
+          <div class="dag-group-tabs" role="tablist" aria-label="Rutas del Grafo DAG">
+            ${tabsHtml}
+          </div>
+          <div class="infografia-actions">
+            <button type="button" class="btn-primary-sm btn-ampliar">Ver en grande</button>
+            <a class="btn-secondary-sm btn-abrir" href="${urlArchivo(inicial.archivo)}" target="_blank" rel="noopener">Abrir archivo</a>
+          </div>
+        </div>
+      `;
+
+      const img = card.querySelector("img");
+      const thumb = card.querySelector(".infografia-thumb");
+      const btnAbrir = card.querySelector(".btn-abrir");
+
+      const mostrarFallback = (ruta) => {
+        if (!thumb.querySelector(".img-fallback")) {
+          const aviso = document.createElement("div");
+          aviso.className = "img-fallback";
+          aviso.textContent = `No se encontró: ${ruta}`;
+          thumb.appendChild(aviso);
+        } else {
+          thumb.querySelector(".img-fallback").textContent = `No se encontró: ${ruta}`;
+        }
+      };
+
+      img.addEventListener("error", () => mostrarFallback(grupo.items[activoIdx].archivo));
+      img.addEventListener("load", () => {
+        const fb = thumb.querySelector(".img-fallback");
+        if (fb) fb.remove();
+      });
+
+      card.querySelectorAll(".dag-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activoIdx = Number(btn.dataset.dagIdx);
+          const actual = grupo.items[activoIdx];
+          const src = urlArchivo(actual.archivo);
+
+          card.querySelectorAll(".dag-tab-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+
+          const fb = thumb.querySelector(".img-fallback");
+          if (fb) fb.remove();
+
+          img.src = src;
+          img.alt = actual.titulo;
+          thumb.setAttribute("aria-label", `Ampliar ${actual.titulo}`);
+          btnAbrir.href = src;
+        });
+      });
+
+      thumb.addEventListener("click", () => abrirLightboxImagen(grupo.items[activoIdx]));
+      card.querySelector(".btn-ampliar").addEventListener("click", () => abrirLightboxImagen(grupo.items[activoIdx]));
+      return card;
+    }
+
+    function crearTarjetaPdfCompartida() {
+      const card = document.createElement("article");
+      card.className = "infografia-card pdf-bundle-card";
+      card.innerHTML = `
+        <div class="pdf-bundle-thumbs">
+          ${DOCUMENTOS_PDF.map((doc, idx) => `
+            <button type="button" class="pdf-cover-btn" data-pdf-idx="${idx}" aria-label="Leer ${doc.titulo}">
+              <canvas class="pdf-cover-canvas"></canvas>
+              <span class="pdf-cover-label">${doc.badge}</span>
+            </button>
+          `).join("")}
+        </div>
+        <div class="infografia-body">
+          <h3>6. Presentación y Cómic (PDF)</h3>
+          <p>Documentos complementarios: diapositivas y cómic :).</p>
+          <div class="infografia-actions">
+            <button type="button" class="btn-primary-sm" data-pdf-idx="0">Leer presentación</button>
+            <button type="button" class="btn-secondary-sm" data-pdf-idx="1">Leer cómic</button>
+          </div>
+        </div>
+      `;
+
+      card.querySelectorAll("[data-pdf-idx]").forEach((el) => {
+        el.addEventListener("click", () => abrirLightboxPdf(DOCUMENTOS_PDF[Number(el.dataset.pdfIdx)]));
+      });
+
+      card.querySelectorAll(".pdf-cover-canvas").forEach((canvas, idx) => {
+        renderPortadaPdf(canvas, DOCUMENTOS_PDF[idx].archivo);
+      });
+
+      return card;
+    }
+
+    function renderGaleria() {
+      galeria.innerHTML = "";
+      INFOGRAFIAS.forEach((item) => {
+        if (item.tipo === "dag-grupo") {
+          galeria.appendChild(crearTarjetaDagGrupo(item));
+        } else {
+          galeria.appendChild(crearTarjetaInfografia(item));
+        }
+      });
+      galeria.appendChild(crearTarjetaPdfCompartida());
+    }
+
+    lightboxClose.addEventListener("click", cerrarLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) cerrarLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") cerrarLightbox();
+    });
+
+    renderGaleria();
+  </script>
+</body>
+</html>

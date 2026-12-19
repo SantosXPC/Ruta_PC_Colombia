@@ -1,0 +1,68 @@
+{
+  "codigo": "4.5",
+  "titulo": "Imágenes reales o realistas",
+  "saberes_previos_requeridos": [
+    "Conceptos básicos de seguridad digital y uso de contraseñas de la guía 5 de grado 3°.",
+    "Comprensión del uso básico de dispositivos digitales y navegación en Internet.",
+    "Reconocimiento de la diferencia entre el mundo físico y el digital."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes exploran las normas y rutinas de uso necesarias para garantizar una experiencia positiva y segura al utilizar la tecnología. Aprenden sobre la importancia de proteger su privacidad en línea, la posibilidad de encontrar imágenes engañosas o modificadas, y exploran el concepto de huella digital y el manejo adecuado del tiempo en pantalla.",
+  "aprendizajes": [
+    "Reconocer las posibilidades de que imágenes y videos hayan sido elaborados o manipulados para engañar.",
+    "Comprender la importancia de la seguridad digital.",
+    "Identificar prácticas seguras al navegar por Internet.",
+    "Establecer límites saludables en el tiempo dedicado a dispositivos electrónicos.",
+    "Explicar estrategias para promover un ambiente en línea seguro y respetuoso.",
+    "Identificar prácticas para proteger nuestros datos personales en línea.",
+    "Comprender la importancia de establecer normas y rutinas de uso de la tecnología.",
+    "Reconocer que las fotografías y los videos pueden ser modificados digitalmente.",
+    "Identificar las distintas razones por las que una persona puede modificar una foto o video.",
+    "Comprender medidas de protección para la huella digital.",
+    "Reflexionar acerca de qué y con quién comparten en línea.",
+    "Explicar la diferencia entre información privada y personal."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Presencial / Conectada y Desconectada",
+      "enfoque": "Seguridad en el mundo digital",
+      "desarrollo": "Diálogo sobre seguridad, contraseñas y su importancia. Actividades guiadas para asumir el rol de superheroínas y superhéroes de las contraseñas, revisión de videos y creación de una cartelera de anclaje con consejos prácticos."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Presencial / Desconectada y Conectada",
+      "enfoque": "Seguridad en el mundo digital y bienestar",
+      "desarrollo": "Discusión de situaciones sobre el uso excesivo de dispositivos, análisis de diferencias entre normas y rutinas, diligenciamiento de un planeador semanal de tiempo en pantalla y creación de un diario reflexivo."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Presencial / Conectada y Desconectada",
+      "enfoque": "Ética y confiabilidad de los datos y la información",
+      "desarrollo": "Análisis de videos y fotos modificadas digitalmente, uso de filtros y efectos en herramientas como PowerPoint o Google Meet, discusión sobre la desinformación y creación de una mini campaña contra la misma."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Presencial / Conectada y Desconectada",
+      "enfoque": "Seguridad en el mundo digital",
+      "desarrollo": "Lectura del cuento 'La lección que aprendió Lucía', reflexión sobre la huella digital y creación en equipos de un póster o afiche sobre cómo protegerla, seguido de una marcha silenciosa y clasificación de situaciones."
+    },
+    {
+      "numero": "Sesion 5",
+      "modalidad": "Presencial / Conectada y Desconectada",
+      "enfoque": "Ética y confiabilidad de los datos y la información",
+      "desarrollo": "Juego dinámico sobre afirmaciones personales, debate sobre por qué se comparte información, diferenciación entre información personal y privada, y clasificación de ejemplos prácticos."
+    },
+    {
+      "numero": "Sesion 6",
+      "modalidad": "Presencial",
+      "enfoque": "Evaluación y cierre",
+      "desarrollo": "Evaluación formativa y sumativa de cierre, revisión grupal del uso de pantallas (Anexo 6.1), unificación de normas familiares en un reglamento por grupo, creación de un código de conducta y aplicación de una lista de cotejo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Lenguaje (lectura crítica, comprensión lectora y credibilidad de fuentes) y Ética (reflexión sobre privacidad, manipulación de información y redes sociales).",
+    "Glosario integrado con conceptos clave como Contraseña, Seguridad digital, Huella digital, Internet, Información privada e Información personal.",
+    "Materiales requeridos por sesión incluyen dispositivos con acceso a Internet, proyector, cartulinas, marcadores, revistas, tijeras y los anexos provistos en la guía.",
+    "Obra desarrollada bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional (CC BY-NC 4.0) en el marco de la iniciativa Colombia Programa, con el apoyo del Ministerio TIC, British Council, BCS y ACOFI."
+  ]
+}

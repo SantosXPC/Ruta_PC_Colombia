@@ -1,0 +1,61 @@
+{
+  "codigo": "4.3",
+  "titulo": "Muchos problemas, una solución",
+  "saberes_previos_requeridos": [
+    "Concepto básico de algoritmo y paso a paso.",
+    "Uso del bloque Repetir y Por siempre en Scratch (visto en la Guía 1 de este grado).",
+    "Operaciones matemáticas básicas como sumas y multiplicaciones."
+  ],
+  "resumen_de_la_guia": "En esta guía, los estudiantes tienen la oportunidad de reconocer por qué la abstracción se considera una habilidad importante del pensamiento computacional, además pueden comparar procesos e identificar patrones para generar soluciones a diferentes problemas utilizando variables y lenguaje de bloques en Scratch.",
+  "aprendizajes": [
+    "Listar y explicar las características comunes entre diferentes algoritmos.",
+    "Identificar que un algoritmo puede generar salidas diferentes si se varían las características de sus entradas.",
+    "Generalizar soluciones de problemas específicos, aplicando estos principios a diferentes situaciones.",
+    "Crear y corregir errores en un programa de lenguaje de bloques que utiliza variables.",
+    "Utilizar variables para guardar y transformar datos en un programa simple."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se repasa el concepto de algoritmo a través de la creación de aviones de papel en origami utilizando programación por pares, reconociendo cómo el mismo algoritmo puede dar resultados diferentes según las entradas."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se aborda el concepto de abstracción utilizando ejemplos de la vida cotidiana (horarios escolares y mapas), y los estudiantes resuelven retos buscando soluciones generales a partir de secuencias y cartas."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se introduce el concepto de variable a través de una historia interactiva y los estudiantes aprenden a crear variables y usarlas para guardar y transformar datos en Scratch."
+    },
+    {
+      "numero": "Sesion 4",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se explora la abstracción a través de una conexión con las matemáticas, analizando algoritmos de sumas y multiplicaciones y programando la sirena de las matemáticas en Scratch."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se reconocen las fórmulas matemáticas como generalizaciones que usan variables, y la clase programa una calculadora de áreas y perímetros en Scratch."
+    },
+    {
+      "numero": "Sesion 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación",
+      "desarrollo": "Evaluación individual de los conocimientos adquiridos en la guía y verificación mediante lista de cotejo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Lenguaje (uso de historias cortas), Matemáticas (reconocimiento de patrones numéricos, diseño de algoritmos para resolver operaciones), Geometría (uso de conceptos de área y perímetro).",
+    "Glosario incluido para los conceptos de Algoritmo, Abstracción y Variable.",
+    "Requiere dispositivos con acceso a Scratch o la aplicación descargada para las sesiones conectadas.",
+    "Obra bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional, apoyada por el Ministerio TIC, British Council y ACOFI."
+  ]
+}

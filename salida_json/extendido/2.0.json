@@ -1,0 +1,37 @@
+{
+  "codigo": "2.0",
+  "titulo": "Guía introductoria a la colección del grado 2°",
+  "saberes_previos_requeridos": [
+    "Revisar las guías de grados anteriores para identificar brechas en los aprendizajes fundamentales.",
+    "Comprender el nivel de desarrollo de los estudiantes en cuanto a la secuenciación de tareas, manejo básico de datos y uso de dispositivos con pantallas.",
+    "Evaluar el contexto institucional y los recursos tecnológicos disponibles para la adaptación de las actividades."
+  ],
+  "resumen_de_la_guia": "Esta guía inicial o guía cero es un recurso orientador para docentes que introduce la colección de pensamiento computacional del grado 2°. Proporciona directrices pedagógicas sobre la enseñanza directa, la gestión de aula, la evaluación formativa, el uso de estrategias de diferenciación (como RTI), la equidad de género y la inclusión. Incluye la estructura general de las guías, una vista general de las cinco guías del grado, y anexos con matrices de criterios de evaluación, aprendizajes propuestos, progresión entre grados y tecnologías computacionales utilizadas.",
+  "aprendizajes": [
+    "Comprender el marco pedagógico y la progresión del pensamiento computacional para el grado 2°.",
+    "Fomentar buenas prácticas de enseñanza para cerrar brechas de aprendizaje y de género en áreas STEM.",
+    "Aplicar estrategias de evaluación formativa y gestión de aula para el trabajo individual y grupal.",
+    "Reconocer los componentes principales: Algoritmos, patrones, abstracción y descomposición; Lógica, programación y depuración; Prácticas de datos; Equidad en el acceso y participación en el mundo digital."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1 a 5",
+      "modalidad": "Desconectada y Conectada",
+      "enfoque": "Enseñanza directa o explícita estructurada en tres momentos: Inicio (Lo que sabemos, lo que debemos saber), Desarrollo (Manos a la obra: desconectada/conectada y retos opcionales Para ir más lejos) y Cierre (Antes de irnos).",
+      "desarrollo": "Estructura estándar de las sesiones de trabajo de las guías de la colección, divididas aproximadamente en 40% inicio, 40% desarrollo y 20% cierre."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada y Conectada",
+      "enfoque": "Evaluación y consolidación",
+      "desarrollo": "Presenta una tarea de evaluación para determinar el logro de los aprendizajes previstos e incluye una lista de cotejo simplificada para el análisis de los resultados."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council Colombia y ACOFI.",
+    "Asesoría de la British Computer Society (BCS).",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional (CC BY-NC 4.0).",
+    "ISBN: 978-628-7934-26-9",
+    "Incluye cuatro anexos fundamentales: Anexo A (Matriz con criterios de evaluación), Anexo B (Aprendizajes propuestos para el grado), Anexo C (Progresión de aprendizajes entre grados) y Anexo D (Tecnologías computacionales utilizadas)."
+  ]
+}

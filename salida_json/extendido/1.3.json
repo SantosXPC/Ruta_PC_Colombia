@@ -1,0 +1,66 @@
+{
+  "codigo": "1.3",
+  "titulo": "Una abeja en búsqueda de una flor",
+  "saberes_previos_requeridos": [
+    "Habilidades espaciales y de lateralidad básicas",
+    "Seguimiento de instrucciones orales y gráficas simples",
+    "Rutinas de trabajo en equipo y levantamiento de mano aprendidas en guías anteriores"
+  ],
+  "resumen_de_la_guia": "En esta guía los estudiantes comienzan a estructurar secuencias de movimientos para lograr un objetivo determinado utilizando un lenguaje sencillo de flechas en una cuadrícula en dos dimensiones. Al final de la lección estarán en capacidad de programar un dispositivo de robótica educativa Bee-Bot o Roversa, o su simulador en línea, para realizar un conjunto sencillo de movimientos y trayectorias.",
+  "aprendizajes": [
+    "Seguir secuencias de instrucciones previamente diseñadas para resolver un problema nuevo.",
+    "Definir instrucciones orales y gráficas para llevar a cabo tareas simples como salir de un laberinto sencillo, encontrar un tesoro o lograr una secuencia de movimientos.",
+    "Dar instrucciones sencillas a un elemento para que se desplace.",
+    "Repetir una secuencia de instrucciones un número dado de veces.",
+    "Predecir el resultado en la ejecución de una corta secuencia de instrucciones.",
+    "Realizar desplazamientos siguiendo instrucciones sencillas en palabras (Sesión 1).",
+    "Describir movimientos usando un lenguaje sencillo de flechas (Sesión 2).",
+    "Utilizar instrucciones en el lenguaje de flechas que indican giros (Sesión 3).",
+    "Usar el lenguaje de flechas para programar los movimientos de la abeja para llegar a la flor en trayectorias complejas (Sesión 4).",
+    "Programar una abeja o un robot para realizar los movimientos usando el lenguaje de flechas (Sesión 5)."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Lógica, programación y depuración (orientación espacial y lateralidad)",
+      "desarrollo": "Realizar pasos siguiendo una secuencia de instrucciones de movimiento en un espacio abierto, modelando instrucciones como un paso adelante o atrás, y reemplazándolas posteriormente por la imagen de una flecha en el Anexo 1.1."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Definición de series de pasos en cuadrícula bidimensional",
+      "desarrollo": "Trabajar en la definición de una serie de pasos para lograr los movimientos deseados en una cuadrícula de 4x4. Introducción de tarjetas de repetición y del concepto de programa como un conjunto de instrucciones."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Instrucciones de giros de 90 grados",
+      "desarrollo": "Creación de pequeñas secuencias de instrucciones para definir trayectorias con la incorporación de tarjetas de giro a la izquierda y a la derecha (Anexos 3.1 y 3.2), utilizando el Anexo 3.3 para guiar a una abeja hacia una flor."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Programación de trayectorias más complejas",
+      "desarrollo": "Creación de secuencias de instrucciones que incluyen giros y desplazamientos en un trayecto más difícil utilizando el Anexo 4.1 y la programación en parejas."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada / Simulador",
+      "enfoque": "Transferencia de aprendizajes a la robótica educativa",
+      "desarrollo": "Programación de una abeja o un robot educativo (tipo Bee-Bot o Roversa) o su simulador en línea (beebot.terrapinlogo.com) para realizar movimientos usando el lenguaje de flechas y secuencias de letras."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Desconectada",
+      "enfoque": "Evaluación formativa y de cierre",
+      "desarrollo": "Prueba escrita y práctica utilizando el Anexo 6.1 para evaluar la capacidad de programar una abeja robótica para encontrar una flor evitando obstáculos como montañas y edificios."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Aborda la orientación espacial, precursor del uso del plano cartesiano en matemáticas y la interpretación de gráficas.",
+    "Glosario: Programa (secuencia o conjunto de instrucciones que pueden ser ejecutadas por un dispositivo tecnológico o una persona) y Repetición (instrucción que indica cuando una misma actividad debe ser realizada más de una vez).",
+    "Materiales principales: Tarjetas de flechas, plantillas de laberintos y trayectorias (Anexos 1.1 a 6.1), y opcionalmente un computador o tableta con acceso al simulador de Bee-Bot.",
+    "Autoría y Licencia: Obra desarrollada por el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, ACOFI y BCS bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

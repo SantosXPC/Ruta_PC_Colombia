@@ -1,0 +1,50 @@
+{
+  "guia_id": "6.6",
+  "archivo_pdf": "articles-411782_recurso_1.pdf",
+  "isbn": "978-628-7935-52-5",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "grado_numerico": 6,
+  "guia": "Guía 6",
+  "guia_numerico": 6,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Evaluación y proyectos",
+  "identificacion_de-los_aprendizajes": [
+    "LPD",
+    "PD",
+    "CF",
+    "EAP"
+  ],
+  "ejes_tematicos": [
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Computación física",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "aprendizajes": [],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "6.5",
+        "grado": "Grado 6°",
+        "titulo": "Entrenando algoritmos"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "7.1",
+        "grado": "Grado 7°",
+        "titulo": "Domina las condiciones"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "codigo_progresion": "4.2",
+  "isbn": "978-628-7934-53-5",
+  "licencia": "",
+  "grado": "Grado 4°",
+  "guia": "Guía 2",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "¡Qué ruido!",
+  "identificacion_de_los_aprendizajes": [
+    "Prácticas de datos",
+    "Computación física"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "4.2",
+    "ejes_tematicos": [
+      "Computación física"
+    ],
+    "tema_en_poster": "4.2 ¡Qué ruido!",
+    "descripcion_breve_poster": "N0 - Entradas y salidas; N0 - Uso sensores; N0 - Registro de datos.",
+    "items_literales_poster": [
+      "N0 - Entradas y salidas",
+      "N0 - Uso sensores",
+      "N0 - Registro de datos"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía, sus estudiantes tienen la oportunidad de avanzar en el uso de tablas y, en particular, en un tipo de visualización",
+    "Igualmente, tienen la oportunidad de recolectar datos de la variable física de ruido y analizar sus resultados con ayuda de la tecnología",
+    "Con las actividades de esta guía se espera que sus estudiantes progresen en:"
+  ],
+  "resumen_de_la_guia": "Usar sensores para capturar datos. Utilizar tablas de 1 y 2 entradas para guardar información. Crear representaciones gráficas de los datos recolectados (pictogramas, conjuntos, imágenes). Registrar y analizar datos de nivel de ruido obtenidos mediante un dispositivo digital. Prácticas de datos La clase repasa el uso de tablas de una entrada, dos entradas y la visualización de los datos registrados, utilizando datos de variación de temperatura en un día. Sesión 2 Sesión 3 Se aborda el concepto de sistema, entrada y salida, utilizando ejemplos de la vida cotidiana. Se revisan los conceptos de entrada y salida vistos en la sesión anterior, pero en el marco de la computación. La clase utiliza elementos tecnológicos para capturar datos de una variable física, en este caso el ruido, en diferentes escenarios de trabajo de la clase. Sesión 4",
+  "secuencia_de_la_guia": [
+    "Pregunte ahora, mientras les pide observar las tablas o las gráficas de humedad, si las hicieron: Gráficas y tablas Tabla de dos entradas Entrada 2 Datos de temperatura y humedad Entrada 1 La hora Visualizar datos Hora Temperatura Humedad 0 21 6.7 1 21 7.7 2 21 7.0 3 22 7.0 4 22 6.7 5 23 6.8 6 23 6.8 7 23 6.9 8 23 6.7 9 23 6.8 10 22 5.8 11 22 6.7 12 24 7.9 13 24 7.9 14 24 8.3 15 24 8.3 16 24 8.3 Hora 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 Identificar las entradas y las salidas de diferentes sistemas del entorno.",
+    "15% 70% 15%"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Empiece indagando por lo que sus estudiantes recuerdan sobre gráficas, para lo cual puede mostrar la gráfica del",
+  "lo_que_debemos_saber_modificado": "Empiece indagando por lo que los estudiantes recuerdan sobre gráficas, para lo cual puede mostrar la gráfica del",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 4º Guía 2 Docentes 5 Aprendizajes de la guía En esta guía, sus estudiantes tienen la oportunidad de avanzar en el uso de tablas y, en particular, en un tipo de visualización. Igualmente, tienen la oportunidad de recolectar datos de la variable física de ruido y analizar sus resultados con ayuda de la tecnología. Con las actividades de esta guía se espera que sus estudiantes progresen en: Resumen de la guía Usar sensores para capturar datos. Utilizar tablas de 1 y 2 entradas para guardar información. Crear representaciones gráficas de los datos recolectados (pictogramas, conjuntos, imágenes). Registrar y analizar datos de nivel de ruido obtenidos mediante un dispositivo digital. Prácticas de datos La clase repasa el uso de tablas de una entrada, dos entradas y la visualización de los datos registrados, utilizando datos de variación de temperatura en un día. Sesión 2 Sesión 3 Se aborda el concepto de sistema, entrada y salida, utilizando ejemplos de la vida cotidiana. Se revisan los conceptos de entrada y salida vistos en la sesión anterior, pero en el marco de la computación. La clase utiliza elementos tecnológicos para capturar datos de una variable física, en este caso el ruido, en diferentes escenarios de trabajo de la clase. Sesión 4",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 4º Guía 2 Docentes 5 Aprendizajes de la guía En esta guía, los estudiantes tienen la oportunidad de avanzar en el uso de tablas y, en particular, en un tipo de visualización. Igualmente, tienen la oportunidad de recolectar datos de la variable física de ruido y analizar sus resultados con ayuda de la tecnología. Con las actividades de esta guía se espera que los estudiantes progresen en: Resumen de la guía Usar sensores para capturar datos. Utilizar tablas de 1 y 2 entradas para guardar información. Crear representaciones gráficas de los datos recolectados (pictogramas, conjuntos, imágenes). Registrar y analizar datos de nivel de ruido obtenidos mediante un dispositivo digital. Prácticas de datos La clase repasa el uso de tablas de una entrada, dos entradas y la visualización de los datos registrados, utilizando datos de variación de temperatura en un día. Sesión 2 Sesión 3 Se aborda el concepto de sistema, entrada y salida, utilizando ejemplos de la vida cotidiana. Se revisan los conceptos de entrada y salida vistos en la sesión anterior, pero en el marco de la computación. La clase utiliza elementos tecnológicos para capturar datos de una variable física, en este caso el ruido, en diferentes escenarios de trabajo de la clase. Sesión 4",
+  "nota": "La noción de sistema no es fácil. Pero se trata de un concepto central en muchas disciplinas. Ser capaz de particionar algo complejo en sistemas, donde hay algún elemento que entra, un proceso y algún elemento que sale, es fundamental. Un error común es confundir el concepto de entrada en un sistema con lo que ingresa físicamente a este. No siempre es igual. En el grifo entra agua y sale agua, pero también hay una entrada de otro tipo: el movimiento de la manilla. Este movimiento regula la cantidad de agua que sale y esta cantidad es la variable de salida del sistema. Se espera que sus estudiantes identifiquen que la entrada es el movimiento de los pedales y la salida el desplazamiento de la bicicleta hacia adelante. También pueden identificar el movimiento del manubrio como entrada y la salida como la dirección hacia la que se dirige la bicicleta (derecha o izquierda) e incluso identificar el freno de mano como entrada y la salida resultante como la finalización del desplazamiento. Con ayuda de sus estudiantes complete el gráfico en construcción: Figura 5. Sistema, ejemplo 2 Antes de pasar a la siguiente actividad, puede usar otros ejemplos si el concepto no ha quedado claro. Ahora plantee un segundo ejemplo. Se espera que sus estudiantes puedan analizarlo de forma autónoma. Tome la imagen de una bicicleta y pregunte: Entradas Sistema Salidas",
+  "evaluacion": "Le proponen cuatro herramientas para apoyarle en la evaluación de sus estudiantes: Al comienzo de este documento se mencionan los aprendizajes que enmarcan el trabajo en esta guía, bajo el título de “Aprendizajes de la guía”. Cada sesión comienza con la indicación de los aprendizajes esperados. Estos aprendizajes se encuentran en la sección “Aprendizajes de la guía”. Al final de la guía, en la última sesión, se propone una evaluación, que está acompañada de una lista de cotejo. Esta le facilitará valorar lo logrado por sus estudiantes en el análisis del resultado de la prueba que se propone. Finalmente, en el anexo de la guía cero se presenta una matriz con criterios de evaluación que le permitirá seguir el avance de sus estudiantes a lo largo del año y valorar el progreso logrado. Estas herramientas buscan brindar un apoyo en la labor de evaluación que cada docente realiza en el marco del sistema de evaluación de la institución, el cual, según las normas, debe ser definido por cada institución educativa. Grado 4º Guía 2 Docentes 7 Esta guía aborda conocimientos fundamentales del pensamiento computacional. Además, se conecta con aprendizajes de otras áreas como: Ciencias Naturales Se utilizan datos de temperatura y humedad de ciudades del país y se reflexiona sobre el comportamiento del clima a partir de los datos que se grafican. Además, se hacen actividades que incluyen la captura de datos, como el nivel de ruido y el análisis del potencial aislante de algunos materiales. Matemáticas Se utilizan tablas de una y dos entradas para registrar y visualizar datos. Se aborda la organización de información y visualización de variables, aspectos centrales también en la educación matemática. Conexión con otras áreas",
+  "preparacion_de_materiales_y_actividades": "Cada sesión indica los materiales requeridos. Se recomienda prepararlos previamente para que su distribución y recolección tome el menor tiempo posible. Se recomienda, igualmente, realizar las actividades propuestas antes de trabajarlas con sus estudiantes. Este es un factor clave en la planeación. Si no dispone de los materiales y elementos tecnológicos indicados, puede usar otras alternativas, teniendo cuidado de no reducir el alcance de los aprendizajes por una selección de un material alternativo que no sea apropiado. Para dos de las sesiones se requiere, al menos, un celular con la aplicación FizziQ, la cual es gratuita. Si es imposible tener al menos un celular con este aplicativo, y no dispone de otro material que lo pueda reemplazar adecuadamente, las actividades no podrán ser realizadas. Grado 4º Guía 2 Docentes 8 33% 34% 33% Aprendizajes esperados Duración sugerida Utilizar datos de una tabla de dos entradas para visualizarlos y luego encontrar patrones entre diferentes gráficas. Tarjetas del Anexo 1.1 y 1.4 recortadas. Anexo 1.2 y 1.3 (una tarjeta por grupo). Guía 2Grado 4º 1Sesión Material para la sesión Material por grupo: Con las actividades de esta sesión se espera que sus estudiantes progresen en: Esta sección corresponde al 33% de avance de la sesión Lo que sabemos, lo que debemos saber Empiece indagando por lo que sus estudiantes recuerdan sobre gráficas, para lo cual puede mostrar la gráfica del Anexo 1.1. Puede hacer una ampliación replicando la gráfica en el tablero. Indique: Anexo Anexo 1. 1 ¿Llovió igual los 29 de abril de todos los años? ¿En qué año llovió más el 29 de abril? ¿En cuál menos? Ahora, pida a sus estudiantes recordar los últimos días y pregunte cómo ha sido la lluvia, por ejemplo, en la última semana. Y pregúnteles cómo se verían esos datos en la gráfica. Pregunte a sus estudiantes si han realizado u observado gráficas como estas y en qué contextos. Explique que una gráfica es una representación visual de la información o de los datos. Las gráficas se usan para mostrar patrones, tendencias o comparaciones de una manera más fácil de entender que si solo observáramos los números en una tabla. Los gráficos nos ayudan a identificar. Observemos esta gráfica. Sobre el eje horizontal se encuentran los años, mientras sobre el eje vertical se encuentra la cantidad de agua que cayó en forma de lluvia el 29 de abril de cada uno de esos años. Estamos viendo el mismo día del año, pero desde el 2009 hasta el 2024. Explique que el agua se mide en un recipiente tomando la cantidad de milímetros (mm) de agua que se acumulan a lo largo de un período de tiempo: por ejemplo, un día del año, como en la gráfica del Anexo 1.1. A partir de la gráfica, podría plantear las siguientes preguntas:",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [
+    "Si cuenta con estudiantes con discapacidad visual, prepare una copia texturizada del Anexo 1.3 y pídale al grupo que ubiquen los valores de la gráfica con algún elemento que se pueda percibir de forma",
+    "Si le es posible, en vez de mostrar imágenes o dibujos, demuestre a lo que corresponden las entradas y salidas de un sistema. Por ejemplo, lleve a sus estudiantes a un lugar donde puedan",
+    "1. Si tiene estudiantes con discapacidad auditiva, pida que utilicen aplausos o zapateo para generar el ruido. Si le es posible, permita que sostengan un globo inflado para percibir las ondas sonoras",
+    "Si cuenta con estudiantes con discapacidad visual, entrégueles una copia",
+    "Siga las recomendaciones dadas en la sesión anterior, en caso de que no"
+  ],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 5",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Esta sección corresponde al 33% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 1.3"
+      ]
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Pregunte ahora, mientras les pide observar las tablas o las gráficas de humedad, si las hicieron: Gráficas y tablas Tabla de dos entradas Entrada 2 Datos de temperatura y humedad Entrada 1 La hora Visualizar datos Hora Temperatura Humedad 0 21 6.7 1 21 7.7 2 21 7.0 3 22 7.0 4 22 6.7 5 23 6.8 6 23 6.8 7 23 6.9 8 23 6.7 9 23 6.8 10 22 5.8 11 22 6.7 12 24 7.9 13 24 7.9 14 24 8.3 15 24 8.3 16 24 8.3 Hora 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 Identificar las entradas y las salidas de diferentes sistemas del entorno."
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Entradas Sistema Salidas Esta sección corresponde al 40% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 3.1",
+        "Anexo 4.1",
+        "Anexo 4.2",
+        "Anexo 4.3",
+        "Anexo 4.4",
+        "Anexo 4.5",
+        "Anexo 4.6",
+        "Anexo 4.7"
+      ]
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "15% 70% 15%"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Con las actividades de esta sesión se espera que sus estudiantes progresen en: Anexo 5.1",
+          "Esta sección corresponde al 15% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2",
+        "Anexo 1.3",
+        "Anexo 2.1",
+        "Anexo 2.2",
+        "Anexo 3.1",
+        "Anexo 4.1",
+        "Anexo 4.2",
+        "Anexo 4.3",
+        "Anexo 4.4",
+        "Anexo 4.5",
+        "Anexo 4.6",
+        "Anexo 4.7",
+        "Anexo 5.1",
+        "Anexo 6.1"
+      ]
+    }
+  ]
+}

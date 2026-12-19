@@ -1,0 +1,55 @@
+{
+  "guia_id": "1.4",
+  "archivo_pdf": "articles-411746_recurso_1.pdf",
+  "isbn": "978-628-7934-12-2",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 1°",
+  "grado_numerico": 1,
+  "guia": "Guía 4",
+  "guia_numerico": 4,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Clasifiquemos y contemos",
+  "identificacion_de-los_aprendizajes": [
+    "PD"
+  ],
+  "ejes_tematicos": [
+    "Prácticas de datos"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Clasificar objetos según características",
+      "nivel": null,
+      "subtema_canonico": "clasificacion_patrones"
+    },
+    {
+      "tema": "Clasificar en tablas de una y dos entradas",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "1.3",
+        "grado": "Grado 1°",
+        "titulo": "Una abeja en búsqueda de su flor"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "1.5",
+        "grado": "Grado 1°",
+        "titulo": "Tecnología digital a mi alrededor"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

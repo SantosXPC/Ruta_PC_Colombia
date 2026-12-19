@@ -1,0 +1,29 @@
+{
+  "codigo": "T.0",
+  "titulo": "Guía introductoria a la colección del grado transición",
+  "saberes_previos_requeridos": [
+    "Conocimientos generales del desarrollo cognitivo y socioemocional de estudiantes del grado transición",
+    "Familiaridad con la gestión de aula y estrategias de enseñanza directa",
+    "Disposición para la mediación pedagógica y la adaptación de actividades según el contexto"
+  ],
+  "resumen_de_la_guia": "Esta guía introductoria, conocida como \"guía cero\", presenta los fundamentos pedagógicos, metodológicos y de gestión de aula para el uso de la colección de pensamiento computacional del grado transición de Colombia Programa. Incluye orientaciones sobre instrucción explícita, evaluación formativa, estrategias de diferenciación (como Respuesta a la Intervención - RTI), cierre de brechas de género, inclusión y una vista general de las guías y sesiones propuestas para el grado.",
+  "aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "General",
+      "modalidad": "Desconectada",
+      "enfoque": "Introducción metodológica y pedagógica para docentes",
+      "desarrollo": "Presentación de la estructura de las sesiones (Inicio: Lo que sabemos, lo que debemos saber; Desarrollo: Manos a la obra; Cierre: Antes de irnos), orientaciones de gestión de aula, roles de trabajo y estrategias de inclusión."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Publicado por el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC) de Colombia, con el apoyo del British Council y la British Computer Society (BCS).",
+    "Diseñado bajo una Licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "ISBN: 978-958-52671-6-9.",
+    "Colección orientada a desarrollar habilidades de pensamiento computacional en el grado transición a lo largo de 30 sesiones distribuidas en diferentes guías temáticas."
+  ]
+}

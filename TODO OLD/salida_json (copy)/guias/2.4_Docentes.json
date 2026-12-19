@@ -1,0 +1,189 @@
+{
+  "codigo_progresion": "2.4",
+  "isbn": "978-628-7934-29-0",
+  "licencia": "",
+  "grado": "Grado 2°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Docentes",
+  "tema_progresion": "Animando historias",
+  "identificacion_de_los_aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "2.4",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "2.4 Animando historias",
+    "descripcion_breve_poster": "N1-Programar en bloques; N0-Corregir un programa; N1-ScratchJr.",
+    "items_literales_poster": [
+      "N1-Programar en bloques",
+      "N0-Corregir un programa",
+      "N1-ScratchJr"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía, sus estudiantes trabajan con ScratchJr, ahora de forma conectada, para crear paso a paso la animación de una historia",
+    "A medida que van animando los diferentes momentos de la historia aprenden sobre cómo cambiar escenarios y personajes, y también practican algunas instrucciones como avanzar, saltar o repetir",
+    "Con las actividades de esta guía se espera que sus estudiantes progresen en:"
+  ],
+  "resumen_de_la_guia": "Se incluyen bucles en la programación y se incorpora esta instrucción a la animación de la historia. Sesión 2 Se trabaja sobre los movimientos de los personajes, ajustando el programa en bloques. Las instrucciones incluyen el uso de pausas en los movimientos. Sesión 4 Se realiza una pequeña actividad de programación guiada sobre el editor de ScratchJr",
+  "secuencia_de_la_guia": [
+    "que se podrán verificar a partir de los diálogos y productos desarrollados en la clase",
+    "Además, la última sesión de la guía incluye una prueba práctica en ScratchJr que puede ser aplicada a la clase con el fin de determinar si los aprendizajes se han consolidado",
+    "DocentesGrado 2° Guía 4 7 Conexión con otras áreas Lenguaje Esta guía se enfoca en un entorno de programación basado en bloques básicos, dado que el trabajo con ScratchJr se desarrolla en un entorno para crear una historia, se pueden hacer conexiones con lenguaje, animando otras historias sencillas",
+    "DocentesGrado 2° Guía 4 8 Crear proyectos en ScratchJr",
+    "Programar una secuencia sencilla de instrucciones en ScratchJr que incluya: inicio, movimientos, fin y repetición indefinida",
+    "Tarjetas del Anexo 1.1 recortadas (tener el número de copias necesarias para desarrollar la actividad)",
+    "Computador o tableta con ScratchJr con proyector",
+    "Notas autoadhesivas",
+    "Algo para sujetar las tarjetas al tablero",
+    "Aprendizajes esperados",
+    "Un posible ejemplo de gráfico de anclaje, el cual puede enriquecer con miniaturas de las instrucciones, es: Animar una historia con Personaje Controlar movimiento Instrucciones Iniciar Saltar Regresar al inicio Detener Moverse Crear un proyecto Nombrar Eliminar DocentesSesión 1Grado 2° Guía 4 Pregunte a sus estudiantes: ¿Pueden pensar en otras actividades que podríamos programar con bloques que se repiten varias veces en ScratchJr?",
+    "Los siguientes ejemplos pueden ayudar a inspirar ideas, como: Que el personaje salte repetidamente una cuerda.",
+    "Un carro que siga un movimiento repetitivo.",
+    "Después de escuchar a sus estudiantes sobre las ideas que pueden incluir estos movimientos repetitivos, mencione que hay muchas posibilidades de utilizarlos en otras situaciones y actividades diferentes.",
+    "Actividad opcional para seguir consolidando aprendizajes DocentesSesión 1Grado 2° Guía 4 Programar una secuencia sencilla en ScratchJr incluyendo bucles.",
+    "Tarjetas del Anexo 1.1 recortadas (tener el número de copias necesarias para desarrollar la actividad) Notas autoadhesivas Algo para sujetar las tarjetas al tablero",
+    "A continuación, un ejemplo de progresión del gráfico de anclaje. No dude en enriquecerlo con imágenes.",
+    "Animar una historia con Crear un proyecto Instrucciones Nombrar Iniciar Saltar Regresar al inicio Eliminar Detener Moverse Repetir Personaje Cambiar apariencia Controlar movimiento DocentesSesión 3Grado 2° Guía 4 Programar una secuencia sencilla en ScratchJr, incluyendo pausas y cambiando la posición inicial de los personajes.",
+    "Modificar un código para adaptarlo a un nuevo requerimiento.",
+    "Computador o tableta con ScratchJr instalado"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 40% de avance de la sesión Sus estudiantes debieron aprender sobre ScratchJr en la Guía 2 de grado 2 de esta colección. Aproveche el gráfico de anclaje para recordar los bloques que se presentan en este entorno. Coloque en el tablero el siguiente ejemplo, usando las tarjetas con acciones del",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 40% de avance de la sesión los estudiantes debieron aprender sobre ScratchJr en la Guía 2 de grado 2 de esta colección. Aproveche el gráfico de anclaje para recordar los bloques que se presentan en este entorno. Coloque en el tablero el siguiente ejemplo, usando las tarjetas con acciones del",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. DocentesGrado 2° Guía 4 5 Aprendizajes de la guía En esta guía, sus estudiantes trabajan con ScratchJr, ahora de forma conectada, para crear paso a paso la animación de una historia. A medida que van animando los diferentes momentos de la historia aprenden sobre cómo cambiar escenarios y personajes, y también practican algunas instrucciones como avanzar, saltar o repetir. Con las actividades de esta guía se espera que sus estudiantes progresen en: Resumen de la guía Se incluyen bucles en la programación y se incorpora esta instrucción a la animación de la historia. Sesión 2 Se trabaja sobre los movimientos de los personajes, ajustando el programa en bloques. Las instrucciones incluyen el uso de pausas en los movimientos. Sesión 4 Se realiza una pequeña actividad de programación guiada sobre el editor de ScratchJr",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. DocentesGrado 2° Guía 4 5 Aprendizajes de la guía En esta guía, los estudiantes trabajan con ScratchJr, ahora de forma conectada, para crear paso a paso la animación de una historia. A medida que van animando los diferentes momentos de la historia aprenden sobre cómo cambiar escenarios y personajes, y también practican algunas instrucciones como avanzar, saltar o repetir. Con las actividades de esta guía se espera que los estudiantes progresen en: Resumen de la guía Se incluyen bucles en la programación y se incorpora esta instrucción a la animación de la historia. Sesión 2 Se trabaja sobre los movimientos de los personajes, ajustando el programa en bloques. Las instrucciones incluyen el uso de pausas en los movimientos. Sesión 4 Se realiza una pequeña actividad de programación guiada sobre el editor de ScratchJr",
+  "nota": "",
+  "evaluacion": "de la guía.",
+  "preparacion_de_materiales_y_actividades": "Nota Evaluación A lo largo de las sesiones se encuentran oportunidades para evaluar formativamente, en las actividades de práctica y en los momentos de discusión con toda la clase. Para cada sesión hay un conjunto de aprendizajes esperados que se podrán verificar a partir de los diálogos y productos desarrollados en la clase. Además, la última sesión de la guía incluye una prueba práctica en ScratchJr que puede ser aplicada a la clase con el fin de determinar si los aprendizajes se han consolidado. DocentesGrado 2° Guía 4 7 Conexión con otras áreas Lenguaje Esta guía se enfoca en un entorno de programación basado en bloques básicos, dado que el trabajo con ScratchJr se desarrolla en un entorno para crear una historia, se pueden hacer conexiones con lenguaje, animando otras historias sencillas. DocentesGrado 2° Guía 4 8 Crear proyectos en ScratchJr. Programar una secuencia sencilla de instrucciones en ScratchJr que incluya: inicio, movimientos, fin y repetición indefinida. Tarjetas del Anexo 1.1 recortadas (tener el número de copias necesarias para desarrollar la actividad). Computador o tableta con ScratchJr con proyector. Notas autoadhesivas. Algo para sujetar las tarjetas al tablero. Aprendizajes esperados Duración sugerida 40% 40% 20% Con las actividades de esta sesión se espera que sus estudiantes progresen en: Material para la",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 5",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 6",
+      "resumen": "Cada sesión indica los materiales requeridos, que deben ser preparados y organizados previamente, con el fin de que la distribución y recolección tome el menor tiempo posible. Muchos materiales pueden ser reemplazados con opciones similares. En cualquier caso, se recomienda realizar las actividades propuestas antes de trabajarlas en el aula. Esto facilitará anticipar cualquier ajuste y hará mucho más productiva la sesión.",
+      "aprendizajes_esperados": [
+        "que se podrán verificar a partir de los diálogos y productos desarrollados en la clase",
+        "Además, la última sesión de la guía incluye una prueba práctica en ScratchJr que puede ser aplicada a la clase con el fin de determinar si los aprendizajes se han consolidado",
+        "DocentesGrado 2° Guía 4 7 Conexión con otras áreas Lenguaje Esta guía se enfoca en un entorno de programación basado en bloques básicos, dado que el trabajo con ScratchJr se desarrolla en un entorno para crear una historia, se pueden hacer conexiones con lenguaje, animando otras historias sencillas",
+        "DocentesGrado 2° Guía 4 8 Crear proyectos en ScratchJr",
+        "Programar una secuencia sencilla de instrucciones en ScratchJr que incluya: inicio, movimientos, fin y repetición indefinida",
+        "Tarjetas del Anexo 1.1 recortadas (tener el número de copias necesarias para desarrollar la actividad)",
+        "Computador o tableta con ScratchJr con proyector",
+        "Notas autoadhesivas",
+        "Algo para sujetar las tarjetas al tablero",
+        "Aprendizajes esperados"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Guía 4Grado 2º Dispositivo con ScratchJr instalado",
+          "Anexo Anexo 1.1 Fomente de forma activa la participación de las niñas, ya que no es suficiente solo con dar oportunidades iguales a niños y niñas",
+          "Al comienzo de esta sesión, le proponemos que deliberadamente invite a una niña para hacer la demostración, garantizando así que las niñas del salón se sientan incluidas."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Un posible ejemplo de gráfico de anclaje, el cual puede enriquecer con miniaturas de las instrucciones, es: Animar una historia con Personaje Controlar movimiento Instrucciones Iniciar Saltar Regresar al inicio Detener Moverse Crear un proyecto Nombrar Eliminar DocentesSesión 1Grado 2° Guía 4 Pregunte a sus estudiantes: ¿Pueden pensar en otras actividades que podríamos programar con bloques que se repiten varias veces en ScratchJr?",
+        "Los siguientes ejemplos pueden ayudar a inspirar ideas, como: Que el personaje salte repetidamente una cuerda.",
+        "Un carro que siga un movimiento repetitivo.",
+        "Después de escuchar a sus estudiantes sobre las ideas que pueden incluir estos movimientos repetitivos, mencione que hay muchas posibilidades de utilizarlos en otras situaciones y actividades diferentes.",
+        "Actividad opcional para seguir consolidando aprendizajes DocentesSesión 1Grado 2° Guía 4 Programar una secuencia sencilla en ScratchJr incluyendo bucles.",
+        "Tarjetas del Anexo 1.1 recortadas (tener el número de copias necesarias para desarrollar la actividad) Notas autoadhesivas Algo para sujetar las tarjetas al tablero"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Guía 4Grado 2º Computador o tableta con ScratchJr instalado Recomendación Como sus estudiantes todavía están familiarizándose con ScratchJr, en esta ocasión puede repasar con sus estudiantes mientras programa la situación."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [
+          "Guía 4Grado 2º"
+        ],
+        "material_por_grupo": [
+          "En muchas aulas, cuando se hace una pregunta al grupo, pasan pocos segundos antes de que sus estudiantes que saben más o se sienten más confiados respondan, lo que da poca oportunidad al resto del grupo",
+          "Con frecuencia, quienes responden primero son estudiantes que se sienten más cómodos en ambientes de competencia, por lo que pedir a sus estudiantes que primero piensen en silencio ayuda a que realmente toda la clase se involucre en el análisis de la pregunta realizada",
+          "Esta sección corresponde al 40% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    },
+    {
+      "sesion": "Sesión 3",
+      "resumen": "Algoritmos, patrones, abstracción y descomposición Lógica, programación y depuración",
+      "aprendizajes_esperados": [
+        "A continuación, un ejemplo de progresión del gráfico de anclaje. No dude en enriquecerlo con imágenes.",
+        "Animar una historia con Crear un proyecto Instrucciones Nombrar Iniciar Saltar Regresar al inicio Eliminar Detener Moverse Repetir Personaje Cambiar apariencia Controlar movimiento DocentesSesión 3Grado 2° Guía 4 Programar una secuencia sencilla en ScratchJr, incluyendo pausas y cambiando la posición inicial de los personajes.",
+        "Modificar un código para adaptarlo a un nuevo requerimiento.",
+        "Computador o tableta con ScratchJr instalado"
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Guía 4Grado 2º Corra el programa y diga que al ver la ejecución la profesora hizo los siguientes dos comentarios: 1 2 No puedo ver la ejecución del ejercicio, pues una persona está detrás de la otra",
+          "Una debe ir primero y la segunda debe esperar un tiempo para que no quede detrás o delante de la primera mientras esta todavía está haciendo el ejercicio",
+          "Debe haber suficiente espacio entre las dos, no se pueden tocar mientras están haciendo el ejercicio",
+          "Figura 1",
+          "Simulación de pasos Además, me gustaría que no estuvieran exactamente una detrás de la otra al momento de comenzar",
+          "La segunda persona debe correrse ligeramente hacia la izquierda, para que las pueda distinguir bien",
+          "Sin embargo, muy poco, ya que no debe comenzar el ejercicio muy alejado del principio",
+          "Sí pueden tocarse y estar una encima de la otra, solo que deben estar un poco desalineadas al momento de comenzar",
+          "Esta sección corresponde al 40% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

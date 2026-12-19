@@ -1,0 +1,28 @@
+{
+  "codigo": "6.0",
+  "titulo": "Guía introductoria a la colección de grado 6°",
+  "saberes_previos_requeridos": [
+    "Verificar que las y los estudiantes cuentan con los saberes previos necesarios para abordar los nuevos aprendizajes propuestos en cada guía.",
+    "Comprobar las comprensiones básicas en el uso de tecnologías digitales y conceptos fundamentales de programación o áreas afines según el grado anterior."
+  ],
+  "resumen_de_la_guia": "Esta guía inicial o guía cero pretende fomentar buenas prácticas de enseñanza para aumentar la probabilidad de que todas y todos los estudiantes logren los aprendizajes previstos, contribuyendo a cerrar brechas y aumentar la inclusión. Presenta la estructura de la colección de sexto grado, orientaciones para la adecuación y mediación docente, gestión de aula, estrategias de diferenciación (RTI), enfoque de género y los anexos de evaluación y progresión.",
+  "aprendizajes": [
+    "Desarrollar habilidades de pensamiento computacional de manera inclusiva.",
+    "Comprender la progresión de los aprendizajes desde transición hasta undécimo grado.",
+    "Fomentar la participación equitativa y el cierre de brechas de género en áreas STEM y computación."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "0",
+      "modalidad": "Desconectada",
+      "enfoque": "Introducción y orientación pedagógica para docentes",
+      "desarrollo": "Presentación de la estructura general de las guías de sexto grado, orientaciones sobre instrucción explícita, metodologías de trabajo individual y grupal, estrategias de diferenciación y gestión de aula."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Autoría: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council y Asociación Colombiana de Facultades de Ingeniería (ACOFI).",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "ISBN: 978-628-7934-68-9.",
+    "Incluye anexos con matrices de evaluación (Anexo A), aprendizajes propuestos (Anexo B), progresión entre grados (Anexo C), tecnologías utilizadas (Anexo D) y claves de respuesta e instrucciones adicionales (Anexo E)."
+  ]
+}

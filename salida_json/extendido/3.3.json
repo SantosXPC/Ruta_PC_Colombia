@@ -1,0 +1,64 @@
+{
+  "codigo": "3.3",
+  "titulo": "¡Por las ramas!",
+  "saberes_previos_requeridos": [
+    "Revisar detalladamente la guía antes de usarla con los estudiantes para comprender los procesos.",
+    "Preparar previamente los materiales requeridos para que su distribución y recolección tome el menor tiempo posible.",
+    "Realizar las actividades propuestas antes de trabajarlas con los estudiantes como factor clave en la planeación."
+  ],
+  "resumen_de_la_guia": "En esta guía de 6 sesiones, los estudiantes describen objetos utilizando sus características, aprenden a hacer preguntas de sí y no para clasificar objetos y crean sus bases de datos de ramificación.",
+  "aprendizajes": [
+    "Reconocer que se pueden usar preguntas de sí y no para clasificar y organizar datos.",
+    "Usar claves o clasificación binaria para organizar datos usando diferentes atributos.",
+    "Reconocer que usar clasificación binaria permite clasificar y organizar diferentes datos de una manera eficiente.",
+    "Sesión 1: Reconocer que se pueden usar preguntas de sí y no para clasificar y organizar datos, recopilar datos con preguntas y respuestas de sí/no, agrupar de dos maneras objetos separados por un atributo.",
+    "Sesión 2: Seleccionar un atributo para separar objetos en grupos, reconocer que se pueden usar preguntas de sí y no para clasificar y organizar datos.",
+    "Sesión 3: Usar claves o clasificación binaria para organizar datos usando diferentes atributos.",
+    "Sesión 4: Elaborar preguntas de sí/no usando atributos dados, comparar dos estructuras de bases de datos ramificadas, explicar que las preguntas deben ordenarse cuidadosamente para dividir los objetos en grupos de tamaño similar.",
+    "Sesión 5: Elaborar preguntas de forma independiente para usarlas en una base de datos ramificada, elaborar preguntas que permitan identificar los objetos de forma única, diseñar una versión física de una base de datos en ramificación."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Práctica de datos",
+      "desarrollo": "Se explora la diferencia entre preguntas que requieren respuestas abiertas y preguntas objetivas de sí/no. Se utiliza una colección de objetos (Anexo 1.1) para adivinar un objeto secreto mediante preguntas de sí/no. Se agrupan elementos y se completa una tabla en el Anexo 1.2 identificando atributos como color y material."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Bases de datos ramificadas",
+      "desarrollo": "Se presentan imágenes de animales y vehículos para agruparlos mediante atributos y preguntas de sí/no. En grupos, los estudiantes reciben un conjunto de imágenes de dinosaurios y preguntas (Anexo 2.1) para dividirlos sucesivamente hasta construir una estructura de árbol o base de datos ramificada (Anexo 2.2)."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Clasificación binaria",
+      "desarrollo": "Se recuerda lo visto en la clase pasada utilizando ejemplos con mini bestias. Los estudiantes se organizan en grupos para crear su propia base de datos ramificada utilizando esquemas (Anexo 3.1), hojas de preguntas de sí/no (Anexo 3.2) e imágenes recortadas de orugas, mariquitas y caracoles (Anexo 3.3)."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Atributos y comparación de estructuras",
+      "desarrollo": "Se profundiza en el concepto de atributo y cómo las preguntas se basan en ellos. Se comparan dos bases de datos ramificadas diferentes (Anexo 4.1) para analizar la importancia de ordenar cuidadosamente las preguntas. Se elaboran preguntas adicionales sobre robots utilizando el Anexo 4.2 y el Anexo 4.3."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Planificación y diseño independiente",
+      "desarrollo": "Se utilizan tarjetas informativas de dinosaurios (Anexo 5.1) y atributos como color principal, dieta, hábitat y longitud. Los estudiantes planifican y diseñan de forma independiente una base de datos ramificada física utilizando una estructura para 16 objetos (Anexo 5.2)."
+    },
+    {
+      "numero": "Sesión 6",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Evaluación",
+      "desarrollo": "Se repasan los conceptos previos con gráficos de anclaje. Trabajando en parejas y utilizando el Anexo 6.1, los estudiantes eligen 6 objetos y diseñan una base de datos ramificada que refleje sus intenciones de separar objetos. Se evalúa el desempeño mediante una lista de cotejo."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Ciencias Naturales (ayuda a realizar y comprender clasificaciones) y Matemáticas (conceptos de conjuntos, categorías, patrones y lógica matemática).",
+    "Glosario incluye definiciones de Atributos, Base de datos ramificada y Valor.",
+    "Materiales requeridos incluyen anexos con impresiones de objetos, animales, dinosaurios, robots, papel periódico, pegamento y tijeras.",
+    "Obra desarrollada bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional, con autoría del equipo de Colombia Programa, Ministerio TIC, British Council y ACOFI."
+  ]
+}

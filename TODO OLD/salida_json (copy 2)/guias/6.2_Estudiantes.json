@@ -1,0 +1,164 @@
+{
+  "codigo_progresion": "6.2",
+  "archivo_pdf": "articles-411778_recurso_1.pdf",
+  "isbn": "978-628-7934-74-0",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 6°",
+  "guia": "Guía 2",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "¿Cómo se propagan los virus?",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Modelación y simulación"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "6.2",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración",
+      "Modelación y simulación"
+    ],
+    "tema_en_poster": "6.2 ¿Cómo se propagan los virus?",
+    "descripcion_breve_poster": "N1 Scratch; N0 Funciones.",
+    "items_literales_poster": [
+      "N1 Scratch",
+      "N0 Funciones"
+    ],
+    "niveles_prelativos": [
+      {
+        "tipo_origen": "eje_tematico",
+        "codigo_tema": "",
+        "strand": "Modelación y simulación",
+        "nivel_habilidad": ""
+      }
+    ],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "En esta guía de 5 lecciones, tienes la oportunidad de profundizar en el lenguaje de programación en un programa llamado Scratch",
+    "A lo largo de las sesiones, se explora la creación de proyectos interactivos mediante actividades conectadas, con las cuales se pueden identificar las bases fundamentales del lenguaje de programación",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Crear programas sencillos utilizando un lenguaje de programación en Scratch. Reconocer un programa como una secuencia de comandos para realizar una tarea que tiene un inicio, eventos, metas y resultados esperados. Programar simulaciones sencillas de fenómenos naturales. Se aprende a identificar los bloques básicos de código como formas diversas para dar instrucciones, siguiendo instrucciones sencillas para expresar movimientos y construir pequeños programas con bloques de instrucciones.",
+  "secuencia_de_la_guia": [
+    "Se aprende a utilizar funciones (bloques personalizados) en Scratch para mejorar la organización de los proyectos, por medio de la creación de figuras geométricas sencillas con la extensión de lápiz. Lógica, programación y depuración Modelación y simulación",
+    "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se aprende a utilizar todos los bloques y códigos vistos en sesiones anteriores, creando un proyecto de simulación de la propagación de un virus.",
+    "Se avanza un poco más en la utilización de todos los bloques y códigos vistos en sesiones anteriores, creando un proyecto de simulación de la propagación de un virus.",
+    "Ciencias Naturales Las actividades tienen conexión con las ciencias naturales en el uso de simuladores para comprender fenómenos de la naturaleza y en el análisis de datos estadísticos simples.",
+    "Igualmente, ayudan a comprender cómo se propagan enfermedades contagiosas.",
+    "En esta guía se trabaja con Scratch. Si nunca has trabajado con este editor de programas en bloque, se sugiere realizar primero la Guía 1 de grado 3°.",
+    "Si se requiere EstudiantesGrado 6º Guía 2"
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Empieza por leer el reto que te proponemos en esta guía, el cual encontrarás en el Anexo 1.2. El reto lo podrás resolver al final con lo que aprendas en las 5 sesiones. Los computadores requieren un lenguaje de programación. El lenguaje es una forma en la que le damos instrucciones a un computador para que realice tareas específicas. Es probable que en guías anteriores hayas utilizado MakeCode, que es un lenguaje de programación basado en bloques para controlar la tarjeta micro:bit. Sin embargo, existen muchos lenguajes más y en esta guía aprenderás sobre Scratch. Scratch es un lenguaje de programación visual diseñado para facilitar el aprendizaje de la programación, especialmente para niñas, niños y personas principiantes. Fue desarrollado por el MIT Media Lab con el objetivo de permitir a los usuarios crear historias interactivas, juegos y animaciones mediante la combinación de bloques gráficos que representan diferentes comandos y acciones. Con Scratch, el lenguaje de programación se basa en bloques que utilizan secuencias para que los computadores realicen tareas paso a paso. Observa las imágenes que aparecen en la Figura 1. Anexo Anexo 1. 2 Figura 1. Bloques básicos de Scratch girar grados15 girar grados15al hacer clic en al hacer clic en mover 10 pasos mover 10 pasos al presionar por siempre si entonces girar grados15mover 10 pasos cambiar disfraz a decir durante¡Hola! 2 segundos disfraz2 Estudiantes Sesión 1 Nota Scratch funciona sin conectividad si está instalado en un computador; igualmente, puede accederse desde celulares o tabletas con Android o iOS. Además, este programa puede trabajarse con lectores de pantalla como NVDA y JAWS. Si necesitas hacer uso de esta característica, pide apoyo a tu docente. ¿Qué se entiende de las imágenes? ¿Para qué crees que se usan esos bloques? ¿Qué crees que hará este programa? Explica en palabras. ¿Cuáles bloques puedes combinar para lograr que el programa dirija un objeto para que, además de moverse, gire hacia la derecha 15 grados? Explica en palabras lo que comprendes de cada una. Luego, comparte con tus compañeras(os) según indique tu docente. Las imágenes anteriores son bloques de instrucciones de Scratch. Ahora vamos a combinar dos bloques, como se muestra en la Figura 2. Comparte tus respuestas con tu docente. Figura 2. Código que combina 2 bloques girar grados15 girar grados15al hacer clic en al hacer clic en mover 10 pasos mover 10 pasos al presionar por siempre si entonces girar grados15mover 10 pasos cambiar disfraz a decir durante¡Hola! 2 segundos disfraz2 Estudiantes Sesión 1",
+  "lo_que_debemos_saber_modificado": "Empieza por leer el reto que te proponemos en esta guía, el cual encontrarás en el Anexo 1.2. El reto lo podrás resolver al final con lo que aprendas en las 5 sesiones. Los computadores requieren un lenguaje de programación. El lenguaje es una forma en la que le damos instrucciones a un computador para que realice tareas específicas. Es probable que en guías anteriores hayas utilizado MakeCode, que es un lenguaje de programación basado en bloques para controlar la tarjeta micro:bit. Sin embargo, existen muchos lenguajes más y en esta guía aprenderás sobre Scratch. Scratch es un lenguaje de programación visual diseñado para facilitar el aprendizaje de la programación, especialmente para niñas, niños y personas principiantes. Fue desarrollado por el MIT Media Lab con el objetivo de permitir a los usuarios crear historias interactivas, juegos y animaciones mediante la combinación de bloques gráficos que representan diferentes comandos y acciones. Con Scratch, el lenguaje de programación se basa en bloques que utilizan secuencias para que los computadores realicen tareas paso a paso. Observa las imágenes que aparecen en la Figura 1. Anexo Anexo 1. 2 Figura 1. Bloques básicos de Scratch girar grados15 girar grados15al hacer clic en al hacer clic en mover 10 pasos mover 10 pasos al presionar por siempre si entonces girar grados15mover 10 pasos cambiar disfraz a decir durante¡Hola! 2 segundos disfraz2 Estudiantes Sesión 1 Nota Scratch funciona sin conectividad si está instalado en un computador; igualmente, puede accederse desde celulares o tabletas con Android o iOS. Además, este programa puede trabajarse con lectores de pantalla como NVDA y JAWS. Si necesitas hacer uso de esta característica, pide apoyo a tu docente. ¿Qué se entiende de las imágenes? ¿Para qué crees que se usan esos bloques? ¿Qué crees que hará este programa? Explica en palabras. ¿Cuáles bloques puedes combinar para lograr que el programa dirija un objeto para que, además de moverse, gire hacia la derecha 15 grados? Explica en palabras lo que comprendes de cada una. Luego, comparte con tus compañeras(os) según indique tu docente. Las imágenes anteriores son bloques de instrucciones de Scratch. Ahora vamos a combinar dos bloques, como se muestra en la Figura 2. Comparte tus respuestas con tu docente. Figura 2. Código que combina 2 bloques girar grados15 girar grados15al hacer clic en al hacer clic en mover 10 pasos mover 10 pasos al presionar por siempre si entonces girar grados15mover 10 pasos cambiar disfraz a decir durante¡Hola! 2 segundos disfraz2 Estudiantes Sesión 1",
+  "si_se_requiere": "EstudiantesGrado 6º Guía 2",
+  "si_se_requiere_modificado": "EstudiantesGrado 6º Guía 2",
+  "recomendacion": "para ajustes de la versión final de las guías. EstudiantesGrado 6º Guía 2 Aprendizajes de la guía En esta guía de 5 lecciones, tienes la oportunidad de profundizar en el lenguaje de programación en un programa llamado Scratch. A lo largo de las sesiones, se explora la creación de proyectos interactivos mediante actividades conectadas, con las cuales se pueden identificar las bases fundamentales del lenguaje de programación. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Crear programas sencillos utilizando un lenguaje de programación en Scratch. Reconocer un programa como una secuencia de comandos para realizar una tarea que tiene un inicio, eventos, metas y resultados esperados. Programar simulaciones sencillas de fenómenos naturales. Se aprende a identificar los bloques básicos de código como formas diversas para dar instrucciones, siguiendo instrucciones sencillas para expresar movimientos y construir pequeños programas con bloques de instrucciones.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. EstudiantesGrado 6º Guía 2 Aprendizajes de la guía En esta guía de 5 lecciones, tienes la oportunidad de profundizar en el lenguaje de programación en un programa llamado Scratch. A lo largo de las sesiones, se explora la creación de proyectos interactivos mediante actividades conectadas, con las cuales se pueden identificar las bases fundamentales del lenguaje de programación. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Crear programas sencillos utilizando un lenguaje de programación en Scratch. Reconocer un programa como una secuencia de comandos para realizar una tarea que tiene un inicio, eventos, metas y resultados esperados. Programar simulaciones sencillas de fenómenos naturales. Se aprende a identificar los bloques básicos de código como formas diversas para dar instrucciones, siguiendo instrucciones sencillas para expresar movimientos y construir pequeños programas con bloques de instrucciones.",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "Se aprende a utilizar funciones (bloques personalizados) en Scratch para mejorar la organización de los proyectos, por medio de la creación de figuras geométricas sencillas con la extensión de lápiz. Lógica, programación y depuración Modelación y simulación",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se aprende a utilizar todos los bloques y códigos vistos en sesiones anteriores, creando un proyecto de simulación de la propagación de un virus. Se avanza un poco más en la utilización de todos los bloques y códigos vistos en sesiones anteriores, creando un proyecto de simulación de la propagación de un virus. Ciencias Naturales Las actividades tienen conexión con las ciencias naturales en el uso de simuladores para comprender fenómenos de la naturaleza y en el análisis de datos estadísticos simples. Igualmente, ayudan a comprender cómo se propagan enfermedades contagiosas. En esta guía se trabaja con Scratch. Si nunca has trabajado con este editor de programas en bloque, se sugiere realizar primero la Guía 1 de grado 3°.",
+      "aprendizajes_esperados": [
+        "A continuación, se presenta la conexión con otras áreas: Conexión con otras áreas Se aprende a utilizar todos los bloques y códigos vistos en sesiones anteriores, creando un proyecto de simulación de la propagación de un virus.",
+        "Se avanza un poco más en la utilización de todos los bloques y códigos vistos en sesiones anteriores, creando un proyecto de simulación de la propagación de un virus.",
+        "Ciencias Naturales Las actividades tienen conexión con las ciencias naturales en el uso de simuladores para comprender fenómenos de la naturaleza y en el análisis de datos estadísticos simples.",
+        "Igualmente, ayudan a comprender cómo se propagan enfermedades contagiosas.",
+        "En esta guía se trabaja con Scratch. Si nunca has trabajado con este editor de programas en bloque, se sugiere realizar primero la Guía 1 de grado 3°.",
+        "Si se requiere EstudiantesGrado 6º Guía 2"
+      ],
+      "momentos_clase": {
+        "inicio": "Empieza por leer el reto que te proponemos en esta guía, el cual encontrarás en el Anexo 1.2. El reto lo podrás resolver al final con lo que aprendas en las 5 sesiones. Los computadores requieren un lenguaje de programación. El lenguaje es una forma en la que le damos instrucciones a un computador para que realice tareas específicas. Es probable que en guías anteriores hayas utilizado MakeCode, que es un lenguaje de programación basado en bloques",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": [
+          "Esta sección corresponde al 15% de avance de la sesión"
+        ]
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2"
+      ]
+    }
+  ]
+}

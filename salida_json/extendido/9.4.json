@@ -1,0 +1,56 @@
+{
+  "codigo": "9.4",
+  "titulo": "Encuentro con Python",
+  "saberes_previos_requeridos": [
+    "Conceptos básicos de programación trabajados en otros grados",
+    "Uso de variables y operadores aritméticos",
+    "Estructuras condicionales y lógica básica",
+    "Uso de editores de código o entornos interactivos"
+  ],
+  "resumen_de_la_guia": "En esta guía se explora el lenguaje de programación Python, comenzando con una introducción a sus características y la creación de programas básicos en un editor interactivo. Se aprende a manejar entradas y salidas mediante las funciones input() y print(), a profundizar en el uso de condicionales para tomar decisiones lógicas, y a implementar ciclos mientras que (while) en el contexto del desarrollo de videojuegos, integrando todos estos conceptos para construir soluciones computacionales.",
+  "aprendizajes": [
+    "Reconocer la sintaxis y el uso de un lenguaje de programación basado en texto",
+    "Usar estructuras de condicionales múltiples para controlar el flujo de ejecución de un programa",
+    "Reconocer la computación como un campo que se ha beneficiado de la diversidad y la colaboración",
+    "Mencionar algunas mujeres que han sido líderes en el desarrollo de la computación",
+    "Programar soluciones computacionales usando un lenguaje basado en texto"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Conectada",
+      "enfoque": "Introducción a Python, variables y operaciones básicas",
+      "desarrollo": "Explicación de qué es Python y sus características principales. Creación de programas sencillos en un editor interactivo utilizando variables y operaciones aritméticas básicas."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Conectada",
+      "enfoque": "Entradas y salidas en programación",
+      "desarrollo": "Uso de la función input() para recibir datos del usuario y la función print() para mostrar resultados. Comparación de entradas y salidas con dispositivos como la micro:bit y reconocimiento de tipos de variables (string, int, float, bool)."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Desconectada",
+      "enfoque": "Estructuras condicionales y pseudocódigo",
+      "desarrollo": "Uso de diagramas de flujo y pseudocódigo para diseñar soluciones lógicas a problemas cotidianos utilizando estructuras condicionales (si, si no si, si no)."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Conectada",
+      "enfoque": "Sintaxis de condicionales en Python",
+      "desarrollo": "Implementación práctica de la estructura if, elif y else en Python, prestando atención a la indentación y aplicando condicionales para resolver problemas prácticos."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Conectada",
+      "enfoque": "Ciclos mientras que (while) y desarrollo de videojuegos",
+      "desarrollo": "Uso del ciclo while y su integración con condicionales para controlar el flujo en el desarrollo de videojuegos y simulaciones de adivinanzas numéricas."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (desarrollo de algoritmos, lógica matemática y operaciones básicas).",
+    "Glosario incluido con términos clave como editor interactivo, ejecutar, celda, tipos de variables (int, string, float, bool), Jupyter Notebook e indentación.",
+    "Materiales requeridos: Dispositivos con acceso a Internet, instalación de Anaconda, dados y anexos específicos para actividades desconectadas y tiquetes de salida.",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional, desarrollada por el Ministerio TIC, British Council, BCS y ACOFI en el marco de Colombia Programa."
+  ]
+}

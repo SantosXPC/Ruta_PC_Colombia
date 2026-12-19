@@ -1,0 +1,70 @@
+{
+  "codigo": "5.0",
+  "titulo": "Guía introductoria a la colección de grado 5°",
+  "saberes_previos_requeridos": [
+    "Verificar que los estudiantes cuenten con los saberes previos necesarios para abordar los nuevos aprendizajes.",
+    "Comprobar las competencias digitales básicas según los grados anteriores (Grado 3° y Grado 4°) indicadas en la progresión de aprendizajes del Anexo C.",
+    "Realizar una evaluación diagnóstica para determinar el nivel de partida y adaptar las tareas de aprendizaje a las capacidades del grupo."
+  ],
+  "resumen_de_la_guia": "Esta guía introductoria o \"guía cero\" de quinto grado está diseñada para orientar a los docentes en la implementación de la colección de pensamiento computacional de Colombia Programa. Proporciona lineamientos pedagógicos sobre enseñanza explícita, uso de actividades desconectadas y conectadas bajo la estrategia Usa-Modifica-Crea (UMC), gestión de aula, evaluación formativa, estrategias de diferenciación (RTI) y educación inclusiva (DUA). Asimismo, incluye la presentación general de las 6 guías del grado, anexos con criterios de evaluación, matrices de aprendizajes, progresión entre grados y claves de respuesta.",
+  "aprendizajes": [
+    "Descomponer tareas complejas en otras más pequeñas y manejables.",
+    "Usar diagramas para representar algoritmos que incluyen bucles y condicionales.",
+    "Identificar grupos de pasos repetitivos como oportunidades para el uso de bucles.",
+    "Describir pasos y decisiones tomadas en el diseño y desarrollo de programas.",
+    "Utilizar condicionales y operaciones lógicas para decidir acciones.",
+    "Anticipar resultados de programas sencillos y reconocer salidas inesperadas.",
+    "Diseñar, escribir y depurar programas que cumplan objetivos específicos.",
+    "Usar diferentes tipos de variables y variables booleanas en algoritmos.",
+    "Usar entradas y salidas de un microprocesador (micro:bit) para recuperar o transmitir datos.",
+    "Reconocer características de sistemas inteligentes y aplicaciones que usan IA.",
+    "Discutir sobre el uso responsable de la tecnología, ciberseguridad e impacto de las redes sociales.",
+    "Reconocer la computación como herramienta fundamental y campo diverso que se beneficia de la participación inclusiva."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Guía 1",
+      "modalidad": "Mixta (Desconectada y Conectada)",
+      "enfoque": "Lógica, programación y depuración (MakeCode y micro:bit)",
+      "desarrollo": "Introducción a MakeCode mediante actividades desconectadas y conectadas, aprendizaje del uso del editor de bloques, procesador y algoritmo."
+    },
+    {
+      "numero": "Guía 2",
+      "modalidad": "Mixta (Desconectada y Conectada)",
+      "enfoque": "Algoritmos, patrones y bucles",
+      "desarrollo": "Desarrollo del concepto de bucles o ciclos para controlar la ejecución de algoritmos sencillos utilizando MakeCode y micro:bit."
+    },
+    {
+      "numero": "Guía 3",
+      "modalidad": "Mixta (Desconectada y Conectada)",
+      "enfoque": "Lógica y condicionales",
+      "desarrollo": "Aprendizaje y apropiación de estructuras condicionales y variables de entrada de la micro:bit (botones, sensores de luz, temperatura y acelerómetro)."
+    },
+    {
+      "numero": "Guía 4",
+      "modalidad": "Desconectada y Actividades prácticas",
+      "enfoque": "Ciudadanía digital y seguridad en el mundo digital",
+      "desarrollo": "Reflexión sobre el uso responsable de la tecnología, cuidado de datos personales, reconocimiento de enlaces sospechosos y prevención de riesgos en Internet."
+    },
+    {
+      "numero": "Guía 5",
+      "modalidad": "Desconectada",
+      "enfoque": "Inteligencia artificial",
+      "desarrollo": "Acercamiento al concepto de inteligencia artificial, principios básicos, datos de entrenamiento, predicción, algoritmos de aprendizaje y reflexión sobre limitaciones."
+    },
+    {
+      "numero": "Guía 6",
+      "modalidad": "Evaluativa y Proyectos",
+      "enfoque": "Consolidación de aprendizajes",
+      "desarrollo": "Aplicación de instrumentos de evaluación y selección de proyectos para consolidar y cerrar los aprendizajes del grado."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Esta guía forma parte de la colección de grado 5° del programa Colombia Programa, apoyada por el Ministerio TIC, el Ministerio de Educación, British Council y ACOFI.",
+    "Basado en un marco de enseñanza directa o explícita estructurado en tres momentos: Inicio (Lo que sabemos, lo que debemos saber), Desarrollo (Manos a la obra) y Cierre (Antes de irnos).",
+    "Incorpora la secuencia didáctica Usa-Modifica-Crea (UMC) para regular la carga cognitiva en la programación.",
+    "Contiene anexos detallados: Matriz con criterios de evaluación (Anexo A), Aprendizajes propuestos para el grado (Anexo B), Progresión de aprendizajes entre grados (Anexo C), Tecnologías computacionales utilizadas (Anexo D) y Claves de respuesta (Anexo E).",
+    "Incluye recomendaciones específicas para la educación inclusiva aplicando los principios del Diseño Universal del Aprendizaje (DUA), atención a discapacidades (motriz, auditiva, visual) y estrategias de diferenciación (RTI).",
+    "Obra bajo Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "codigo": "5.4",
+  "titulo": "¿\"Pescadores\" de datos?",
+  "saberes_previos_requeridos": [
+    "Uso responsable de la tecnología y la información",
+    "Concepto básico de contraseñas seguras y candados digitales",
+    "Identificación de situaciones cotidianas que parezcan extrañas o sospechosas"
+  ],
+  "resumen_de_la_guia": "Esta guía desarrolla, a lo largo de 5 sesiones, conceptos importantes sobre el uso responsable de la tecnología y la información. Presenta diferentes situaciones y actividades para que los estudiantes aprendan sobre el cuidado de sus datos, reconozcan enlaces sospechosos y reflexionen sobre la importancia de no compartir información excesiva en Internet.",
+  "aprendizajes": [
+    "Reflexionar sobre la importancia de tomar medidas de ciberseguridad que protejan la información personal y la identidad",
+    "Familiarizarse con estrategias para proteger la identidad y los datos personales ante el phishing",
+    "Identificar riesgos asociados a la navegación en Internet",
+    "Explicar qué es el phishing y por qué es peligroso",
+    "Aplicar reglas de seguridad para la creación de contraseñas fuertes"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Identificación de riesgos al navegar en Internet y concepto de phishing",
+      "desarrollo": "Observación de imágenes de personas sospechosas para introducir el concepto de sospecha. Análisis de situaciones cotidianas en grupo y discusión sobre páginas que envían mensajes para recopilar información. Introducción del término phishing y suplantación de identidad mediante el juego ¿Quién es? y formulación de preguntas por parte de detectives."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Desconectada",
+      "enfoque": "Riesgos de compartir información y protección de la identidad digital",
+      "desarrollo": "Análisis de la tarjeta de identidad y comparación con la identidad digital. Discusión sobre las consecuencias de no cerrar sesiones en plataformas de juegos y redes sociales. Revisión de ejemplos de phishing en Facebook y redes sociales populares mediante el uso de tarjetas y el juego de adivina la palabra."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Creación de contraseñas fuertes y frases contraseña",
+      "desarrollo": "Adivinanzas sobre identidad y contraseñas. Análisis de la importancia de usar contraseñas robustas comparadas con candados. Creación de contraseñas débiles y posterior aplicación de reglas para crear contraseñas fuertes y frases contraseña seguras. Evaluación de enlaces y actividades mediante el Anexo 3.1."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Desconectada",
+      "enfoque": "Detección de pistas en mensajes sospechosos y URLs",
+      "desarrollo": "Análisis detallado de mensajes de texto y de WhatsApp sospechosos buscando faltas de ortografía, enlaces abreviados y ofertas demasiado buenas para ser verdad. Elaboración grupal de un friso con recomendaciones para reconocer sitios web y URLs confiables o no confiables utilizando el Anexo 4.1."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Consolidación de aprendizajes mediante exposición y búsqueda de información",
+      "desarrollo": "Repaso de gráficos de anclaje y dramatización basada en el caso de Ana para aconsejar sobre mensajes sospechosos. Resolución de sopa de letras y crucigrama. Investigación guiada en la página web Kiddle sobre técnicas, fases y daños del phishing para elaborar un minipóster."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Tecnología (seguridad en el mundo digital)",
+    "Glosario incluido: Phishing, Suplantar la identidad, Ciberdelincuente, Identidad, Contraseña, URL",
+    "Materiales requeridos: Anexos 2.1, 2.2, 3.1, 4.1, tarjetas recortables, hojas de papel, cartulina, y dispositivos con acceso a Internet para la sesión final",
+    "Créditos institucionales: Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), British Council, Colombia Programa, British Computer Society (BCS) y ACOFI",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional"
+  ]
+}

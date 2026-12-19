@@ -1,0 +1,59 @@
+{
+  "codigo": "1.1",
+  "titulo": "¡Vamos a la escuela!",
+  "saberes_previos_requeridos": [
+    "Establecimiento de rutinas para una gestión de aula eficaz",
+    "Desarrollo de funciones ejecutivas en los estudiantes"
+  ],
+  "resumen_de_la_guia": "En esta guía de 6 lecciones, sus estudiantes trabajan en torno a sus rutinas diarias, tanto en la escuela como en la casa. Usando tarjetas identificarán los pasos en estas tareas.",
+  "aprendizajes": [
+    "Dividir tareas en una serie de pasos simples (p. ej., proponer divisiones para sus tareas cotidianas, proponer instrucciones).",
+    "Elegir el orden correcto en el que se deben ejecutar las instrucciones de una secuencia.",
+    "Reconocer cuándo las instrucciones no corresponden a las acciones."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Se describe y practica la rutina de llegada al salón, tanto desde la casa como desde el patio de recreo, y se describe cada paso por medio de una tarjeta con una imagen."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Se describe y practica una rutina para participar en discusiones de aula. Cada paso se asocia a una imagen."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Algoritmos, patrones, abstracción y descomposición",
+      "desarrollo": "Sus estudiantes analizan las actividades que se realizan entre el momento de levantarse y llegar a la escuela. Cada paso identificado se asocia a una imagen."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Prácticas de datos y programación",
+      "desarrollo": "Cada grupo crea una rutina de ejercicios partiendo de pasos más sencillos descritos en tarjetas. Luego los realizan."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Prácticas de datos y lógica espacial",
+      "desarrollo": "Cada grupo describe la trayectoria que se debe seguir en un plano para ir de la casa a la escuela, usando tarjetas que ilustran los movimientos."
+    },
+    {
+      "numero": "6",
+      "modalidad": "Presencial / Desconectada",
+      "enfoque": "Evaluación formativa",
+      "desarrollo": "En esta sesión se propone una actividad de evaluación sencilla donde sus estudiantes identifican actividades en su cotidianidad que se pueden descomponer en pasos más sencillos."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con otras áreas: Matemáticas (comprensión de representaciones y diagramas para resolver problemas relacionados con cantidades).",
+    "Glosario: Descomponer, Pasos, Instrucciones, Secuencia.",
+    "Materiales requeridos: Tarjetas de anexos recortadas, planos y elementos para dramatización o texturización.",
+    "Licencia: Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "Instituciones participantes: Ministerio TIC, British Council, BCS y ACOFI."
+  ]
+}

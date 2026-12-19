@@ -1,0 +1,220 @@
+{
+  "id": "ruta_4_ia_etica_seguridad",
+  "titulo": "Ruta 4 — Inteligencia artificial, ética y seguridad digital",
+  "imagen": "ruta_4_ia_etica_seguridad.png",
+  "total_guias": 13,
+  "nodos": [
+    {
+      "id": "1.5",
+      "grado": "Grado 1°",
+      "nivel": "Primaria",
+      "titulo": "Tecnología digital a mi alrededor",
+      "etiqueta_grafo": "Tecnología y uso seguro",
+      "lineas_etiqueta": [
+        "Tecnología y",
+        "uso seguro"
+      ]
+    },
+    {
+      "id": "2.5",
+      "grado": "Grado 2°",
+      "nivel": "Primaria",
+      "titulo": "Las pantallas y yo",
+      "etiqueta_grafo": "Seguridad digital: impacto de pantallas",
+      "lineas_etiqueta": [
+        "Seguridad digital:",
+        "impacto de pantallas"
+      ]
+    },
+    {
+      "id": "3.5",
+      "grado": "Grado 3°",
+      "nivel": "Primaria",
+      "titulo": "¡Estamos seguros!",
+      "etiqueta_grafo": "Privacidad y seguridad digital",
+      "lineas_etiqueta": [
+        "Privacidad y",
+        "seguridad digital"
+      ]
+    },
+    {
+      "id": "4.5",
+      "grado": "Grado 4°",
+      "nivel": "Primaria",
+      "titulo": "Imágenes reales o realistas",
+      "etiqueta_grafo": "Seguridad digital e imágenes falsas",
+      "lineas_etiqueta": [
+        "Seguridad digital e",
+        "imágenes falsas"
+      ]
+    },
+    {
+      "id": "5.4",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "¿\"Pescadores\" de datos?",
+      "etiqueta_grafo": "Ciberseguridad: prevención de phishing",
+      "lineas_etiqueta": [
+        "Ciberseguridad:",
+        "prevención de phishing"
+      ]
+    },
+    {
+      "id": "5.5",
+      "grado": "Grado 5°",
+      "nivel": "Primaria",
+      "titulo": "Máquinas que aprenden",
+      "etiqueta_grafo": "Inteligencia artificial: máquinas que aprenden",
+      "lineas_etiqueta": [
+        "Inteligencia artificial:",
+        "máquinas que aprenden"
+      ]
+    },
+    {
+      "id": "6.5",
+      "grado": "Grado 6°",
+      "nivel": "Secundaria",
+      "titulo": "Entrenando algoritmos",
+      "etiqueta_grafo": "Inteligencia artificial: sesgos y programación de aprendizaje básico",
+      "lineas_etiqueta": [
+        "Inteligencia artificial:",
+        "sesgos y programación de",
+        "aprendizaje básico"
+      ]
+    },
+    {
+      "id": "7.5",
+      "grado": "Grado 7°",
+      "nivel": "Secundaria",
+      "titulo": "El algoritmo de YouTube",
+      "etiqueta_grafo": "Inteligencia artificial (N0): comprensión, uso responsable y seguridad",
+      "lineas_etiqueta": [
+        "Inteligencia artificial (N0):",
+        "comprensión, uso",
+        "responsable y seguridad"
+      ]
+    },
+    {
+      "id": "8.5",
+      "grado": "Grado 8°",
+      "nivel": "Secundaria",
+      "titulo": "Asistente virtual",
+      "etiqueta_grafo": "Inteligencia artificial: arreglos, listas (N1), booleanos (N1), algoritmos y utilidad de la IA",
+      "lineas_etiqueta": [
+        "Inteligencia artificial: arreglos, listas (N1),",
+        "booleanos (N1),",
+        "algoritmos y utilidad de la IA"
+      ]
+    },
+    {
+      "id": "9.2",
+      "grado": "Grado 9°",
+      "nivel": "Secundaria",
+      "titulo": "Datos en todas partes",
+      "etiqueta_grafo": "Prácticas de datos: datos (N1), visualización (N2) y sesgos en los datos (N2)",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "datos (N1), visualización (N2)",
+        "y sesgos en los datos (N2)"
+      ]
+    },
+    {
+      "id": "10.3",
+      "grado": "Grado 10°",
+      "nivel": "Media",
+      "titulo": "Desde mi perspectiva",
+      "etiqueta_grafo": "Prácticas de datos: visualización de datos, ética",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "visualización de datos,",
+        "ética"
+      ]
+    },
+    {
+      "id": "11.1",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "IA en el día a día",
+      "etiqueta_grafo": "Inteligencia artificial: IA generativa, implicaciones y limitaciones",
+      "lineas_etiqueta": [
+        "Inteligencia artificial:",
+        "IA generativa, implicaciones",
+        "y limitaciones"
+      ]
+    },
+    {
+      "id": "11.2",
+      "grado": "Grado 11°",
+      "nivel": "Media",
+      "titulo": "Los datos del mundo",
+      "etiqueta_grafo": "Prácticas de datos: Excel (N2) y limitaciones y sesgos de datos",
+      "lineas_etiqueta": [
+        "Prácticas de datos:",
+        "Excel (N2) y",
+        "limitaciones y sesgos de datos"
+      ]
+    }
+  ],
+  "aristas": [
+    {
+      "from": "1.5",
+      "to": "2.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "2.5",
+      "to": "3.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "3.5",
+      "to": "4.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "4.5",
+      "to": "5.4",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.4",
+      "to": "5.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "5.5",
+      "to": "6.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "6.5",
+      "to": "7.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "7.5",
+      "to": "8.5",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "8.5",
+      "to": "9.2",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "9.2",
+      "to": "10.3",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "10.3",
+      "to": "11.1",
+      "relacion": "Progresión temática"
+    },
+    {
+      "from": "11.1",
+      "to": "11.2",
+      "relacion": "Progresión temática"
+    }
+  ]
+}

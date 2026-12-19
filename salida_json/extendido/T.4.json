@@ -1,0 +1,59 @@
+{
+  "codigo": "T.4",
+  "titulo": "Artistas de formas y colores",
+  "saberes_previos_requeridos": [
+    "Reconocer y analizar patrones complejos combinando múltiples características como tamaño, color, forma y posición.",
+    "Identificar patrones utilizando múltiples características simultáneamente y aplicar reglas para crear nuevas combinaciones.",
+    "Seguir secuencias de instrucciones necesarias para resolver tareas, construir, dibujar o moverse."
+  ],
+  "resumen_de_la_guia": "En esta guía se trabaja a partir de diferentes actividades en torno al arte para practicar habilidades de detección de patrones, utilizando formas y colores diferentes. A través de distintos materiales, se reconocen, replican y extienden patrones que se emplean para construir objetos artísticos.",
+  "aprendizajes": [
+    "Reconocer y analizar patrones complejos, combinando múltiples características como tamaño, color, forma y posición, y predecir cómo continuar o modificar la secuencia según diferentes reglas.",
+    "Identificar patrones utilizando múltiples características simultáneamente (forma, color, tamaño, posición) y aplicar las reglas para crear nuevas combinaciones.",
+    "Seguir secuencias de instrucciones necesarias para resolver tareas, construir, dibujar o moverse."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "1",
+      "modalidad": "Desconectada",
+      "enfoque": "Identificar diferencias y semejanzas en patrones de estampados",
+      "desarrollo": "Se trabaja la noción de igual o diferente en patrones de estampados. El grupo comienza buscando parejas con el mismo patrón y luego construye una obra de retazos garantizando que solo queden patrones diferentes cerca."
+    },
+    {
+      "numero": "2",
+      "modalidad": "Desconectada",
+      "enfoque": "Identificar teselaciones y crear patrones identificando diferencias",
+      "desarrollo": "Se introduce el concepto de teselación. Primero reconocen patrones que se repiten en la naturaleza y en su entorno, luego utilizan triángulos de colores para replicar y extender patrones de diferente nivel de complejidad, y finalmente crean sus propios patrones."
+    },
+    {
+      "numero": "3",
+      "modalidad": "Desconectada",
+      "enfoque": "Usar dos características en la producción de secuencias",
+      "desarrollo": "Se introduce una secuencia corta usando dos características (tamaño y color) representada en cuadrados que deben replicarse. Luego practican usando cuadrados de limpiapipas para hacer un móvil."
+    },
+    {
+      "numero": "4",
+      "modalidad": "Desconectada",
+      "enfoque": "Usar la simetría para reproducir patrones",
+      "desarrollo": "Aprenden sobre simetría encontrando la mitad correspondiente al lado faltante de un dibujo y reconociendo el patrón que se repite. Crean una mariposa con un patrón preestablecido pintando solo la mitad y doblándola."
+    },
+    {
+      "numero": "5",
+      "modalidad": "Desconectada",
+      "enfoque": "Seguir instrucciones gráficas en una actividad de colorear",
+      "desarrollo": "Conocen una forma de describir instrucciones de manera gráfica y practican encontrando formas en el dibujo de una abejita. Como actividad final, rasgan su dibujo y lo reconstruyen reconociendo patrones en los colores y formas."
+    },
+    {
+      "numero": "6",
+      "modalidad": "Desconectada",
+      "enfoque": "Actividad de cierre con la familia",
+      "desarrollo": "Se comparte una exposición en el aula con los padres, madres y cuidadores presentando los productos realizados a lo largo de la guía."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con áreas de matemáticas emergentes y orientación espacial.",
+    "Glosario incluido con definiciones de teselación y simetría.",
+    "Apoyado por el Ministerio de TIC, British Council, British Computer Society (BCS) y ACOFI.",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

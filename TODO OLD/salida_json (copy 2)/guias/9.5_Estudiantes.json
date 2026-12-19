@@ -1,0 +1,160 @@
+{
+  "codigo_progresion": "9.5",
+  "archivo_pdf": "articles-411804_recurso_1.pdf",
+  "isbn": "978-628-7935-23-5",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 9°",
+  "guia": "Guía 5",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Juegos en Python",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "9.5",
+    "ejes_tematicos": [
+      "Lógica, programación y depuración"
+    ],
+    "tema_en_poster": "9.5 Juegos en Python",
+    "descripcion_breve_poster": "N1-Python; N2-Algorítmica y programación; N2-Variables.",
+    "items_literales_poster": [
+      "N1-Python",
+      "N2-Algorítmica y programación",
+      "N2-Variables"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía está diseñada para presentar conceptos un poco más avanzados de programación en Python, a lo largo de 5 sesiones",
+    "Comienza con el aprendizaje del ciclo “para” y su implementación en Python, pasando luego a trabajar con variables tipo string y operaciones básicas sobre ellas",
+    "La guía también aborda la iteración sobre strings y el uso del operador “in”",
+    "En las últimas sesiones, aprendes sobre la función randint para generar números aleatorios y su aplicación en ejercicios prácticos",
+    "La guía también presenta las reglas de sintaxis en programación, enseñándoles a identificar y corregir errores comunes",
+    "Con las actividades de esta guía se espera que progresen en:"
+  ],
+  "resumen_de_la_guia": "Introducción al ciclo “para” en Python. Aprenderás a crear y utilizar este ciclo, diferenciándolo del ciclo “mientras que”. El enfoque está en comprender la estructura y aplicación del ciclo “para” para tareas repetitivas en programación. Sesión 2 Se enfoca en variables tipo string y operaciones básicas en Python. Aprenderás a manejar y manipular texto en programación, incluyendo la concatenación y formateo de cadenas (string).",
+  "secuencia_de_la_guia": [
+    "Utilizar funciones e importar módulos para expandir las funcionalidades de un lenguaje basado en texto. Programar soluciones computacionales usando un lenguaje basado en texto.",
+    "Si se requiere En la guía 4 de este grado se presenta una introducción a la programación en Python.",
+    "Matemáticas Se desarrollan actividades que involucran los números, sus propiedades y operaciones matemáticas, así como el uso de números aleatorios.",
+    "Esta guía apoya el desarrollo de habilidades técnicas necesarias en la programación, a través de actividades prácticas que fomentan el desarrollo de la lógica computacional y la resolución de problemas.",
+    "A continuación, se menciona la conexión de esta guía con otra área de aprendizaje: Conexión con otras áreas Comprender la estructura del ciclo “para” en pseudocódigo.",
+    "Diferenciar entre el ciclo “para” y el ciclo “mientras que”.",
+    "Crear códigos simples utilizando el ciclo “para”.",
+    "Implementar el ciclo “para” en Python.",
+    "Dispositivo con acceso a Internet."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "Esta sección corresponde al 40% de avance de la sesión Empieza por leer el ejercicio que deberás resolver al final de esta guía, el cual se encuentra en el Anexo 1.1. En la guía anterior aprendiste qué es un ciclo “mientras que” y para qué sirve. Además de este ciclo, también existe el ciclo para, que es igualmente fundamental en la programación. Ambos ciclos son herramientas poderosas que permiten ejecutar un bloque de código repetidamente, pero se utilizan en diferentes contextos y con distintas estructuras. El ciclo para es una estructura de control repetitiva que se utiliza para ejecutar un bloque de código un número específico de veces. A diferencia del ciclo mientras que, donde la repetición depende de una condición, en el ciclo para se conoce de antemano cuántas veces se repetirá el bloque de código. Veamos cómo es la estructura del ciclo para en pseudocódigo: Para (contador) desde (inicio) hasta (final) con paso (incremento) hacer: Bloque de código a repetir Fin Para En esta estructura se utilizan una variable y 3 valores. Contador: es una variable que controla el ciclo. Cada vez que se repite el ciclo, esta variable se incrementa automáticamente al sumar el valor de paso. Inicio: es el valor inicial del contador. Es el número desde el cual comenzará la repetición. Final: es el valor final del contador. El ciclo se detendrá cuando el contador alcance este valor. Incremento: el valor que se suma (o resta, si es negativo) a la variable de contador en cada iteración. Al programar, es usual utilizar las letras i, j, k como variables de control. Anexo Anexo 1. 1 Anexo 1.1 Reto Tu reto en esta guía será desarrollar un programa en Python que simule un selector de juegos de azar para utilizar en el próximo día de la familia de tu colegio. Este es el plan: Tu objetivo es crear un programa en Python que permita que quien lo use seleccione entre varias opciones qué desea jugar: lanzar una moneda, jugar a la ruleta o jugar BINGO. Una vez que la persona seleccione el juego, el programa debe continuar hasta que la persona decida terminar de jugar. A través de este proyecto, pondrás en práctica los conceptos fundamentales que aprenderás durante las cinco sesiones de la guía. Objetivo del juego El objetivo es construir un programa interactivo y fácil de usar, que permita a cualquier usuario seleccionar un juego, jugar varias rondas, y detenerse cuando lo desee. La idea es hacer el programa entretenido y fluido, a la vez que aplicas los conceptos de ciclos, condiciones, variables y números aleatorios. AnexosGrado 9º EstudiantesGuía 5 2 páginas Sesión 1Grado 9º EstudiantesGuía 5 Por ejemplo, si queremos contar de uno en uno, del 1 hasta el 4, podríamos utilizar el siguiente ciclo: Para i desde 1 hasta 5 con paso 1 hacer Escribir i Fin Para Observa los siguientes fragmentos de código y responde a las preguntas. for i in range(5): print(i) ¿Qué crees que imprimirá el programa cuando se ejecute? Escribe el código en tu computador y ejecútalo ¿El resultado concuerda con tu predicción? El para del pseudocódigo en Python se escribe como for. Figura 1. Range (final) Escribe el código en tu computador y ejecútalo. ¿El resultado es el mismo que en el programa anterior? ¿Por qué crees que pasa esto? Cambia el 6 por otro número. ¿Qué ocurre con el resultado? Figura 2. Range (inicio, final) Figura 3. Range (inicio, final, paso) for i in range(1, 6): print(i) for i in range(1, 10, 2): print(i) Sesión 1Grado 9º EstudiantesGuía 5 Nota La función range en Python no incluye el número final. Es decir, si imprimes todos los números del rango range (5) verás los números 0, 1, 2, 3, 4. La función range() puede ser utilizada de tres formas diferentes: range(final): genera una secuencia de números desde 0 hasta 4. Ver Figura 1. range(inicio, final): genera una secuencia de números desde 1 hasta 5. Ver Figura 2. range(inicio, final, paso): genera una secuencia de números desde inicio (1) hasta final (10), incrementando los números por paso (2). Ver Figura 3. Es crucial recordar que, en Python, la indentación y el uso de dos puntos (:) son fundamentales para definir el bloque de código que pertenece al ciclo. Cada línea de código dentro del ciclo debe tener sangría para que Python sepa que forma parte del ciclo para. En este ejemplo: i es la variable de control del ciclo. El ciclo empieza con i igual a 1 y se incrementa en 2 después de cada iteración. El ciclo se ejecuta hasta que i alcanza el valor de 9. En cada iteración se escribirá el valor que tenga i en ese momento: 1, 3, 5, 7, 9. El bloque de código dentro del ciclo se ejecutará 5 veces. Ahora vas a aprender cómo se usa el ciclo “para” en Python. En lugar de palabras clave como desde y hasta, Python utiliza la función range() para definir el rango de valores. ¿Qué diferencia tiene el programa con los anteriores? ¿Tiene similitudes? ¿Qué crees que ocurra si cambias el 2 por 3? Sesión 1Grado 9º EstudiantesGuía 5 Indentación: en programación, es el espacio en blanco al comienzo de una línea de código, que indica la estructura o jerarquía del programa. En Python, la indentación es esencial para definir bloques de código, como en ciclos o funciones. La correcta indentación permite que el código sea legible y funcione adecuadamente, mientras que la falta de ella puede causar errores. Ejemplo: Sin indentación Con indentación Glosario Esta sección corresponde al 80% de avance de la sesión Para resolver los siguientes ejercicios en Python te proponemos trabajar en grupos de 2 o máximo 3 personas, pide indicaciones a tu docente para la conformación del grupo. En algunos ejercicios es posible que necesiten utilizar condicionales. Al finalizar, pueden comparar sus códigos con los de los demás grupos. Juan quiere ayudar a su hermano Martín a contar hasta 20. Escriban un programa que imprima los números del 1 al 20 para que Martín pueda practicar. Daniela quiere mostrarle a su sobrino Diego cómo sumar números. Creen un programa que calcule la suma del 1 al 50 para que puedan ver el resultado juntos. Emma quiere aprender la tabla de multiplicar de su número favorito. Ayuden a su prima Clara a hacer un programa que imprima la tabla de ese número del 1 al 10.",
+  "lo_que_debemos_saber_modificado": "Esta sección corresponde al 40% de avance de la sesión Empieza por leer el ejercicio que deberás resolver al final de esta guía, el cual se encuentra en el Anexo 1.1. En la guía anterior aprendiste qué es un ciclo “mientras que” y para qué sirve. Además de este ciclo, también existe el ciclo para, que es igualmente fundamental en la programación. Ambos ciclos son herramientas poderosas que permiten ejecutar un bloque de código repetidamente, pero se utilizan en diferentes contextos y con distintas estructuras. El ciclo para es una estructura de control repetitiva que se utiliza para ejecutar un bloque de código un número específico de veces. A diferencia del ciclo mientras que, donde la repetición depende de una condición, en el ciclo para se conoce de antemano cuántas veces se repetirá el bloque de código. Veamos cómo es la estructura del ciclo para en pseudocódigo: Para (contador) desde (inicio) hasta (final) con paso (incremento) hacer: Bloque de código a repetir Fin Para En esta estructura se utilizan una variable y 3 valores. Contador: es una variable que controla el ciclo. Cada vez que se repite el ciclo, esta variable se incrementa automáticamente al sumar el valor de paso. Inicio: es el valor inicial del contador. Es el número desde el cual comenzará la repetición. Final: es el valor final del contador. El ciclo se detendrá cuando el contador alcance este valor. Incremento: el valor que se suma (o resta, si es negativo) a la variable de contador en cada iteración. Al programar, es usual utilizar las letras i, j, k como variables de control. Anexo Anexo 1. 1 Anexo 1.1 Reto Tu reto en esta guía será desarrollar un programa en Python que simule un selector de juegos de azar para utilizar en el próximo día de la familia de tu colegio. Este es el plan: Tu objetivo es crear un programa en Python que permita que quien lo use seleccione entre varias opciones qué desea jugar: lanzar una moneda, jugar a la ruleta o jugar BINGO. Una vez que la persona seleccione el juego, el programa debe continuar hasta que la persona decida terminar de jugar. A través de este proyecto, pondrás en práctica los conceptos fundamentales que aprenderás durante las cinco sesiones de la guía. Objetivo del juego El objetivo es construir un programa interactivo y fácil de usar, que permita a cualquier usuario seleccionar un juego, jugar varias rondas, y detenerse cuando lo desee. La idea es hacer el programa entretenido y fluido, a la vez que aplicas los conceptos de ciclos, condiciones, variables y números aleatorios. AnexosGrado 9º EstudiantesGuía 5 2 páginas Sesión 1Grado 9º EstudiantesGuía 5 Por ejemplo, si queremos contar de uno en uno, del 1 hasta el 4, podríamos utilizar el siguiente ciclo: Para i desde 1 hasta 5 con paso 1 hacer Escribir i Fin Para Observa los siguientes fragmentos de código y responde a las preguntas. for i in range(5): print(i) ¿Qué crees que imprimirá el programa cuando se ejecute? Escribe el código en tu computador y ejecútalo ¿El resultado concuerda con tu predicción? El para del pseudocódigo en Python se escribe como for. Figura 1. Range (final) Escribe el código en tu computador y ejecútalo. ¿El resultado es el mismo que en el programa anterior? ¿Por qué crees que pasa esto? Cambia el 6 por otro número. ¿Qué ocurre con el resultado? Figura 2. Range (inicio, final) Figura 3. Range (inicio, final, paso) for i in range(1, 6): print(i) for i in range(1, 10, 2): print(i) Sesión 1Grado 9º EstudiantesGuía 5 Nota La función range en Python no incluye el número final. Es decir, si imprimes todos los números del rango range (5) verás los números 0, 1, 2, 3, 4. La función range() puede ser utilizada de tres formas diferentes: range(final): genera una secuencia de números desde 0 hasta 4. Ver Figura 1. range(inicio, final): genera una secuencia de números desde 1 hasta 5. Ver Figura 2. range(inicio, final, paso): genera una secuencia de números desde inicio (1) hasta final (10), incrementando los números por paso (2). Ver Figura 3. Es crucial recordar que, en Python, la indentación y el uso de dos puntos (:) son fundamentales para definir el bloque de código que pertenece al ciclo. Cada línea de código dentro del ciclo debe tener sangría para que Python sepa que forma parte del ciclo para. En este ejemplo: i es la variable de control del ciclo. El ciclo empieza con i igual a 1 y se incrementa en 2 después de cada iteración. El ciclo se ejecuta hasta que i alcanza el valor de 9. En cada iteración se escribirá el valor que tenga i en ese momento: 1, 3, 5, 7, 9. El bloque de código dentro del ciclo se ejecutará 5 veces. Ahora vas a aprender cómo se usa el ciclo “para” en Python. En lugar de palabras clave como desde y hasta, Python utiliza la función range() para definir el rango de valores. ¿Qué diferencia tiene el programa con los anteriores? ¿Tiene similitudes? ¿Qué crees que ocurra si cambias el 2 por 3? Sesión 1Grado 9º EstudiantesGuía 5 Indentación: en programación, es el espacio en blanco al comienzo de una línea de código, que indica la estructura o jerarquía del programa. En Python, la indentación es esencial para definir bloques de código, como en ciclos o funciones. La correcta indentación permite que el código sea legible y funcione adecuadamente, mientras que la falta de ella puede causar errores. Ejemplo: Sin indentación Con indentación Glosario Esta sección corresponde al 80% de avance de la sesión Para resolver los siguientes ejercicios en Python te proponemos trabajar en grupos de 2 o máximo 3 personas, pide indicaciones a tu docente para la conformación del grupo. En algunos ejercicios es posible que necesiten utilizar condicionales. Al finalizar, pueden comparar sus códigos con los de los demás grupos. Juan quiere ayudar a su hermano Martín a contar hasta 20. Escriban un programa que imprima los números del 1 al 20 para que Martín pueda practicar. Daniela quiere mostrarle a su sobrino Diego cómo sumar números. Creen un programa que calcule la suma del 1 al 50 para que puedan ver el resultado juntos. Emma quiere aprender la tabla de multiplicar de su número favorito. Ayuden a su prima Clara a hacer un programa que imprima la tabla de ese número del 1 al 10.",
+  "si_se_requiere": "En la guía 4 de este grado se presenta una introducción a la programación en Python. Grado 9º EstudiantesGuía 5",
+  "si_se_requiere_modificado": "En la guía 4 de este grado se presenta una introducción a la programación en Python. Grado 9º EstudiantesGuía 5",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 9º EstudiantesGuía 5 Aprendizajes de la guía Esta guía está diseñada para presentar conceptos un poco más avanzados de programación en Python, a lo largo de 5 sesiones. Comienza con el aprendizaje del ciclo “para” y su implementación en Python, pasando luego a trabajar con variables tipo string y operaciones básicas sobre ellas. La guía también aborda la iteración sobre strings y el uso del operador “in”. En las últimas sesiones, aprendes sobre la función randint para generar números aleatorios y su aplicación en ejercicios prácticos. La guía también presenta las reglas de sintaxis en programación, enseñándoles a identificar y corregir errores comunes. Con las actividades de esta guía se espera que progresen en: Resumen de la guía Introducción al ciclo “para” en Python. Aprenderás a crear y utilizar este ciclo, diferenciándolo del ciclo “mientras que”. El enfoque está en comprender la estructura y aplicación del ciclo “para” para tareas repetitivas en programación. Sesión 2 Se enfoca en variables tipo string y operaciones básicas en Python. Aprenderás a manejar y manipular texto en programación, incluyendo la concatenación y formateo de cadenas (string).",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 9º EstudiantesGuía 5 Aprendizajes de la guía Esta guía está diseñada para presentar conceptos un poco más avanzados de programación en Python, a lo largo de 5 sesiones. Comienza con el aprendizaje del ciclo “para” y su implementación en Python, pasando luego a trabajar con variables tipo string y operaciones básicas sobre ellas. La guía también aborda la iteración sobre strings y el uso del operador “in”. En las últimas sesiones, aprendes sobre la función randint para generar números aleatorios y su aplicación en ejercicios prácticos. La guía también presenta las reglas de sintaxis en programación, enseñándoles a identificar y corregir errores comunes. Con las actividades de esta guía se espera que progresen en: Resumen de la guía Introducción al ciclo “para” en Python. Aprenderás a crear y utilizar este ciclo, diferenciándolo del ciclo “mientras que”. El enfoque está en comprender la estructura y aplicación del ciclo “para” para tareas repetitivas en programación. Sesión 2 Se enfoca en variables tipo string y operaciones básicas en Python. Aprenderás a manejar y manipular texto en programación, incluyendo la concatenación y formateo de cadenas (string).",
+  "nota": "",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "pagina_pdf": null,
+      "resumen": "Utilizar funciones e importar módulos para expandir las funcionalidades de un lenguaje basado en texto. Programar soluciones computacionales usando un lenguaje basado en texto.",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "pagina_pdf": null,
+      "resumen": "",
+      "aprendizajes_esperados": [
+        "Si se requiere En la guía 4 de este grado se presenta una introducción a la programación en Python.",
+        "Matemáticas Se desarrollan actividades que involucran los números, sus propiedades y operaciones matemáticas, así como el uso de números aleatorios.",
+        "Esta guía apoya el desarrollo de habilidades técnicas necesarias en la programación, a través de actividades prácticas que fomentan el desarrollo de la lógica computacional y la resolución de problemas.",
+        "A continuación, se menciona la conexión de esta guía con otra área de aprendizaje: Conexión con otras áreas Comprender la estructura del ciclo “para” en pseudocódigo.",
+        "Diferenciar entre el ciclo “para” y el ciclo “mientras que”.",
+        "Crear códigos simples utilizando el ciclo “para”.",
+        "Implementar el ciclo “para” en Python.",
+        "Dispositivo con acceso a Internet."
+      ],
+      "momentos_clase": {
+        "inicio": "",
+        "desarrollo": "",
+        "cierre": ""
+      },
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1"
+      ]
+    }
+  ]
+}

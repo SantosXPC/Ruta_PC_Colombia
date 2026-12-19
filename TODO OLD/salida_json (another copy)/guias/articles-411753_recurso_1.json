@@ -1,0 +1,50 @@
+{
+  "guia_id": "2.5",
+  "archivo_pdf": "articles-411753_recurso_1.pdf",
+  "isbn": "978-628-7934-35-1",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 2°",
+  "grado_numerico": 2,
+  "guia": "Guía 5",
+  "guia_numerico": 5,
+  "tipo_guia": "temática",
+  "perfil": "Docente",
+  "titulo": "Las pantallas y yo",
+  "identificacion_de-los_aprendizajes": [
+    "SMD"
+  ],
+  "ejes_tematicos": [
+    "Seguridad en el mundo digital"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Reconocer algunos impactos de las pantallas",
+      "nivel": null,
+      "subtema_canonico": "ciudadania_seguridad_digital"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "2.4",
+        "grado": "Grado 2°",
+        "titulo": "Animando historias"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "3.1",
+        "grado": "Grado 3°",
+        "titulo": "Un lenguaje para hablar con los computadores"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [],
+        "siguientes": []
+      }
+    }
+  ]
+}

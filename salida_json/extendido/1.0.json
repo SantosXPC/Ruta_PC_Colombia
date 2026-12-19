@@ -1,0 +1,28 @@
+{
+  "codigo": "1.0",
+  "titulo": "Guía introductoria a la colección del grado 1°",
+  "saberes_previos_requeridos": [
+    "Verificar que las y los estudiantes cuenten con los saberes previos necesarios para abordar los nuevos aprendizajes",
+    "Comprobar la comprensión de consignas sencillas y el reconocimiento de patrones básicos"
+  ],
+  "resumen_de_la_guia": "Guía introductoria o guía cero destinada a los docentes, orientada a fomentar buenas prácticas de enseñanza para incrementar la probabilidad de que los estudiantes logren los aprendizajes previstos, cerrar brechas, aumentar la inclusión y facilitar la mediación docente en el pensamiento computacional.",
+  "aprendizajes": [
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Lógica, programación y depuración",
+    "Prácticas de datos",
+    "Seguridad en el mundo digital"
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "0",
+      "modalidad": "Desconectada",
+      "enfoque": "Introductorio y metodológico para docentes",
+      "desarrollo": "Presentación de la estructura de la colección, orientaciones sobre adecuaciones curriculares, gestión de aula, instrucción explícita, evaluación formativa y estrategias de inclusión para el grado 1°."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "El material cuenta con asesoría de la British Computer Society (BCS) y el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC) de Colombia.",
+    "Incluye anexos con matrices de criterios de evaluación (Anexo A), aprendizajes propuestos para el grado (Anexo B), progresión de aprendizajes entre grados (Anexo C) y tecnologías computacionales utilizadas (Anexo D).",
+    "Bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional."
+  ]
+}

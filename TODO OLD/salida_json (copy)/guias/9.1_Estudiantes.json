@@ -1,0 +1,124 @@
+{
+  "codigo_progresion": "9.1",
+  "isbn": "978-628-7935-09-9",
+  "licencia": "",
+  "grado": "Grado 9°",
+  "guia": "Guía 1",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Programación en la naturaleza",
+  "identificacion_de_los_aprendizajes": [
+    "Lógica, programación y depuración",
+    "Computación física",
+    "Modelación y simulación"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "9.1",
+    "ejes_tematicos": [
+      "Computación física"
+    ],
+    "tema_en_poster": "9.1 Programación en la naturaleza",
+    "descripcion_breve_poster": "N2-MakeCode; N1-Radio; N1-Condicionales; N1-Computación; N1-Funciones.",
+    "items_literales_poster": [
+      "N2-MakeCode",
+      "N1-Radio",
+      "N1-Condicionales",
+      "N1-Computación",
+      "N1-Funciones"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "A lo largo de cinco sesiones, se explora cómo los sensores y la comunicación inalámbrica pueden utilizarse para capturar y analizar datos en estudios de especies animales",
+    "Usando el lenguaje MakeCode y la micro:bit, se programan simulaciones inspiradas en fenómenos naturales, abordando temas como el seguimiento de patrones de movimiento en chigüiros, el monitoreo ambiental en entornos marinos y la sincronización de luciérnagas",
+    "La guía integra el uso de sensores y la función de radio, introducidos en grados anteriores, para simular retos de la vida real, permitiendo experimentar cómo la tecnología puede apoyar la investigación científica en el campo de la biología",
+    "Además, se enseña a programar el uso de sensores como el acelerómetro, brindando una introducción a la captura y el análisis de datos en escenarios naturales diversos",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Esta sesión repasa la programación básica en bloques en MakeCode y el uso de la comunicación inalámbrica que permite la micro:bit. Se programan retos sencillos utilizando la función radio, además de condicionales y bucles.",
+  "secuencia_de_la_guia": [
+    "Usar posibilidades de comunicación entre dispositivos computacionales para sincronizar acciones. Usar estructuras de condicionales múltiples (instrucciones si, si no si, si no) para controlar el flujo de ejecución de un programa. Utilizar funciones para organizar y optimizar un programa."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "¿Qué recuerdas sobre la función radio de la micro:bit? ¿Cómo funciona esta comunicación inalámbrica? ¿Para qué se utiliza la función radio en la micro:bit? ¿Cómo funciona? ¿Por qué es importante crear grupos de dispositivos micro:bit? ¿Qué aplicaciones adicionales pueden imaginar para esta función, más allá de las mencionadas en el anexo? Esta sección corresponde al 15% de avance de la sesión Anexos",
+  "lo_que_debemos_saber_modificado": "¿Qué recuerdas sobre la función radio de la micro:bit? ¿Cómo funciona esta comunicación inalámbrica? ¿Para qué se utiliza la función radio en la micro:bit? ¿Cómo funciona? ¿Por qué es importante crear grupos de dispositivos micro:bit? ¿Qué aplicaciones adicionales pueden imaginar para esta función, más allá de las mencionadas en el anexo? Esta sección corresponde al 15% de avance de la sesión Anexos",
+  "si_se_requiere": "Esta guía supone conocimientos previos en MakeCode y micro:bit como el uso del editor, principios en la programación de bloques, el uso de sus sensores, condicionales y bucles. Si nunca se ha trabajado este editor, se sugiere recurrir a las guías 1 y 2 de grado 5°. La guía 3 de grado 6° ofrece detalles sobre cómo crear variables, y la guía 3 de grado 7° explica el manejo de funciones. Se simula una estación de monitoreo del océano. Para esta actividad se utilizan los sensores de temperatura y ruido de la micro:bit y se envían señales de forma inalámbrica para encender alarmas cuando se identifica un peligro. Se comienza el desarrollo del reto para simular el comportamiento de un grupo de luciérnagas. En esta sesión se reúne todo lo aprendido en las sesiones anteriores. Esta sesión aborda la importancia de la luz ambiental en la comunicación de las luciérnagas y el problema de la contaminación lumínica. Se aprende a usar el sensor de luz de la micro:bit para crear una simulación que responda a los niveles de luz, permitiendo que las luciérnagas virtuales ajusten su comportamiento según las condiciones de iluminación del entorno. Se continúa profundizando en la función radio. Para esto se propone una situación de seguimiento a los animales y se utiliza el acelerómetro de la micro:bit. Grado 9º Guía 1 Estudiantes 7 Las actividades de esta guía les permiten desarrollar habilidades críticas en la comprensión y aplicación de conceptos científicos fundamentales, a través de la simulación, la recolección de datos y el análisis de estos. Conexión con otras áreas Matemáticas Esta guía fomenta la recolección y análisis de datos en contextos prácticos y reales. Al utilizar sensores de la micro:bit para capturar información sobre fenómenos naturales deberán interpretar estos datos, lo que implica hacer un análisis estadístico básico. Esto favorece el desarrollo de habilidades matemáticas, como el reconocimiento de patrones y la capacidad de hacer predicciones basadas en datos. Ciencias Naturales Pueden emplear simulaciones que permiten comprender fenómenos biológicos y ambientales, así como desarrollar soluciones para la conservación del medio ambiente y la protección de la fauna. A través de estos retos, se exploran temas como la luminiscencia en insectos y el impacto de factores como la contaminación y el cambio climático en su comportamiento y supervivencia. Grado 9º Guía 1 Estudiantes 8 Utilizar la función radio de la micro:bit para transmitir mensajes entre dos dispositivos. Controlar la ejecución de un programa o algoritmo usando condicionales, variables y operadores de comparación. Dispositivo con acceso a Internet. 2 micro:bit (opcionales). Anexo 1.1. Anexo 1.2. Aprendizajes esperados Duración sugerida 15% 70% 15% Grado 9º Guía 1 1Sesión Material para la sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por grupo: Empieza por leer el reto que te proponemos en esta guía, el cual encontrarás en el Anexo 1.1. Este reto lo resolverás a medida que avanzas por las sesiones. En esta guía vas a utilizar la función radio de la micro:bit para establecer comunicación entre dispositivos. Antes de iniciar, recordemos algunos puntos clave: Formen un grupo de tres personas y lean el Anexo 1.2, basado en un video de los creadores de la micro:bit. Mientras leen, reflexionen sobre estas preguntas: La función radio permite comunicar dos o más tarjetas micro:bit para enviar y recibir mensajes. Al igual que en cualquier tipo de comunicación, esta función requiere de ciertos elementos, ver Figura 1: Un dispositivo emisor, que envía el mensaje. Un dispositivo receptor, que recibe el mensaje. Lo que sabemos, lo que debemos saber ¿Qué recuerdas sobre la función radio de la micro:bit? ¿Cómo funciona esta comunicación inalámbrica? ¿Para qué se utiliza la función radio en la micro:bit? ¿Cómo funciona? ¿Por qué es importante crear grupos de dispositivos micro:bit? ¿Qué aplicaciones adicionales pueden imaginar para esta función, más allá de las mencionadas en el anexo? Esta sección corresponde al 15% de avance de la sesión Anexos Anexo 1. 1 Anexo 1. 2 2 páginas 2 páginas",
+  "si_se_requiere_modificado": "Esta guía supone conocimientos previos en MakeCode y micro:bit como el uso del editor, principios en la programación de bloques, el uso de sus sensores, condicionales y bucles. Si nunca se ha trabajado este editor, se sugiere recurrir a las guías 1 y 2 de grado 5°. La guía 3 de grado 6° ofrece detalles sobre cómo crear variables, y la guía 3 de grado 7° explica el manejo de funciones. Se simula una estación de monitoreo del océano. Para esta actividad se utilizan los sensores de temperatura y ruido de la micro:bit y se envían señales de forma inalámbrica para encender alarmas cuando se identifica un peligro. Se comienza el desarrollo del reto para simular el comportamiento de un grupo de luciérnagas. En esta sesión se reúne todo lo aprendido en las sesiones anteriores. Esta sesión aborda la importancia de la luz ambiental en la comunicación de las luciérnagas y el problema de la contaminación lumínica. Se aprende a usar el sensor de luz de la micro:bit para crear una simulación que responda a los niveles de luz, permitiendo que las luciérnagas virtuales ajusten su comportamiento según las condiciones de iluminación del entorno. Se continúa profundizando en la función radio. Para esto se propone una situación de seguimiento a los animales y se utiliza el acelerómetro de la micro:bit. Grado 9º Guía 1 Estudiantes 7 Las actividades de esta guía les permiten desarrollar habilidades críticas en la comprensión y aplicación de conceptos científicos fundamentales, a través de la simulación, la recolección de datos y el análisis de estos. Conexión con otras áreas Matemáticas Esta guía fomenta la recolección y análisis de datos en contextos prácticos y reales. Al utilizar sensores de la micro:bit para capturar información sobre fenómenos naturales deberán interpretar estos datos, lo que implica hacer un análisis estadístico básico. Esto favorece el desarrollo de habilidades matemáticas, como el reconocimiento de patrones y la capacidad de hacer predicciones basadas en datos. Ciencias Naturales Pueden emplear simulaciones que permiten comprender fenómenos biológicos y ambientales, así como desarrollar soluciones para la conservación del medio ambiente y la protección de la fauna. A través de estos retos, se exploran temas como la luminiscencia en insectos y el impacto de factores como la contaminación y el cambio climático en su comportamiento y supervivencia. Grado 9º Guía 1 Estudiantes 8 Utilizar la función radio de la micro:bit para transmitir mensajes entre dos dispositivos. Controlar la ejecución de un programa o algoritmo usando condicionales, variables y operadores de comparación. Dispositivo con acceso a Internet. 2 micro:bit (opcionales). Anexo 1.1. Anexo 1.2. Aprendizajes esperados Duración sugerida 15% 70% 15% Grado 9º Guía 1 1Sesión Material para la sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material por grupo: Empieza por leer el reto que te proponemos en esta guía, el cual encontrarás en el Anexo 1.1. Este reto lo resolverás a medida que avanzas por las sesiones. En esta guía vas a utilizar la función radio de la micro:bit para establecer comunicación entre dispositivos. Antes de iniciar, recordemos algunos puntos clave: Formen un grupo de tres personas y lean el Anexo 1.2, basado en un video de los creadores de la micro:bit. Mientras leen, reflexionen sobre estas preguntas: La función radio permite comunicar dos o más tarjetas micro:bit para enviar y recibir mensajes. Al igual que en cualquier tipo de comunicación, esta función requiere de ciertos elementos, ver Figura 1: Un dispositivo emisor, que envía el mensaje. Un dispositivo receptor, que recibe el mensaje. Lo que sabemos, lo que debemos saber ¿Qué recuerdas sobre la función radio de la micro:bit? ¿Cómo funciona esta comunicación inalámbrica? ¿Para qué se utiliza la función radio en la micro:bit? ¿Cómo funciona? ¿Por qué es importante crear grupos de dispositivos micro:bit? ¿Qué aplicaciones adicionales pueden imaginar para esta función, más allá de las mencionadas en el anexo? Esta sección corresponde al 15% de avance de la sesión Anexos Anexo 1. 1 Anexo 1. 2 2 páginas 2 páginas",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 9º Guía 1 Estudiantes 5 Aprendizajes de la guía A lo largo de cinco sesiones, se explora cómo los sensores y la comunicación inalámbrica pueden utilizarse para capturar y analizar datos en estudios de especies animales. Usando el lenguaje MakeCode y la micro:bit, se programan simulaciones inspiradas en fenómenos naturales, abordando temas como el seguimiento de patrones de movimiento en chigüiros, el monitoreo ambiental en entornos marinos y la sincronización de luciérnagas. La guía integra el uso de sensores y la función de radio, introducidos en grados anteriores, para simular retos de la vida real, permitiendo experimentar cómo la tecnología puede apoyar la investigación científica en el campo de la biología. Además, se enseña a programar el uso de sensores como el acelerómetro, brindando una introducción a la captura y el análisis de datos en escenarios naturales diversos. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Esta sesión repasa la programación básica en bloques en MakeCode y el uso de la comunicación inalámbrica que permite la micro:bit. Se programan retos sencillos utilizando la función radio, además de condicionales y bucles.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Grado 9º Guía 1 Estudiantes 5 Aprendizajes de la guía A lo largo de cinco sesiones, se explora cómo los sensores y la comunicación inalámbrica pueden utilizarse para capturar y analizar datos en estudios de especies animales. Usando el lenguaje MakeCode y la micro:bit, se programan simulaciones inspiradas en fenómenos naturales, abordando temas como el seguimiento de patrones de movimiento en chigüiros, el monitoreo ambiental en entornos marinos y la sincronización de luciérnagas. La guía integra el uso de sensores y la función de radio, introducidos en grados anteriores, para simular retos de la vida real, permitiendo experimentar cómo la tecnología puede apoyar la investigación científica en el campo de la biología. Además, se enseña a programar el uso de sensores como el acelerómetro, brindando una introducción a la captura y el análisis de datos en escenarios naturales diversos. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Esta sesión repasa la programación básica en bloques en MakeCode y el uso de la comunicación inalámbrica que permite la micro:bit. Se programan retos sencillos utilizando la función radio, además de condicionales y bucles.",
+  "nota": ": si ves los bloques e instrucciones de MakeCode en otro idioma, puedes seleccionar el engranaje, buscar el ícono del planeta y luego seleccionar Español (España).",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "resumen": "Usar posibilidades de comunicación entre dispositivos computacionales para sincronizar acciones. Usar estructuras de condicionales múltiples (instrucciones si, si no si, si no) para controlar el flujo de ejecución de un programa. Utilizar funciones para organizar y optimizar un programa.",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Empieza por leer el reto que te proponemos en esta guía, el cual encontrarás en el Anexo 1.1",
+          "Este reto lo resolverás a medida que avanzas por las sesiones",
+          "En esta guía vas a utilizar la función radio de la micro:bit para establecer comunicación entre dispositivos",
+          "Antes de iniciar, recordemos algunos puntos clave: Formen un grupo de tres personas y lean el Anexo 1.2, basado en un video de los creadores de la micro:bit",
+          "Mientras leen, reflexionen sobre estas preguntas: La función radio permite comunicar dos o más tarjetas micro:bit para enviar y recibir mensajes",
+          "Al igual que en cualquier tipo de comunicación, esta función requiere de ciertos elementos, ver Figura 1: Un dispositivo emisor, que envía el mensaje",
+          "Un dispositivo receptor, que recibe el mensaje."
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo 1.1",
+        "Anexo 1.2"
+      ]
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

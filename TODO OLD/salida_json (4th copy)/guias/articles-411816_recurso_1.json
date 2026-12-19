@@ -1,0 +1,69 @@
+{
+  "guia_id": "11.2",
+  "archivo_pdf": "articles-411816_recurso_1.pdf",
+  "isbn": "978-628-7935-38-9",
+  "licencia": "CC BY-NC 4.0",
+  "grado": "Grado 11°",
+  "grado_numerico": 11,
+  "guia": "Guía 2",
+  "guia_numerico": 2,
+  "tipo_guia": "temática",
+  "perfil": "Estudiante",
+  "titulo": "Los datos del mundo",
+  "identificacion_de-los_aprendizajes": [
+    "PD",
+    "EAP"
+  ],
+  "ejes_tematicos": [
+    "Prácticas de datos",
+    "Equidad en el acceso y la participación en el mundo digital"
+  ],
+  "aprendizajes": [
+    {
+      "tema": "Hojas de cálculo",
+      "nivel": "N2",
+      "subtema_canonico": "hojas_calculo_excel"
+    },
+    {
+      "tema": "Identificar limitaciones y sesgos de los datos",
+      "nivel": null,
+      "subtema_canonico": "datos_estadistica"
+    }
+  ],
+  "continuidad_guias": {
+    "anteriores": [
+      {
+        "guia_id": "11.1",
+        "grado": "Grado 11°",
+        "titulo": "IA en el día a día"
+      }
+    ],
+    "siguientes": [
+      {
+        "guia_id": "11.3",
+        "grado": "Grado 11°",
+        "titulo": "Parqueaderos"
+      }
+    ]
+  },
+  "conexiones": [
+    {
+      "niveles_de_conexiones": {
+        "anteriores": [
+          {
+            "guia_id": "7.4",
+            "grado": "Grado 7°",
+            "titulo_guia": "Tiempo atmosférico y clima",
+            "tema_origen": "Excel",
+            "nivel_origen": "N0",
+            "tema_destino": "Hojas de cálculo",
+            "nivel_destino": "N2",
+            "subtema_canonico": "hojas_calculo_excel",
+            "tipo_relacion": "N0 -> N2"
+          }
+        ],
+        "siguientes": []
+      }
+    }
+  ]
+}

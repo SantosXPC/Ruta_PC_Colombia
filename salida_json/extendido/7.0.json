@@ -1,0 +1,67 @@
+{
+  "codigo": "7.0",
+  "titulo": "Guía introductoria a la colección de grado 7°",
+  "saberes_previos_requeridos": [
+    "Revisar las recomendaciones de uso de guías previas si los estudiantes no tienen los aprendizajes fundamentales indicados.",
+    "Explorar el esquema del Anexo C para identificar la progresión de aprendizajes entre grados.",
+    "Realizar evaluación diagnóstica para determinar los conocimientos previos de los estudiantes."
+  ],
+  "resumen_de_la_guia": "Guía introductoria o Guía 0 orientada a los docentes para la colección del grado 7° del programa de Pensamiento Computacional de Colombia Programa. Proporciona orientaciones pedagógicas, metodológicas, de gestión de aula, inclusión y evaluación formativa para facilitar el desarrollo de las 30 sesiones distribuidas a lo largo del año lectivo, abarcando temas de programación, datos, computación física, simulaciones e inteligencia artificial.",
+  "aprendizajes": [
+    "Usar diagramas para representar algoritmos que incluyen condicionales y bucles.",
+    "Describir el proceso de diseño y desarrollo de un programa que incluye condicionales y bucles.",
+    "Comprender los lenguajes de programación como un lenguaje formal designado para comunicar instrucciones.",
+    "Crear programas sencillos utilizando Scratch y MakeCode.",
+    "Definir y utilizar variables numéricas para organizar información y realizar cálculos.",
+    "Programar simulaciones sencillas de fenómenos naturales.",
+    "Utilizar entradas y salidas de un dispositivo digital para resolver un pequeño reto.",
+    "Reconocer las características de un sistema inteligente y entrenar aplicaciones de reconocimiento de imágenes y sonidos.",
+    "Explicar sesgos que pueden tener las máquinas y la importancia de colaborar con personas diferentes."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Guía 1",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Lógica, programación y depuración",
+      "desarrollo": "Domina las condiciones: condicionales simples, dobles y anidados, y operadores lógicos en Scratch."
+    },
+    {
+      "numero": "Guía 2",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Computación física y prácticas de datos",
+      "desarrollo": "Arreglos que ayudan: uso de arreglos para guardar datos tomados de sensores usando MakeCode."
+    },
+    {
+      "numero": "Guía 3",
+      "modalidad": "Conectada",
+      "enfoque": "Modelación y simulación",
+      "desarrollo": "Simulaciones azarosas: simulaciones con componentes de aleatoriedad usando el editor MakeCode."
+    },
+    {
+      "numero": "Guía 4",
+      "modalidad": "Conectada",
+      "enfoque": "Prácticas de datos",
+      "desarrollo": "Tiempo atmosférico y clima: interpretación y presentación de datos, estadística y uso de hojas de cálculo."
+    },
+    {
+      "numero": "Guía 5",
+      "modalidad": "Desconectada y Conectada",
+      "enfoque": "Inteligencia artificial",
+      "desarrollo": "El algoritmo de YouTube: reflexión sobre conceptos de inteligencia artificial, intereses detrás de un algoritmo y sus impactos."
+    },
+    {
+      "numero": "Guía 6",
+      "modalidad": "Conectada",
+      "enfoque": "Evaluación y proyectos",
+      "desarrollo": "Evaluación y proyectos: instrumento de evaluación de los aprendizajes logrados en el año y desarrollo de proyectos de consolidación."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Apoyado por el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC), el British Council y British Computer Society (BCS).",
+    "Licencia Creative Commons Atribución-No Comercial 4.0 Internacional.",
+    "ISBN: 978-628-7934-80-1.",
+    "Incorpora la estrategia didáctica UMC (Usa-Modifica-Crea).",
+    "Propone tres modalidades de uso según la autonomía del grupo y estrategias de diferenciación como la Respuesta a la Intervención (RTI).",
+    "Incluye anexos con criterios de evaluación (Anexo A), aprendizajes propuestos (Anexo B), progresión entre grados (Anexo C), tecnologías utilizadas (Anexo D) y claves de respuesta (Anexo E)."
+  ]
+}

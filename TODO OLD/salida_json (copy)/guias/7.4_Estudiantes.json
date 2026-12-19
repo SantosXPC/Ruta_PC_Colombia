@@ -1,0 +1,122 @@
+{
+  "codigo_progresion": "7.4",
+  "isbn": "978-628-7934-87-0",
+  "licencia": "",
+  "grado": "Grado 7°",
+  "guia": "Guía 4",
+  "tipo_guia": "tematica",
+  "perfil": "Estudiantes",
+  "tema_progresion": "Tiempo atmosférico y clima",
+  "identificacion_de_los_aprendizajes": [
+    "Prácticas de datos"
+  ],
+  "progresion_aprendizajes": {
+    "codigo": "7.4",
+    "ejes_tematicos": [
+      "Prácticas de datos"
+    ],
+    "tema_en_poster": "7.4 Tiempo atmosférico y clima",
+    "descripcion_breve_poster": "N0 - Excel.",
+    "items_literales_poster": [
+      "N0 - Excel"
+    ],
+    "niveles_prelativos": [],
+    "niveles_superlativos": []
+  },
+  "aprendizajes_de_la_guia": [
+    "Esta guía propone 5 sesiones de trabajo orientadas a profundizar sobre los datos y aprender la importancia de interpretarlos y presentarlos",
+    "Se proponen, también, aprendizajes en estadística y las dos ramas que la conforman",
+    "Por último, se reconoce la importancia de las fuentes de información, se descargan datos de una de ellas y se presentan en forma de gráficas y tablas en un editor de hoja de cálculo",
+    "Con las actividades de esta guía se espera que puedas avanzar en:"
+  ],
+  "resumen_de_la_guia": "Interpretar gráficos y visualizaciones de datos sobre eventos y fenómenos. Utilizar herramientas computacionales para visualizar los datos en forma apropiada y resumida (tablas y gráficos sencillos). Realizar cálculos sobre un conjunto de datos. Descargar datos de una base de datos abiertos de Internet. Utilizar un editor de hojas de cálculo para hacer tablas, cálculos y gráficas. La sesión busca reflexionar sobre la estadística, sus dos ramas, y promover el uso de datos representados en tablas y gráficas, para responder preguntas y analizar los datos. Sesión 2 Sesión 3 Se profundiza en la interpretación de datos presentados en tablas y en gráficas. Al terminar la sesión, se podrán identificar partes de gráficas y tablas y caracterizar un conjunto de datos calculando la media y el rango. Esta sesión se centra en el uso de herramientas computacionales relacionadas con los datos. Al concluir se podrá cuestionar la calidad de una fuente de información, descargar datos de Internet y visualizarlos en un editor de hojas de cálculo.",
+  "secuencia_de_la_guia": [
+    "A continuación se presentan algunos puntos de conexión con otras áreas: Ciencias Naturales y Sociales La obtención, interpretación, manipulación y presentación de datos usando herramientas computacionales está presente en prácticamente todas las áreas del conocimiento y estas prácticas son susceptibles para la representación de fenómenos complejos en las ciencias sociales o las ciencias naturales.",
+    "Conexión con otras áreas Enlace Archivos de esta sesión: usando este código QR se podrán descargar los archivos que se utilizarán en esta guía.",
+    "20% 40% 40%Explicar qué es la estadística y las dos ramas que la componen.",
+    "Identificar ventajas de dos de las formas de presentar datos.",
+    "Usar datos presentados en dos formas diferentes para responder preguntas."
+  ],
+  "lo_que_sabemos": "",
+  "lo_que_debemos_saber": "En esta sesión vamos a profundizar sobre los datos. Veremos la importancia de poderlos interpretar y presentar, y aprenderemos sobre la disciplina que estudia los datos y sobre sus dos ramas. Antes de iniciar, responde las siguientes preguntas: ¿Has oído hablar del tiempo atmosférico? ¿Qué diferencia habrá entre tiempo atmosférico y clima? ¿Cómo estuvo el tiempo ayer cuando ibas a la escuela? ¿Cómo estuvo cuando regresabas a tu casa? ¿Era igual? El tiempo atmosférico es el estado de la atmósfera en un momento y lugar dados. Para determinar el estado se usan varios parámetros como la temperatura, la precipitación, el viento y la nubosidad. El tiempo atmosférico cambia de un día para otro e incluso en un mismo día rápidamente, como cuando comienza a llover. De esta manera, el tiempo atmosférico es un dato de un instante, es decir, puede compararse con la captura de una fotografía. Vamos a analizar una situación: Posiblemente hayas escuchado hablar de clima o de tiempo como si fueran lo mismo, pero no lo son. El clima es el comportamiento típico del tiempo atmosférico en un periodo y lugar determinado a través del tiempo. ¿Por qué crees que tiene sentido mirar el clima si el tiempo atmosférico cambia constantemente? Supongamos que quieres ir de paseo a una ciudad y te gustaría que no lloviera cuando estés allá, a pesar de que sabes que en cualquier momento puede comenzar a llover. Grado 7º Guía 4 Sesión 1 Estudiantes 9 En la siguiente actividad vas a elegir una de las dos ciudades del país que se plantearán para visitar y vas a seleccionar el mejor momento para viajar.",
+  "lo_que_debemos_saber_modificado": "En esta sesión vamos a profundizar sobre los datos. Veremos la importancia de poderlos interpretar y presentar, y aprenderemos sobre la disciplina que estudia los datos y sobre sus dos ramas. Antes de iniciar, responde las siguientes preguntas: ¿Has oído hablar del tiempo atmosférico? ¿Qué diferencia habrá entre tiempo atmosférico y clima? ¿Cómo estuvo el tiempo ayer cuando ibas a la escuela? ¿Cómo estuvo cuando regresabas a tu casa? ¿Era igual? El tiempo atmosférico es el estado de la atmósfera en un momento y lugar dados. Para determinar el estado se usan varios parámetros como la temperatura, la precipitación, el viento y la nubosidad. El tiempo atmosférico cambia de un día para otro e incluso en un mismo día rápidamente, como cuando comienza a llover. De esta manera, el tiempo atmosférico es un dato de un instante, es decir, puede compararse con la captura de una fotografía. Vamos a analizar una situación: Posiblemente hayas escuchado hablar de clima o de tiempo como si fueran lo mismo, pero no lo son. El clima es el comportamiento típico del tiempo atmosférico en un periodo y lugar determinado a través del tiempo. ¿Por qué crees que tiene sentido mirar el clima si el tiempo atmosférico cambia constantemente? Supongamos que quieres ir de paseo a una ciudad y te gustaría que no lloviera cuando estés allá, a pesar de que sabes que en cualquier momento puede comenzar a llover. Grado 7º Guía 4 Sesión 1 Estudiantes 9 En la siguiente actividad vas a elegir una de las dos ciudades del país que se plantearán para visitar y vas a seleccionar el mejor momento para viajar.",
+  "si_se_requiere": "",
+  "si_se_requiere_modificado": "",
+  "recomendacion": "para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a profundizar sobre los datos y aprender la importancia de interpretarlos y presentarlos. Se proponen, también, aprendizajes en estadística y las dos ramas que la conforman. Por último, se reconoce la importancia de las fuentes de información, se descargan datos de una de ellas y se presentan en forma de gráficas y tablas en un editor de hoja de cálculo. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Interpretar gráficos y visualizaciones de datos sobre eventos y fenómenos. Utilizar herramientas computacionales para visualizar los datos en forma apropiada y resumida (tablas y gráficos sencillos). Realizar cálculos sobre un conjunto de datos. Descargar datos de una base de datos abiertos de Internet. Utilizar un editor de hojas de cálculo para hacer tablas, cálculos y gráficas. La sesión busca reflexionar sobre la estadística, sus dos ramas, y promover el uso de datos representados en tablas y gráficas, para responder preguntas y analizar los datos. Sesión 2 Sesión 3 Se profundiza en la interpretación de datos presentados en tablas y en gráficas. Al terminar la sesión, se podrán identificar partes de gráficas y tablas y caracterizar un conjunto de datos calculando la media y el rango. Esta sesión se centra en el uso de herramientas computacionales relacionadas con los datos. Al concluir se podrá cuestionar la calidad de una fuente de información, descargar datos de Internet y visualizarlos en un editor de hojas de cálculo.",
+  "recomendacion_modificado": "Para ajustes de la versión final de las guías. Diciembre de 2023 La Asociación Colombiana de Facultades de Ingeniería (ACOFI) empieza a trabajar en la matriz de alcance y secuencia. Febrero de 2024 Se aprueba la matriz de alcance y secuencia de las guías creadas por ACOFI, que incorpora retroalimentación de la British Computer Society. Con esta aprobación se inicia la creación de las guías de pensamiento computacional de Colombia Programa. 3 4 5 Enero a junio 2026 Diagramación de la versión final de las guías de pensamiento computacional de Colombia Programa. Aprendizajes de la guía Esta guía propone 5 sesiones de trabajo orientadas a profundizar sobre los datos y aprender la importancia de interpretarlos y presentarlos. Se proponen, también, aprendizajes en estadística y las dos ramas que la conforman. Por último, se reconoce la importancia de las fuentes de información, se descargan datos de una de ellas y se presentan en forma de gráficas y tablas en un editor de hoja de cálculo. Con las actividades de esta guía se espera que puedas avanzar en: Resumen de la guía Interpretar gráficos y visualizaciones de datos sobre eventos y fenómenos. Utilizar herramientas computacionales para visualizar los datos en forma apropiada y resumida (tablas y gráficos sencillos). Realizar cálculos sobre un conjunto de datos. Descargar datos de una base de datos abiertos de Internet. Utilizar un editor de hojas de cálculo para hacer tablas, cálculos y gráficas. La sesión busca reflexionar sobre la estadística, sus dos ramas, y promover el uso de datos representados en tablas y gráficas, para responder preguntas y analizar los datos. Sesión 2 Sesión 3 Se profundiza en la interpretación de datos presentados en tablas y en gráficas. Al terminar la sesión, se podrán identificar partes de gráficas y tablas y caracterizar un conjunto de datos calculando la media y el rango. Esta sesión se centra en el uso de herramientas computacionales relacionadas con los datos. Al concluir se podrá cuestionar la calidad de una fuente de información, descargar datos de Internet y visualizarlos en un editor de hojas de cálculo.",
+  "nota": "al margen de la página siguiente). Observen la información que se presenta para la ciudad elegida y respondan las preguntas 1 a 8 del Anexo 1.3. Ahora llegó el momento de decidir cuándo se van a ir de paseo. Como no les gusta para nada la lluvia, tiene que ser en el mes (o los meses) en que menos llueva de todos. Así haya otro mes (o meses) en el que llueva muy poco, deben descartarlo. Sin embargo, como es mejor tener más opciones para organizar el viaje, si hay más de un ¿Será que hay una mejor época del año para planear tu viaje? Nubosidad: cantidad de nubes. Precipitación: agua líquida o sólida que cae de la atmósfera, por ejemplo, en forma de lluvia, granizo o nieve. Glosario Anexos Anexo 1. 1 Anexo 1. 2 Anexo 1. 3 2 páginas Grado 7º Guía 4",
+  "evaluacion": "",
+  "preparacion_de_materiales_y_actividades": "",
+  "conexiones_con_las_dimensiones_de_desarrollo": "",
+  "adaptaciones": [],
+  "vista_general_de_la_coleccion_del_grado": [],
+  "sesiones": [
+    {
+      "sesion": "Sesión 4",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 5",
+      "resumen": "A continuación se presentan algunos puntos de conexión con otras áreas: Ciencias Naturales y Sociales La obtención, interpretación, manipulación y presentación de datos usando herramientas computacionales está presente en prácticamente todas las áreas del conocimiento y estas prácticas son susceptibles para la representación de fenómenos complejos en las ciencias sociales o las ciencias naturales. Conexión con otras áreas Enlace Archivos de esta sesión: usando este código QR se podrán descargar los archivos que se utilizarán en esta guía. Grado 7º Guía 4 Estudiantes 7 20% 40% 40%Explicar qué es la estadística y las dos ramas que la componen. Identificar ventajas de dos de las formas de presentar datos. Usar datos presentados en dos formas diferentes para responder preguntas. Anexos 1.1, 1.2 y 1.3. Aprendizajes esperados Duración sugerida Guía 4Grado 7º 1Sesión Con las actividades de esta sesión se espera que puedas avanzar en: Material para la sesión Material por grupo:",
+      "aprendizajes_esperados": [
+        "A continuación se presentan algunos puntos de conexión con otras áreas: Ciencias Naturales y Sociales La obtención, interpretación, manipulación y presentación de datos usando herramientas computacionales está presente en prácticamente todas las áreas del conocimiento y estas prácticas son susceptibles para la representación de fenómenos complejos en las ciencias sociales o las ciencias naturales.",
+        "Conexión con otras áreas Enlace Archivos de esta sesión: usando este código QR se podrán descargar los archivos que se utilizarán en esta guía.",
+        "20% 40% 40%Explicar qué es la estadística y las dos ramas que la componen.",
+        "Identificar ventajas de dos de las formas de presentar datos.",
+        "Usar datos presentados en dos formas diferentes para responder preguntas."
+      ],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [
+          "Esta sección corresponde al 20% de avance de la sesión"
+        ],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 1",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": [
+        "Anexo \n1.2",
+        "Anexo 1.1",
+        "Anexo 1.3"
+      ]
+    },
+    {
+      "sesion": "Sesión 2",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    },
+    {
+      "sesion": "Sesión 3",
+      "resumen": "",
+      "aprendizajes_esperados": [],
+      "material_para_la_sesion": {
+        "material_docente": [],
+        "material_por_grupo": [],
+        "material_por_estudiante": []
+      },
+      "anexos_referenciados": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "codigo": "5.3",
+  "titulo": "Saliendo de un laberinto con ayuda de un algoritmo: condicionales",
+  "saberes_previos_requeridos": [
+    "Conocimientos previos sobre ciclos o bucles y reconocimiento de situaciones donde se deben repetir acciones condicionadas."
+  ],
+  "resumen_de_la_guia": "Esta guía propone 5 sesiones de trabajo dirigidas al aprendizaje y apropiación de los condicionales como estructuras para controlar la ejecución de algoritmos. Se presentan actividades desconectadas y conectadas, incluyendo el uso de variables de entrada de la micro:bit como botones, sensores de luz y temperatura, y el acelerómetro.",
+  "aprendizajes": [
+    "Lógica, programación y depuración",
+    "Algoritmos, patrones, abstracción y descomposición",
+    "Computación física",
+    "Prácticas de datos",
+    "Crear diagramas de flujo para representar algoritmos con múltiples tomas de decisión.",
+    "Usar entradas como sensores de temperatura y luz, y salidas como la pantalla de LEDs para recuperar o transmitir datos.",
+    "Utilizar condicionales y operaciones lógicas para decidir qué acciones ejecutar.",
+    "Analizar programas o algoritmos sencillos y determinar si la salida es la esperada.",
+    "Crear y depurar programas que incorporen tomas de decisión a partir de la comparación de variables booleanas o numéricas."
+  ],
+  "secuencias_o_sesiones": [
+    {
+      "numero": "Sesión 1",
+      "modalidad": "Desconectada",
+      "enfoque": "Reconocer condiciones que definen la ejecución de acciones y determinar si una condición se cumple.",
+      "desarrollo": "Análisis de ejemplos cotidianos de reglas y condiciones (Si... entonces), uso de diagramas de flujo sencillos, resolución de retos individuales en la Actividad 1 y Actividad 2 basados en tablas de datos."
+    },
+    {
+      "numero": "Sesión 2",
+      "modalidad": "Conectada",
+      "enfoque": "Creación de programas en MakeCode con tomas de decisiones basadas en comparación de variables numéricas y uso de sensores físicos.",
+      "desarrollo": "Dinámica grupal evaluando condiciones físicas, exploración de bloques de Lógica y comparación en MakeCode, Actividad 1 trabajando con botones (crear condicionales Si, Si no) y Actividad 2 usando sensores de temperatura y luz."
+    },
+    {
+      "numero": "Sesión 3",
+      "modalidad": "Desconectada",
+      "enfoque": "Interpretar diagramas de flujo para resolver problemas y aplicar algoritmos autónomos en laberintos.",
+      "desarrollo": "Simulación del comportamiento de un robot en una red de tubos y aplicación práctica del algoritmo 'seguir la pared' usando laberintos en papel y roles asignados (depurador, procesador, medidor de complejidad y verificador)."
+    },
+    {
+      "numero": "Sesión 4",
+      "modalidad": "Conectada",
+      "enfoque": "Uso del acelerómetro como entrada y creación de programas que usan más de dos condiciones.",
+      "desarrollo": "Análisis de diagramas con múltiples condicionales, programación en MakeCode de un sistema de direccionales para bicicletas utilizando botones y el sensor acelerómetro de la micro:bit."
+    },
+    {
+      "numero": "Sesión 5",
+      "modalidad": "Conectada y Desconectada",
+      "enfoque": "Utilizar operadores lógicos 'Y' y 'O' para evaluar más de dos condiciones mediante condicionales compuestos.",
+      "desarrollo": "Actividad desconectada con adivinanzas y revisión de pedidos de restaurante con operadores lógicos. Actividad conectada programando una maceta inteligente en MakeCode evaluando múltiples condiciones simultáneas con 'Y' y 'O'."
+    }
+  ],
+  "otros_datos_relevantes": [
+    "Conexión con Matemáticas: Manejo de variables aleatorias conectadas con el pensamiento aleatorio.",
+    "Conexión con Ciencias Naturales: Simulación en la evolución de la población de dos especies en un modelo predador-presa.",
+    "Glosario incluido con conceptos clave como Condición, Si... entonces, Condicionales, Acelerómetro, Operadores lógicos y Condicional compuesto.",
+    "Materiales requeridos por sesión: Dados, dispositivos con acceso a MakeCode, tarjetas micro:bit y anexos de laberintos.",
+    "Obra bajo licencia Creative Commons Atribución-No Comercial 4.0 Internacional, desarrollada por el Ministerio TIC, British Council y ACOFI en el marco de Colombia Programa."
+  ]
+}
