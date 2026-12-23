@@ -42,3 +42,4 @@ Créditos y atribución
 • Contenidos curriculares base: Colombia Programa · MinTIC & MEN (Licencia CC BY-NC 4.0).
 • Idea de secuenciación por rutas: Inspirada en el proyecto MrL832/topic-sequencing.
 • Curaduría, adaptación docente y visor web: Santos Martínez M.
+• Desarrollo asistido por IA: Construido con el apoyo de Gemini.
